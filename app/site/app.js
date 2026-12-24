@@ -478,7 +478,7 @@ function compose(prompt) {
   };
   if (far) {
     waiting = true;
-    $("status").textContent = "Waking Qwen up. That can take a few minutes. Ride this one while you wait.";
+    $("status").textContent = "Waking Qwen up. That usually takes less than a minute. Ride this one while you wait.";
   } else begin();
   $("compose").textContent = "Stop";
   for (const id of ["who", "key", "beat"]) $(id).disabled = true;
