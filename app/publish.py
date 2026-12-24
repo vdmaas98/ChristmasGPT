@@ -8,6 +8,7 @@ uv run python app/publish.py [--fetch] [--url https://…]
 
 import argparse
 import base64
+import hashlib
 import json
 import re
 import shutil
@@ -169,6 +170,9 @@ def main():
         share += f'<meta property="og:image" content="{args.url.rstrip("/")}/preview.jpg">'
     page = (APP / "public.html").read_text().replace("<!-- share -->", share)
     page = page.replace('data-composer=""', f'data-composer="{args.composer.rstrip("/")}"')
+    for name in ("app.js", "world.js", "style.css"):  # So nobody gets an old one after an update.
+        version = hashlib.sha256((SITE / name).read_bytes()).hexdigest()[:8]
+        page = page.replace(f'"{name}"', f'"{name}?v={version}"')
     (WEB / "index.html").write_text(page)
     library = songs()
     (WEB / "library.json").write_text(json.dumps(library, separators=(",", ":")))

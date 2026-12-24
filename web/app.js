@@ -12,11 +12,12 @@ let origin = 0, next = 0, timer = 0;
 let quiet;
 function asMusic() {
   if (navigator.audioSession) navigator.audioSession.type = "playback";
-  else if (/iP(hone|ad|od)/.test(navigator.userAgent) && !quiet) {
-    // Older iPhones only do so while an audio element plays, so loop half a second of silence.
-    const bytes = new Uint8Array(4044).fill(128), head = new DataView(bytes.buffer);
+  // Some iPhones only listen while an audio element plays, so loop five seconds of silence.
+  const phone = /iP(hone|ad|od)/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  if (phone && !quiet) {
+    const bytes = new Uint8Array(40044).fill(128), head = new DataView(bytes.buffer);
     [..."RIFF"].forEach((c, i) => { bytes[i] = c.charCodeAt(); });
-    head.setUint32(4, 4036, true);
+    head.setUint32(4, 40036, true);
     [..."WAVEfmt "].forEach((c, i) => { bytes[8 + i] = c.charCodeAt(); });
     head.setUint32(16, 16, true);
     head.setUint16(20, 1, true);
@@ -26,7 +27,7 @@ function asMusic() {
     head.setUint16(32, 1, true);
     head.setUint16(34, 8, true);
     [..."data"].forEach((c, i) => { bytes[36 + i] = c.charCodeAt(); });
-    head.setUint32(40, 4000, true);
+    head.setUint32(40, 40000, true);
     quiet = new Audio(URL.createObjectURL(new Blob([bytes], { type: "audio/wav" })));
     quiet.loop = true;
   }
@@ -136,6 +137,11 @@ async function play() {
   if (at === Math.min(...song.tracks.flatMap((t) => t.notes.map((n) => n[0])))) restart();
   document.body.classList.add("riding");
   $("result").hidden = true;
+  setTimeout(() => {
+    if (!playing || ctx.state === "running") return;
+    pause();
+    $("status").textContent = "Your phone blocked the sound. Press Play again.";
+  }, 1500);
 }
 
 function pause() {
