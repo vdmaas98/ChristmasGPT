@@ -159,7 +159,7 @@ def main():
     args = parser.parse_args()
     shutil.rmtree(WEB, ignore_errors=True)
     (WEB / "sounds").mkdir(parents=True)
-    for name in ("app.js", "world.js", "style.css"):
+    for name in ("app.js", "world.js", "style.css", "icon.svg", "icon.png"):
         shutil.copy(SITE / name, WEB)
     shutil.copytree(SITE / "fonts", WEB / "fonts")
     share = ""
