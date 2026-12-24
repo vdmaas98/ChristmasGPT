@@ -33,4 +33,4 @@ uvx modal deploy app/cloud.py   # prints the composer's address
 uv run python app/publish.py --fetch --url https://vdmaas98.github.io/ChristmasGPT --composer <that address>
 ```
 
-The last command builds `web/`; a push to `master` publishes it. Its instruments are [FluidR3 GM](https://github.com/gleitz/midi-js-soundfonts) samples (CC BY 3.0) and its drums are synthesised. If the composer is off or out of budget, the finished songs still play.
+The last command builds `web/`; a push to `main` publishes it. Its instruments are [FluidR3 GM](https://github.com/gleitz/midi-js-soundfonts) samples (CC BY 3.0) and its drums are synthesised. If the composer is off or out of budget, the finished songs still play.
