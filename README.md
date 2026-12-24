@@ -1,4 +1,4 @@
-# All I Want for Christmas Is Attention 🎄
+# ChristmasGPT 🎄
 
 **Can a language model learn to write Christmas songs for a whole band?** I trained Qwen3-8B on 690 tunes and compared it with the original model.
 
