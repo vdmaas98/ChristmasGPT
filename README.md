@@ -6,15 +6,17 @@
 
 ![Riding a sleigh over a song written by the trained model](docs/preview.jpg)
 
-| Out of 60 songs each | Original Qwen | Trained Qwen |
+| 60 songs each | Original Qwen | Trained Qwen |
 |---|---:|---:|
-| Follows the song notation from start to end | 30 | **55** |
-| Passes the musical checks with a tune of its own | 0 | **20** |
-| Mostly copies an example song from its prompt | 13 | **0** |
+| Complete songs without breaking the notation | 50% | **92%** |
+| Melody notes that fit the chords* | 39% | **76%** |
+| Melodies that end on the home note* | 0% | **53%** |
+
+\* In correct songs with a tune of their own: 17 from the original, 55 from the trained model. Another 13 of the original's songs mostly copy an example from its prompt.
 
 The model writes the tune, chords, instruments, drum patterns and song plan as text. Code only plays it: nothing is constrained, repaired or retried. In this test the original model saw an explanation and three example songs; the trained model got one sentence. Songs are judged up to their first end mark.
 
-**What it doesn't show:** the checks measure order, not beauty. About half the trained model's songs don't end on the home note, and 96% of its drum, bass, strum and bell patterns occur literally in the training data. [Method, all three runs and every weakness](docs/band.md)
+**What it doesn't show:** these numbers measure order, not beauty, and nobody has compared the songs blind. About half the trained model's songs don't end on the home note, and 96% of its drum, bass, strum and bell patterns occur literally in the training data. [Method, all three runs and every weakness](docs/band.md)
 
 On the page, both models get the prompt shown there. Songs written earlier are first tries; for a new one, either model may start over twice, but only if it wrote no tune that can be played. The original gets an explanation of the notation without a full example song. [How the page is made](app/README.md)
 

@@ -52,6 +52,17 @@ The table counts a song as broken if the model keeps writing after its end mark.
 
 The tunes now fit their own chords. All seven musical songs by the original in the table repeat one of its three examples exactly. The fine-tuned model shares at most 31% of a melody with any training tune, or 17 notes in a row, ignoring rhythm.
 
+The model had also learned from folk songs, hymns and carols in earlier runs. Against all of those, the 55 valid songs share at most 23% of a melody with any one tune, rhythm included, or 30% ignoring rhythm. This finds literal copying, not a tune with a few notes changed.
+
+Thirteen of the original's 30 valid songs mostly copy an existing tune. That is no fair contest: it had three songs in its prompt to copy, and the fine-tuned model had none. So compare only the valid songs with a tune of their own, judged up to the first end mark:
+
+| | Fine-tuned | Original |
+|---|---:|---:|
+| Songs | 55 of 60 | 17 of 60 |
+| Notes in the chord | 76% | 39% |
+| Ends on the home note | 29 of 55 | 0 of 17 |
+| Musical | 20 of 55 | 0 of 17 |
+
 What is still weak:
 
 - About half the songs do not end on the home note.
