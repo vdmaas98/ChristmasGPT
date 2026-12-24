@@ -14,7 +14,9 @@ from test_roll import TEXT
 sys.path.insert(0, str(Path(__file__).parents[1] / "app"))
 from server import Page
 
-BAD = TEXT.replace("8: a8", "8: a4")
+FLAWED = TEXT.replace("8: a8", "8: a4")
+BROKEN = "Here is a lovely song for you."
+BOTH = pytest.mark.parametrize("who", ["trained", "original"])
 
 
 class Script:
@@ -41,22 +43,26 @@ def ask(who, *texts, key="G"):
     return events, page.composer
 
 
-def test_trained_model_starts_over_until_a_song_can_be_played():
-    events, composer = ask("trained", BAD, TEXT, TEXT)
+@BOTH
+@pytest.mark.parametrize("broken", [BROKEN, "", TEXT.split("\n5 [")[0]])
+def test_a_text_without_a_tune_is_written_again(who, broken):
+    events, composer = ask(who, broken, TEXT, TEXT)
     assert sum("retry" in e for e in events) == 1
     song = events[-1]["song"]
     assert song["ok"] and song["text"] == TEXT and len(song["failed"]) == 1
     assert len(composer.texts) == 1 and not composer.lock.locked()
 
 
-def test_trained_model_gives_up_after_three_tries():
-    events, composer = ask("trained", BAD, BAD, BAD, TEXT)
+@BOTH
+def test_a_model_gives_up_after_three_tries(who):
+    events, composer = ask(who, BROKEN, BROKEN, BROKEN, TEXT)
     assert not events[-1]["song"]["ok"] and len(events[-1]["song"]["failed"]) == 2
     assert len(composer.texts) == 1
 
 
-def test_original_model_gets_one_try():
-    events, _ = ask("original", BAD, TEXT)
+@BOTH
+def test_a_flawed_song_is_kept(who):
+    events, _ = ask(who, FLAWED, TEXT)
     assert not events[-1]["song"]["ok"] and events[-1]["song"]["failed"] == []
     assert events[-1]["song"]["tracks"]
 

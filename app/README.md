@@ -1,6 +1,6 @@
 # Try the composer
 
-A page where people ask for a Christmas song, watch it being written and hear the whole band. Trained Qwen starts over when a song can't be played, up to three tries; original Qwen can be asked too, with one try and an explanation of the notation (`notation.txt`) before the request. Add `--guide ""` to give both the same prompt. The page shows both prompts. The song becomes a 3D sleigh ride: the road is the music roll, you steer to catch the tune, and a snowball silences a musician. The game never changes a note. `site/world.js` draws it with plain WebGL2. Nothing repairs a song: one that breaks the format is played as written, and what can't be read stays silent.
+A page where people ask for a Christmas song, watch it being written and hear the whole band. Original Qwen can be asked too, with an explanation of the notation (`notation.txt`) before the request. Either model starts over only when it wrote no tune that can be played, up to three tries. Add `--guide ""` to give both the same prompt. The page shows both prompts. The song becomes a 3D sleigh ride: the road is the music roll, you steer to catch the tune, and a snowball silences a musician. The game never changes a note. `site/world.js` draws it with plain WebGL2. Nothing repairs a song: one that breaks the format is played as written, and what can't be read stays silent.
 
 ```sh
 python3 app/server.py

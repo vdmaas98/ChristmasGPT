@@ -6,7 +6,7 @@ from christmasgpt.roll import asked, partial, roll
 
 CHOICES = {"who": ("trained", "original"), "key": tuple("CGFDA"), "beat": ("pop", "march", "swing")}
 MAX_TOKENS = 1200
-TRIES = {"trained": 3, "original": 1}
+TRIES = 3
 
 
 def request(wish):
@@ -19,7 +19,7 @@ def request(wish):
 def compose(write, who, prompt, guide):
     """Yield the text after every new line, then the song. `write` yields (text so far, ended)."""
     guide, failed = guide if who == "original" else "", []
-    for left in reversed(range(TRIES[who])):
+    for left in reversed(range(TRIES)):
         lines, text, ended = 0, "", False
         with closing(write(who, prompt)) as writing:
             for text, ended in writing:
@@ -29,9 +29,9 @@ def compose(write, who, prompt, guide):
                 if "\n|]" in text:
                     break  # The song's own end mark. Whatever follows isn't part of it.
         song = roll(prompt, text, ended)
-        if song["ok"] or not left:
+        if any(t["name"] == "Tune" and t["notes"] for t in song["tracks"]) or not left:
             break
-        # A song that can't be played is thrown away whole.
+        # Only a text without any tune to play is written again. A flawed song is kept.
         failed.append(song["reason"])
         yield {"retry": song["reason"]}
     yield {"song": song | {"failed": failed, "asked": asked(prompt, guide)}}

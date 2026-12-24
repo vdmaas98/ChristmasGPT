@@ -16,7 +16,7 @@ The model writes the tune, chords, instruments, drum patterns and song plan as t
 
 **What it doesn't show:** the checks measure order, not beauty. About half the trained model's songs don't end on the home note, and 96% of its drum, bass, strum and bell patterns occur literally in the training data. [Method, all three runs and every weakness](docs/band.md)
 
-On the page, both models get the prompt shown there. Songs written earlier are first tries; when a new one breaks the notation, trained Qwen may start over twice. The original gets an explanation of the notation without a full example song. [How the page is made](app/README.md)
+On the page, both models get the prompt shown there. Songs written earlier are first tries; for a new one, either model may start over twice, but only if it wrote no tune that can be played. The original gets an explanation of the notation without a full example song. [How the page is made](app/README.md)
 
 By [Jonathan van der Maas](https://github.com/vdmaas98).
 
