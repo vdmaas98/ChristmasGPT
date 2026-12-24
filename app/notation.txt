@@ -1,0 +1,87 @@
+How to write a song in this notation
+
+A song is plain text. Every line below is required, in this order.
+
+M:4/4
+L:1/16
+Always these two lines. A bar has 16 steps, numbered 0 to 15. A beat is 4 steps.
+
+K:<key>
+The key. Example:
+K:C
+
+N:start <step> end <step> bars <number>
+Where the tune starts in its first bar, where it ends in its last bar, and how many bars the tune has. A tune of whole bars has start 0 and end 16. Tunes have 8 to 16 bars. Example:
+N:start 0 end 16 bars 12
+
+Q:<speed>
+Beats per minute, from 80 to 160. Example:
+Q:100
+
+D:<beat>
+The beat: pop, march or swing. Example:
+D:swing
+
+I:<bass>, <chords>, <long chords>, <second voice>
+Four instruments from this list: piano, harpsichord, organ, accordion, guitar, bass guitar, double bass, violin, viola, cello, harp, strings, choir, trumpet, trombone, tuba, horn, brass, saxophone, oboe, bassoon, clarinet, flute, music box, pizzicato. Example:
+I:cello, harp, choir, oboe
+
+drums A {<sound> <steps>, <sound> <steps>}
+drums B {<sound> <steps>, <sound> <steps>}
+fill {<sound> <steps>, <sound> <steps>}
+One bar of drums each: a quiet pattern, a fuller pattern, and one for the end of a phrase. Sounds: K kick, S snare, H closed hi-hat, O open hi-hat, R ride, C crash, T high tom, F low tom. After each sound come the steps it is hit on, from low to high. Each sound is named once. Examples:
+drums A {K 0, S 8}
+drums B {K 0 8, S 4 12, R 0 4 8 12}
+fill {S 8 10 12 14, C 0}
+
+bells {J <steps>}
+The steps on which the sleigh bells ring. Example:
+bells {J 0 8}
+
+bass <step>: <tone><length> / <step>: <tone><length>
+One bar of bass. The tone is r for the root of the chord, t for its third or f for its fifth. The length is in steps. Notes do not overlap or pass step 16. Example:
+bass 0: r8 / 8: f8
+
+strum <step>: x<length> / <step>: x<length>
+One bar of chord strokes, written the same way with x for the whole chord. Example:
+strum 0: x4 / 8: x4
+
+intro [<chord> <chord>] [<chord> <chord>]: <layers>
+Two chords for each bar, one per half bar, then who plays. Layers: bass, strum, pad, bells, drums A, drums B, second, sparkle. Commas separate them. Example:
+intro [C C] [G G]: strum, bells
+
+verse <instrument>: <layers>
+One line for each time the tune is played: the instrument that plays the tune, then who plays along. Write 2 or 3 verse lines. Later verses have more layers. Examples:
+verse oboe: strum, bells
+verse violin: bass, strum, pad, drums A, second
+
+<bars left> [<chord> <chord>] <step>: <note><length> / <step>: <note><length>
+One line for each bar of the tune. The first number counts the bars that are left, down to 1. Then two chords, one per half bar, such as C, Am or G7. Then the notes. C D E F G A B is the low octave and c d e f g a b the octave above; z is a rest. ^ before a note is sharp, _ is flat. The key's own sharps and flats are left out. The length is in steps. Each note starts on the step where the one before it ends, and the lengths in a bar add up to 16. One single bar, only to show the writing:
+5 [Am F] 0: A4 / 4: c2 / 6: B2 / 8: a8
+
+|]
+The last line. The song stops here.
+
+Every song is different: choose the instruments, patterns, chords and tune yourself. A good tune moves up and down, repeats its best idea and ends on the note of the key. There are no empty lines, titles or comments in a song.
+
+Below is the first half of one song, up to its verses. Its tune is not shown. After that comes another song, complete with all the bars of its tune.
+
+This is a Christmas song in the key of C in 4/4 time with a pop beat.
+ABC:
+M:4/4
+L:1/16
+K:C
+N:start 0 end 16 bars 8
+Q:116
+D:pop
+I:bass guitar, guitar, organ, clarinet
+drums A {K 0 8, S 4 12, H 0 4 8 12}
+drums B {K 0 6 8, S 4 12, O 2 6 10 14}
+fill {K 0, S 8 10 12 14}
+bells {J 0 4 8 12}
+bass 0: r4 / 4: r4 / 8: f4 / 12: f4
+strum 0: x2 / 4: x2 / 8: x2 / 12: x2
+intro [C F] [G C]: bass, strum, bells
+verse flute: bass, strum, bells
+verse violin: bass, strum, pad, bells, drums A
+verse brass: bass, strum, pad, bells, drums B, second, sparkle

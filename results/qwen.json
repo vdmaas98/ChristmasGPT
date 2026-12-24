@@ -1,0 +1,355 @@
+{
+  "model": "Qwen/Qwen3-0.6B-Base",
+  "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+  "seed": 42,
+  "parameters": [
+    163840,
+    596213760
+  ],
+  "device": "cpu",
+  "aws_usd": 0,
+  "lr": 0.0002,
+  "manifest": "77286c9639376082f8a0a2748d240775ab0489dc435b4ffbf91ae87d404ede8a",
+  "split": {
+    "christmas": [
+      {
+        "id": "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+        "family": "1a63390268d037256a7d9a2a85e4b52aa2cede5fe34083dfc97c4aa94d02bdc2",
+        "title": "All My Heart This Night Rejoices",
+        "tokens": 101,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+        "family": "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+        "title": "All Praise to Jesus' Hallowed Name",
+        "tokens": 83,
+        "prompt": "This is a traditional melody in the key of C in 4/4 time."
+      },
+      {
+        "id": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+        "family": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+        "title": "Angels We Have Heard On High",
+        "tokens": 196,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+        "family": "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+        "title": "Come, Your Hearts and Voices Raising",
+        "tokens": 100,
+        "prompt": "This is a traditional melody in the key of F in 3/4 time."
+      },
+      {
+        "id": "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+        "family": "531de549f2b860bb7f95ad4d25aabb58688d91f178e78e1a46cc2626a849c828",
+        "title": "To Shepherds As They Watched By Night",
+        "tokens": 83,
+        "prompt": "This is a traditional melody in the key of D in 4/4 time."
+      },
+      {
+        "id": "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+        "family": "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+        "title": "Gentle Mary Laid Her Child",
+        "tokens": 112,
+        "prompt": "This is a traditional melody in the key of A in 4/4 time."
+      },
+      {
+        "id": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+        "family": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+        "title": "God Rest Ye Merry Gentlemen",
+        "tokens": 136,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+        "family": "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+        "title": "Hark! The Herald Angels Sing",
+        "tokens": 169,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+        "family": "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+        "title": "In The Bleak MidWinter",
+        "tokens": 152,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+        "family": "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+        "title": "It Came Upon A Midnight Clear",
+        "tokens": 181,
+        "prompt": "This is a traditional melody in the key of Bb in 6/8 time."
+      },
+      {
+        "id": "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+        "family": "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+        "title": "Joy to the World",
+        "tokens": 178,
+        "prompt": "This is a traditional melody in the key of D in 2/4 time."
+      },
+      {
+        "id": "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+        "family": "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+        "title": "Let Our Gladness Have No End",
+        "tokens": 113,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+        "family": "1936becf90ccd3784e25f820626ea4bce3ea38b190906f7560bc80abe91fb4bc",
+        "title": "O Blessed Jesus This",
+        "tokens": 126,
+        "prompt": "This is a traditional melody in the key of D in 4/4 time."
+      },
+      {
+        "id": "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+        "family": "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+        "title": "O Come, All Ye Faithful",
+        "tokens": 157,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+        "family": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+        "title": "Of The Father's Love Begotten",
+        "tokens": 113,
+        "prompt": "This is a traditional melody in the key of Eb in 4/4 time."
+      },
+      {
+        "id": "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+        "family": "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+        "title": "O Little Town of Bethlehem",
+        "tokens": 116,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+        "family": "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+        "title": "Silent Night",
+        "tokens": 162,
+        "prompt": "This is a traditional melody in the key of Bb in 3/4 time."
+      },
+      {
+        "id": "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+        "family": "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+        "title": "Sing, O Sing, This Blessed Morn",
+        "tokens": 93,
+        "prompt": "This is a traditional melody in the key of C in 4/4 time."
+      },
+      {
+        "id": "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+        "family": "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+        "title": "The First Noel",
+        "tokens": 202,
+        "prompt": "This is a traditional melody in the key of D in 3/4 time."
+      },
+      {
+        "id": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+        "family": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+        "title": "There Came a Message From the Sky",
+        "tokens": 93,
+        "prompt": "This is a traditional melody in the key of A in 4/4 time."
+      }
+    ],
+    "validation": [
+      {
+        "id": "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+        "family": "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+        "title": "Angels From the Realms of Glory",
+        "tokens": 107,
+        "prompt": "This is a traditional melody in the key of C in 4/4 time."
+      },
+      {
+        "id": "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+        "family": "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+        "title": "Far, Far Away On Judea's Plains",
+        "tokens": 149,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+        "family": "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+        "title": "I Heard The Bells On Christmas Day",
+        "tokens": 95,
+        "prompt": "This is a traditional melody in the key of Eb in 4/4 time."
+      },
+      {
+        "id": "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+        "family": "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+        "title": "Now Praise We Christ, the Holy One",
+        "tokens": 86,
+        "prompt": "This is a traditional melody in the key of C in 4/4 time."
+      },
+      {
+        "id": "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+        "family": "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+        "title": "See Amid the Winter's Snow",
+        "tokens": 151,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e",
+        "family": "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e",
+        "title": "What Child Is This?",
+        "tokens": 227,
+        "prompt": "This is a traditional melody in the key of D in 6/8 time."
+      }
+    ]
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "losses": [],
+      "validation": [
+        2.7425355911254883,
+        2.5279176235198975,
+        2.7251646518707275,
+        3.1657052040100098,
+        1.784393310546875,
+        1.674195408821106
+      ],
+      "nll": 2.436651964982351,
+      "elapsed": 1.619404457975179
+    },
+    {
+      "epoch": 1,
+      "losses": [
+        2.2137081623077393,
+        2.1713545322418213,
+        2.9627268314361572,
+        2.9056060314178467,
+        1.989518404006958,
+        2.6199920177459717,
+        2.7301156520843506,
+        1.7116137742996216,
+        2.424701690673828,
+        2.431194543838501,
+        2.750328779220581,
+        2.368732213973999,
+        3.157058000564575,
+        2.425278663635254,
+        1.906617522239685,
+        2.0030088424682617,
+        1.9056791067123413,
+        2.602801561355591,
+        2.3554272651672363,
+        2.245004892349243
+      ],
+      "validation": [
+        2.690361976623535,
+        2.4842326641082764,
+        2.6730122566223145,
+        3.1084110736846924,
+        1.7464959621429443,
+        1.653952717781067
+      ],
+      "nll": 2.3927444418271384,
+      "elapsed": 10.32184545788914
+    },
+    {
+      "epoch": 2,
+      "losses": [
+        1.8940082788467407,
+        2.395543098449707,
+        2.843914031982422,
+        2.341111421585083,
+        2.6948530673980713,
+        1.8863446712493896,
+        2.116264820098877,
+        3.1009180545806885,
+        2.559174060821533,
+        2.3153293132781982,
+        2.8792412281036377,
+        2.13211727142334,
+        1.9357191324234009,
+        2.3592004776000977,
+        1.9617488384246826,
+        1.6575766801834106,
+        2.350836753845215,
+        2.17802095413208,
+        2.622100591659546,
+        2.545044422149658
+      ],
+      "validation": [
+        2.6075737476348877,
+        2.413586378097534,
+        2.5886199474334717,
+        3.0150461196899414,
+        1.6829229593276978,
+        1.6242741346359253
+      ],
+      "nll": 2.322003881136576,
+      "elapsed": 17.709045167081058
+    },
+    {
+      "epoch": 3,
+      "losses": [
+        2.264310836791992,
+        1.8410264253616333,
+        2.526857852935791,
+        2.7564492225646973,
+        2.305236339569092,
+        1.8250675201416016,
+        2.8021955490112305,
+        2.5974645614624023,
+        1.893916368484497,
+        1.9179667234420776,
+        2.0281434059143066,
+        1.6119813919067383,
+        2.2836976051330566,
+        2.9206275939941406,
+        2.1152684688568115,
+        2.2792532444000244,
+        2.445235252380371,
+        2.52063250541687,
+        2.0029799938201904,
+        2.212383270263672
+      ],
+      "validation": [
+        2.5018439292907715,
+        2.3246877193450928,
+        2.47796630859375,
+        2.893613576889038,
+        1.5996228456497192,
+        1.587542176246643
+      ],
+      "nll": 2.2308794260025024,
+      "elapsed": 29.27846295805648
+    }
+  ],
+  "samples": {
+    "base": [
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nC C C C | G D G D | F E F E | G G G G | B A B A | A A A A | F E F E | G G G G |]\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA C C C | A B C B | A B C B | A C C C | A B C B | A B C B | A B C B | A C C C |]\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA3 C | G4 | D4 | G4 | F4 | D4 | F4 | C4 |]\n"
+    ],
+    "lora": [
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nG A B A | G A B A | G A B A | G A B A | G A B A | G A B A | G A B A | G A B A |]\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA C C C | A B C B | A B A A | A C C C | A B A B | A B A A | A B C C | A B C B |]\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA3 B | G D G E | F G E A | B F E G | A B A C | B A B G | B A A A | F E D G |]\n"
+    ],
+    "base_loop": [
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nC C C C | G D G D | F E F E | G G G G | B A B A | A A A A | F E F E | G G G G |]\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA C C C | A B C B | A B C B | C C C C | A B C B | A B C B | B B B B | C C C C |]\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA3 C | G4 | D4 | G4 | F4 | D4 | F4 | C4 |]\n"
+    ],
+    "lora_loop": [
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nG A B A | G A B A | F E D C | F E D C | G A B A | G A B A | F E D C | F E D C |]\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA C C C | A B C B | A B A A | A C C C | A B A B | A B A A | A B C C | A B C B |]\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA3 B | G D G E | F G E A | B F E G | A B A C | B A B G | B A A A | F E D G |]\n"
+    ],
+    "base_free": [
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nF:13\nG:8\nH:6\nE:8\nD:1\nC:7\nB:7\nA:7\nM:7\nM:7\nM:7\nL:1\nA:1\nX:1\nB:1\nK:C\nF:11\nG:8\nH:4\nE:8\nD:4\nC:6\nB:4\nA:12\nM:4\nM:7\nM:7\nL:1\nA:1\nX:1\nX:1\nX:\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nS:3/4\nT:1/2=50\nY:1\nP:4\nQ:1\nI:1\nQ:1\nF:4/4\nG:C\nR:1/2=100\nM:1/4\nK:C\nP:4\nQ:1\nT:1\nI:1\nY:1\nX:1\nDownload this song or import to Final Cut Pro as a MIDI file and let me know what you think!\n\nWhoops. I forgot to add in the words. Here they are:\n\n\n\n\n\n\n\n\n\n\n (1:\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\n1:3/2=1,5\n2:1=2\n3:3/2=1,5\n4:2=2\nX:3\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\n5:1=5\n6:1/2=0,5\n7:2=2\n8:1/2=0,5\nX:3\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\n9:1=9\n"
+    ],
+    "lora_free": [
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nF:13\nA:8/4\nV:6/4\nS:1\nD:7\nH:7\nA:7\nM:7\nM:7\nM:7\nL:1\nA:1/4\nK:C\nD:7\nA:8/4\nK:C\nL:1\nK:C\nX:1\nD:7\nX:1\nM:4/4\nL:1/4\nX:1\nF:13\nA:8/4\nK:C\nX:1\nA:7\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nS:3/4\nT:1/2=50\nY:1\nP:4/4\nR:100\nQ:100\nS:100\nK:100\nS:100\nC:1\nW:1/4\nX:2\nD:3/4\nA:3/4\nE:4/4\nF:4/4\nG:4/4\nH:1/4\nI:4/4\nJ:4/4\nK:1/4\nL:1/4\n",
+      "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\n1/2 G2 | G1 | F | E\n2/4 D | D | C | C | B\n3/4 B | A | A | A | A\n4/4 G | F | E | E | E\n1:1\n1/2 G2 | G1 | F | E\n2/4 D | D | C | C | B\n3/4 B | A | A | A | A\n4/4 G | F | E | E | E\nG | F | E | E | E\n1/2 G2 | G1 | F\n"
+    ]
+  },
+  "prompt": "This is a traditional Christmas carol in C major in 4/4 time.\nABC:\nX:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\n"
+}

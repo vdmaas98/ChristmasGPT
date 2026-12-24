@@ -1,0 +1,14 @@
+[
+ {
+  "prompt": "This is a Christmas song in the key of G in 4/4 time with a pop beat.",
+  "text": "M:4/4\nL:1/16\nK:G\nN:start 0 end 16 bars 12\nQ:124\nD:pop\nI:bass guitar, accordion, piano, trumpet\ndrums A {K 0 8, S 4 12, R 0 4 8 12}\ndrums B {K 0 8, S 2 6 10 14, R 0 4 8 12}\nfill {K 0, S 8 10 12 14}\nbells {J 0 8}\nbass 0: r4 / 8: r4 / 12: r4\nstrum 0: x4 / 8: x4 / 12: x4\nintro [D G] [C G]: bass, strum, pad, bells, drums A\nverse oboe: bass, strum, pad, bells, drums B, second, sparkle\nverse brass: bass, strum, pad, bells, drums A, second, sparkle\n\nThis is the song in its complete form.\n\nintro [D G] [C G]: bass, strum, pad, bells, drums A\nverse oboe: bass, strum, pad, bells, drums B, second, sparkle\nverse brass: bass, strum, pad, bells, drums A, second, sparkle\n\n11 [D G] 0: c8 / 2: B^8 / 4: c2 / 6: c8 / 8: c2 / 10: d8 / 12: E^8\n9 [G C] 0: E^2 / 4: d^8 / 6: E^8 / 8: D^8 / 10: A^4 / 12: c2\n7 [F G] 0: c8 / 2: G^4 / 4: E^8 / 6: A^8 / 8: G^4 / 10: D^8 / 12: c8\n5 [C G] 0: c8 / 2: G^8 / 4: c8 / 6: c8 / 8: c8 / 10: c8 / 12: c8\n3 [D G] 0: c4 / 2: c4 / 4: c4 / 6: c4 / 8: c4 / 10: c4 / 12: c4\n1 [G C] 0: c4 / 2: c4 / 4: c4 / 6: c4 / 8: c4 / 10: c4 / 12: c4\n|]\n"
+ },
+ {
+  "prompt": "This is a Christmas song in the key of D in 4/4 time with a swing beat.",
+  "text": "M:4/4\nL:1/16\nK:D\nN:start 0 end 16 bars 10\nQ:108\nD:swing\nI:bass, guitar, strings, oboe\ndrums A {K 0 4 8, S 0 8, H 0 4 8 12}\ndrums B {K 0 4 8, S 0 8, H 0 4 8 12}\nfill {S 8 10 12 14, C 0}\nbells {J 0 8}\nbass 0: r4 / 4: r4 / 8: f4 / 12: f4\nstrum 0: x2 / 4: x2 / 8: x2 / 12: x2\nintro [C G] [C E]: bass, strum, bells, drums A\nverse violin: bass, strum, pad, bells, drums A\nverse cello: bass, strum, pad, bells, drums B\nverse bass: bass, strum, pad, bells, drums A, second, sparkle\n5 [C G] 0: C8 / 4: C8 / 8: D8 / 12: E8\n4 [C G] 0: C8 / 4: C8 / 8: D8 / 12: E8\n3 [C G] 0: C8 / 4: C8 / 8: D8 / 12: E8\n2 [C G] 0: C8 / 4: C8 / 8: D8 / 12: E8\n1 [C G] 0: C8 / 4: C8 / 8: D8 / 12: E8\n|]"
+ },
+ {
+  "prompt": "This is a Christmas song in the key of C in 4/4 time with a march beat.",
+  "text": "M:4/4\nL:1/16\nK:C\nN:start 0 end 16 bars 10\nQ:90\nD:march\nI:piano, flute, horn, strings\ndrums A {K 0 8, S 2 10, H 0 2 8 10}\ndrums B {K 0, S 4 12, O 2 6 10, R 4 8}\nfill {K 0, S 8 10 12 14, C 0}\nbells {J 0 4 8 12}\nbass 0: r4 / 4: r4 / 8: f4 / 12: f4\nstrum 0: x2 / 4: x2 / 8: x2 / 12: x2\nintro [C C] [G G]: bass, strum, bells\nverse oboe: bass, strum, pad, bells, drums A, second\nverse trumpet: bass, strum, pad, bells, drums B\nverse brass: bass, strum, pad, bells, drums A, drums B\n2 [C C] 0: a8 / 8: z8 / 12: z8\n1 [C C] 0: e16 / 8: b16 / 12: z16\n0 [C C] 0: d8 / 4: f8 / 8: f8 / 12: c8\nverse flute: bass, strum, pad, bells, drums B, second\nverse violin: bass, strum, pad, bells, drums B, second, sparkle\nverse flute: bass, strum, pad, bells, drums A, second, sparkle\nverse violin: bass, strum, pad, bells, drums A, second, sparkle\n|]"
+ }
+]

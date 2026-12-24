@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="398" viewBox="0 0 920 398" role="img" aria-labelledby="title description">
+    <title id="title">Qwen3 melody prediction by model size</title>
+    <desc id="description">Mean held-out melody loss in nats per token before and after QLoRA, lower is better.</desc>
+    <rect width="920" height="398" rx="16" fill="#f8f6f0"/>
+    <g font-family="system-ui,sans-serif" fill="#153e37">
+    <text x="34" y="46" font-family="Georgia,serif" font-size="29">Predicting unseen carol melodies</text>
+    <text x="34" y="75" font-size="15">Mean negative log likelihood · nats per token · lower is better</text>
+    <circle cx="664" cy="43" r="7" fill="#9f4233"/><text x="680" y="48">QLoRA</text>
+    <circle cx="785" cy="43" r="7" fill="#216353"/><text x="800" y="48">Frozen</text>
+<path d="M130.0 100V320" stroke="#d4d7cc"/><text x="130.0" y="342" text-anchor="middle" font-size="14">0.0</text>
+<path d="M250.0 100V320" stroke="#d4d7cc"/><text x="250.0" y="342" text-anchor="middle" font-size="14">0.5</text>
+<path d="M370.0 100V320" stroke="#d4d7cc"/><text x="370.0" y="342" text-anchor="middle" font-size="14">1.0</text>
+<path d="M490.0 100V320" stroke="#d4d7cc"/><text x="490.0" y="342" text-anchor="middle" font-size="14">1.5</text>
+<path d="M610.0 100V320" stroke="#d4d7cc"/><text x="610.0" y="342" text-anchor="middle" font-size="14">2.0</text>
+<path d="M730.0 100V320" stroke="#d4d7cc"/><text x="730.0" y="342" text-anchor="middle" font-size="14">2.5</text>
+<path d="M850.0 100V320" stroke="#d4d7cc"/><text x="850.0" y="342" text-anchor="middle" font-size="14">3.0</text>
+<text x="35" y="134" font-size="18">0.6B</text><path d="M623.559919504019 128H739.3763853953435" stroke="#b3bfae" stroke-width="4"/>
+<circle cx="623.559919504019" cy="128" r="8" fill="#9f4233"/><text x="609.559919504019" y="133" fill="#9f4233" font-size="15" font-weight="600" text-anchor="end">2.056</text>
+<circle cx="739.3763853953435" cy="128" r="8" fill="#216353"/><text x="753.3763853953435" y="133" fill="#216353" font-size="15" font-weight="600" text-anchor="start">2.539</text>
+<text x="35" y="189" font-size="18">1.7B</text><path d="M597.4622557713435 183H676.470038340642" stroke="#b3bfae" stroke-width="4"/>
+<circle cx="597.4622557713435" cy="183" r="8" fill="#9f4233"/><text x="583.4622557713435" y="188" fill="#9f4233" font-size="15" font-weight="600" text-anchor="end">1.948</text>
+<circle cx="676.470038340642" cy="183" r="8" fill="#216353"/><text x="690.470038340642" y="188" fill="#216353" font-size="15" font-weight="600" text-anchor="start">2.277</text>
+<text x="35" y="244" font-size="18">4B</text><path d="M530.4134996120747 238H622.3417806625366" stroke="#b3bfae" stroke-width="4"/>
+<circle cx="530.4134996120747" cy="238" r="8" fill="#9f4233"/><text x="516.4134996120747" y="243" fill="#9f4233" font-size="15" font-weight="600" text-anchor="end">1.668</text>
+<circle cx="622.3417806625366" cy="238" r="8" fill="#216353"/><text x="636.3417806625366" y="243" fill="#216353" font-size="15" font-weight="600" text-anchor="start">2.051</text>
+<text x="35" y="299" font-size="18">8B</text><path d="M500.01545539269074 293H577.4203487542959" stroke="#b3bfae" stroke-width="4"/>
+<circle cx="500.01545539269074" cy="293" r="8" fill="#9f4233"/><text x="486.01545539269074" y="298" fill="#9f4233" font-size="15" font-weight="600" text-anchor="end">1.542</text>
+<circle cx="577.4203487542959" cy="293" r="8" fill="#216353"/><text x="591.4203487542959" y="298" fill="#216353" font-size="15" font-weight="600" text-anchor="start">1.864</text>
+<text x="35" y="378" font-size="14">26 melody families · 5 grouped folds · 15 optimiser steps per fold · one seed</text></g></svg>

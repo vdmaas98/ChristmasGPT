@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="930" viewBox="0 0 1000 930" role="img" aria-labelledby="title desc">
+    <title id="title">Does the hymn stage help each carol?</title>
+    <desc id="desc">The bars show held-out loss after repeating carols minus loss after learning other hymns. Positive values favour the hymn stage.</desc>
+    <rect width="1000" height="930" rx="14" fill="#f8f6f0"/>
+    <g font-family="system-ui,sans-serif" fill="#153e37">
+    <text x="32" y="52" font-family="Georgia,serif" font-size="32">Which carols benefited from the hymn stage?</text>
+    <text x="32" y="86" font-size="17">Held-out melody loss difference · nats per token · equal update count</text>
+    <g font-size="15" font-weight="600">
+    <text x="32" y="129">Melody</text><text x="620" y="129" text-anchor="end" fill="#a13e31">← Repeated carols better</text>
+    <text x="656" y="129">Hymns first better →</text></g>
+    <path d="M638 143V872" stroke="#799589"/>
+<g><title>O Come, All Ye Faithful, fold 2, +0.3019</title>
+<text x="32" y="165" font-size="15">O Come, All Ye Faithful</text>
+<rect x="638.00" y="153" width="242.00" height="14" rx="2" fill="#176451"/>
+<text x="964" y="165" font-size="15" text-anchor="end" fill="#176451">+0.302</text></g>
+<g><title>Sing, O Sing, This Blessed Morn, fold 2, +0.2929</title>
+<text x="32" y="193" font-size="15">Sing, O Sing, This Blessed Morn</text>
+<rect x="638.00" y="181" width="234.77" height="14" rx="2" fill="#176451"/>
+<text x="964" y="193" font-size="15" text-anchor="end" fill="#176451">+0.293</text></g>
+<g><title>Now Praise We Christ, the Holy One, fold 0, +0.2761</title>
+<text x="32" y="221" font-size="15">Now Praise We Christ, the Holy One</text>
+<rect x="638.00" y="209" width="221.35" height="14" rx="2" fill="#176451"/>
+<text x="964" y="221" font-size="15" text-anchor="end" fill="#176451">+0.276</text></g>
+<g><title>I Heard The Bells On Christmas Day, fold 0, +0.2631</title>
+<text x="32" y="249" font-size="15">I Heard The Bells On Christmas Day</text>
+<rect x="638.00" y="237" width="210.91" height="14" rx="2" fill="#176451"/>
+<text x="964" y="249" font-size="15" text-anchor="end" fill="#176451">+0.263</text></g>
+<g><title>All Praise to Jesus&#x27; Hallowed Name, fold 2, +0.2599</title>
+<text x="32" y="277" font-size="15">All Praise to Jesus&#x27; Hallowed Name</text>
+<rect x="638.00" y="265" width="208.38" height="14" rx="2" fill="#176451"/>
+<text x="964" y="277" font-size="15" text-anchor="end" fill="#176451">+0.260</text></g>
+<g><title>O Blessed Jesus This, fold 1, +0.2084</title>
+<text x="32" y="305" font-size="15">O Blessed Jesus This</text>
+<rect x="638.00" y="293" width="167.09" height="14" rx="2" fill="#176451"/>
+<text x="964" y="305" font-size="15" text-anchor="end" fill="#176451">+0.208</text></g>
+<g><title>O Little Town of Bethlehem, fold 4, +0.2029</title>
+<text x="32" y="333" font-size="15">O Little Town of Bethlehem</text>
+<rect x="638.00" y="321" width="162.69" height="14" rx="2" fill="#176451"/>
+<text x="964" y="333" font-size="15" text-anchor="end" fill="#176451">+0.203</text></g>
+<g><title>To Shepherds As They Watched By Night, fold 1, +0.2029</title>
+<text x="32" y="361" font-size="15">To Shepherds As They Watched By Night</text>
+<rect x="638.00" y="349" width="162.62" height="14" rx="2" fill="#176451"/>
+<text x="964" y="361" font-size="15" text-anchor="end" fill="#176451">+0.203</text></g>
+<g><title>It Came Upon A Midnight Clear, fold 2, +0.1692</title>
+<text x="32" y="389" font-size="15">It Came Upon A Midnight Clear</text>
+<rect x="638.00" y="377" width="135.67" height="14" rx="2" fill="#176451"/>
+<text x="964" y="389" font-size="15" text-anchor="end" fill="#176451">+0.169</text></g>
+<g><title>Far, Far Away On Judea&#x27;s Plains, fold 0, +0.1524</title>
+<text x="32" y="417" font-size="15">Far, Far Away On Judea&#x27;s Plains</text>
+<rect x="638.00" y="405" width="122.20" height="14" rx="2" fill="#176451"/>
+<text x="964" y="417" font-size="15" text-anchor="end" fill="#176451">+0.152</text></g>
+<g><title>Come, Your Hearts and Voices Raising, fold 4, +0.1483</title>
+<text x="32" y="445" font-size="15">Come, Your Hearts and Voices Raising</text>
+<rect x="638.00" y="433" width="118.85" height="14" rx="2" fill="#176451"/>
+<text x="964" y="445" font-size="15" text-anchor="end" fill="#176451">+0.148</text></g>
+<g><title>Gentle Mary Laid Her Child, fold 2, +0.1435</title>
+<text x="32" y="473" font-size="15">Gentle Mary Laid Her Child</text>
+<rect x="638.00" y="461" width="115.01" height="14" rx="2" fill="#176451"/>
+<text x="964" y="473" font-size="15" text-anchor="end" fill="#176451">+0.143</text></g>
+<g><title>All My Heart This Night Rejoices, fold 1, +0.1318</title>
+<text x="32" y="501" font-size="15">All My Heart This Night Rejoices</text>
+<rect x="638.00" y="489" width="105.69" height="14" rx="2" fill="#176451"/>
+<text x="964" y="501" font-size="15" text-anchor="end" fill="#176451">+0.132</text></g>
+<g><title>Hark! The Herald Angels Sing, fold 4, +0.1313</title>
+<text x="32" y="529" font-size="15">Hark! The Herald Angels Sing</text>
+<rect x="638.00" y="517" width="105.28" height="14" rx="2" fill="#176451"/>
+<text x="964" y="529" font-size="15" text-anchor="end" fill="#176451">+0.131</text></g>
+<g><title>Angels From the Realms of Glory, fold 0, +0.1214</title>
+<text x="32" y="557" font-size="15">Angels From the Realms of Glory</text>
+<rect x="638.00" y="545" width="97.36" height="14" rx="2" fill="#176451"/>
+<text x="964" y="557" font-size="15" text-anchor="end" fill="#176451">+0.121</text></g>
+<g><title>The First Noel, fold 3, +0.1201</title>
+<text x="32" y="585" font-size="15">The First Noel</text>
+<rect x="638.00" y="573" width="96.26" height="14" rx="2" fill="#176451"/>
+<text x="964" y="585" font-size="15" text-anchor="end" fill="#176451">+0.120</text></g>
+<g><title>Silent Night, fold 1, +0.1030</title>
+<text x="32" y="613" font-size="15">Silent Night</text>
+<rect x="638.00" y="601" width="82.60" height="14" rx="2" fill="#176451"/>
+<text x="964" y="613" font-size="15" text-anchor="end" fill="#176451">+0.103</text></g>
+<g><title>See Amid the Winter&#x27;s Snow, fold 0, +0.0934</title>
+<text x="32" y="641" font-size="15">See Amid the Winter&#x27;s Snow</text>
+<rect x="638.00" y="629" width="74.89" height="14" rx="2" fill="#176451"/>
+<text x="964" y="641" font-size="15" text-anchor="end" fill="#176451">+0.093</text></g>
+<g><title>There Came a Message From the Sky, fold 4, +0.0828</title>
+<text x="32" y="669" font-size="15">There Came a Message From the Sky</text>
+<rect x="638.00" y="657" width="66.34" height="14" rx="2" fill="#176451"/>
+<text x="964" y="669" font-size="15" text-anchor="end" fill="#176451">+0.083</text></g>
+<g><title>What Child Is This?, fold 0, +0.0802</title>
+<text x="32" y="697" font-size="15">What Child Is This?</text>
+<rect x="638.00" y="685" width="64.28" height="14" rx="2" fill="#176451"/>
+<text x="964" y="697" font-size="15" text-anchor="end" fill="#176451">+0.080</text></g>
+<g><title>Joy to the World, fold 3, +0.0674</title>
+<text x="32" y="725" font-size="15">Joy to the World</text>
+<rect x="638.00" y="713" width="54.02" height="14" rx="2" fill="#176451"/>
+<text x="964" y="725" font-size="15" text-anchor="end" fill="#176451">+0.067</text></g>
+<g><title>Angels We Have Heard On High, fold 3, +0.0657</title>
+<text x="32" y="753" font-size="15">Angels We Have Heard On High</text>
+<rect x="638.00" y="741" width="52.66" height="14" rx="2" fill="#176451"/>
+<text x="964" y="753" font-size="15" text-anchor="end" fill="#176451">+0.066</text></g>
+<g><title>In The Bleak MidWinter, fold 1, +0.0632</title>
+<text x="32" y="781" font-size="15">In The Bleak MidWinter</text>
+<rect x="638.00" y="769" width="50.67" height="14" rx="2" fill="#176451"/>
+<text x="964" y="781" font-size="15" text-anchor="end" fill="#176451">+0.063</text></g>
+<g><title>Of The Father&#x27;s Love Begotten, fold 3, +0.0449</title>
+<text x="32" y="809" font-size="15">Of The Father&#x27;s Love Begotten</text>
+<rect x="638.00" y="797" width="36.01" height="14" rx="2" fill="#176451"/>
+<text x="964" y="809" font-size="15" text-anchor="end" fill="#176451">+0.045</text></g>
+<g><title>God Rest Ye Merry Gentlemen, fold 3, +0.0328</title>
+<text x="32" y="837" font-size="15">God Rest Ye Merry Gentlemen</text>
+<rect x="638.00" y="825" width="26.31" height="14" rx="2" fill="#176451"/>
+<text x="964" y="837" font-size="15" text-anchor="end" fill="#176451">+0.033</text></g>
+<g><title>Let Our Gladness Have No End, fold 4, -0.0809</title>
+<text x="32" y="865" font-size="15">Let Our Gladness Have No End</text>
+<rect x="573.14" y="853" width="64.86" height="14" rx="2" fill="#a13e31"/>
+<text x="964" y="865" font-size="15" text-anchor="end" fill="#a13e31">-0.081</text></g>
+<text x="32" y="906" font-size="15">Qwen3-8B · 40 updates per condition · 26 families across five folds · one seed</text></g></svg>

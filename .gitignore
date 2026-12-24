@@ -1,0 +1,28 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+.env
+.env.*
+*.pem
+.aws/
+data/
+checkpoints/
+runs/
+
+.hf/
+/outputs/
+/transfer-output/
+/folk-output/
+.venv-live/
+
+# Recorded from macOS instruments: made locally by app/render_sounds.py, not for redistribution.
+/app/site/sounds/
+# Training tunes and hand-arranged demos, not written by the model.
+/examples/songs/
+/examples/arrangements/
+/examples/band/

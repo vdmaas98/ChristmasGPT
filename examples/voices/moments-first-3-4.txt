@@ -1,0 +1,23 @@
+M:3/4
+L:1/16
+K:C
+N:start 0 end 12 bars 18
+18 [C C Am] 0: E8 C,8 G8 C8 / 8: c4 A,4 E4 C4
+17 [G G Dm] 0: d4 B,4 G4 D4 / 4: d4 G,4 G4 B,4 / 8: d4 F,4 A4 A,4
+16 [C C C] 0: c12 E,12 G12 C12
+15 [C Dm Am] 0: e4 C,4 G4 C4 / 4: d4 D,4 F4 D4 / 8: c4 A,4 E4 C4
+14 [E7 Am C] 0: d4 ^G,4 E4 B,4 / 4: c4 A,4 E4 C4 / 8: G4 C,4 E4 C4
+13 [Am G7 C] 0: A4 C,4 E4 C4 / 4: B4 G,4 D4 B,4 / 8: c4 C,4 E4 G,4
+12 [G G Am] 0: d8 G,8 G8 B,8 / 8: c4 A,4 E4 C4
+11 [Dm Dm Dm] 0: d8 D,8 F8 A,8 / 8: f4 D,4 F4 A,4
+10 [G G Dm] 0: g4 G,4 B4 D4 / 4: g4 G,4 B4 D4 / 8: f4 D,4 A4 D4
+9 [C G Dm] 0: e4 C,4 G4 E4 / 4: d4 G,4 B4 G4 / 8: c4 A,4 A4 F4
+8 [G7 G7 G7] 0: d12 G,12 B12 G12
+7 [C Am Am] 0: e4 C,4 G4 C4 / 4: e4 C,4 G4 C4 / 8: e4 A,4 G4 C4
+6 [E7 Am C] 0: d4 ^G,4 E4 B,4 / 4: c4 A,4 E4 C4 / 8: G4 C,4 E4 C4
+5 [Am G7 C] 0: A4 C,4 E4 C4 / 4: B4 G,4 D4 B,4 / 8: c4 C,4 E4 G,4
+4 [G G G] 0: d8 G,8 G8 B,8 / 8: G4 G,4 B4 D4
+3 [Dm C Dm] 0: d8 F,8 A8 D8 / 8: d4 F,4 A4 D4
+2 [G G7 Am] 0: d4 B,4 G4 D4 / 4: d4 G,4 B4 B,4 / 8: c4 A,4 E4 C4
+1 [G G G] 0: G12 G,12 D12 B,12
+|]

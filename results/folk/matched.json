@@ -1,0 +1,474 @@
+{
+  "nll": {
+    "folk": 1.3094806579443126,
+    "repeated": 1.3762610669319446,
+    "folk_before_carols": 1.2938430378070245,
+    "repeated_before_carols": 2.481157559614915
+  },
+  "primary": {
+    "reduction": 0.06678040898763217,
+    "wins": 17,
+    "percentile95": [
+      0.02567196024151949,
+      0.10907098564964074
+    ]
+  },
+  "before_carols": {
+    "reduction": 1.1873145218078907,
+    "wins": 26,
+    "percentile95": [
+      1.0187836416065692,
+      1.3627034781070855
+    ]
+  },
+  "checkpoints": {
+    "64": 1.3399835779116704,
+    "128": 1.7536531755557427,
+    "192": 2.7175912306858945,
+    "256": 3.5303819362933817
+  },
+  "best_checkpoint": {
+    "folk": {
+      "reduction": 0.03050291996735793,
+      "wins": 14,
+      "percentile95": [
+        -0.019091180711984637,
+        0.08207160039589954
+      ]
+    },
+    "folk_before_carols": {
+      "reduction": 0.04614054010464595,
+      "wins": 19,
+      "percentile95": [
+        0.01439296780870511,
+        0.07991008764276135
+      ]
+    }
+  },
+  "tokens": {
+    "folk": 369737,
+    "repeated": 272929
+  },
+  "per_tune": {
+    "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632": {
+      "fold": 0,
+      "folk": 1.5596096515655518,
+      "repeated": 1.4857966899871826,
+      "folk_before_carols": 1.3648301362991333,
+      "repeated_before_carols": 2.7227165699005127
+    },
+    "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d": {
+      "fold": 0,
+      "folk": 1.3548519611358643,
+      "repeated": 1.4926764965057373,
+      "folk_before_carols": 1.4695969820022583,
+      "repeated_before_carols": 2.390673875808716
+    },
+    "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16": {
+      "fold": 0,
+      "folk": 1.325279951095581,
+      "repeated": 1.2951688766479492,
+      "folk_before_carols": 1.237745761871338,
+      "repeated_before_carols": 1.8981103897094727
+    },
+    "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004": {
+      "fold": 0,
+      "folk": 1.9788916110992432,
+      "repeated": 1.9409834146499634,
+      "folk_before_carols": 1.8674678802490234,
+      "repeated_before_carols": 3.388530731201172
+    },
+    "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289": {
+      "fold": 0,
+      "folk": 0.6655240654945374,
+      "repeated": 0.7149838805198669,
+      "folk_before_carols": 0.6687068343162537,
+      "repeated_before_carols": 1.472622036933899
+    },
+    "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e": {
+      "fold": 0,
+      "folk": 0.8196119666099548,
+      "repeated": 1.0205118656158447,
+      "folk_before_carols": 0.8106992840766907,
+      "repeated_before_carols": 1.9438401460647583
+    },
+    "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174": {
+      "fold": 1,
+      "folk": 1.224837064743042,
+      "repeated": 1.2233129739761353,
+      "folk_before_carols": 1.1977252960205078,
+      "repeated_before_carols": 2.350625514984131
+    },
+    "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40": {
+      "fold": 1,
+      "folk": 1.4719679355621338,
+      "repeated": 1.842856526374817,
+      "folk_before_carols": 1.5479152202606201,
+      "repeated_before_carols": 3.517033100128174
+    },
+    "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a": {
+      "fold": 1,
+      "folk": 1.6564505100250244,
+      "repeated": 1.622435450553894,
+      "folk_before_carols": 1.639648675918579,
+      "repeated_before_carols": 2.9116244316101074
+    },
+    "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155": {
+      "fold": 1,
+      "folk": 1.2940446138381958,
+      "repeated": 1.224018931388855,
+      "folk_before_carols": 1.2205557823181152,
+      "repeated_before_carols": 2.393690824508667
+    },
+    "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb": {
+      "fold": 1,
+      "folk": 1.1563397645950317,
+      "repeated": 1.2659451961517334,
+      "folk_before_carols": 1.2009865045547485,
+      "repeated_before_carols": 1.9156489372253418
+    },
+    "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00": {
+      "fold": 2,
+      "folk": 2.0548794269561768,
+      "repeated": 1.9027982950210571,
+      "folk_before_carols": 1.9340046644210815,
+      "repeated_before_carols": 4.4161481857299805
+    },
+    "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2": {
+      "fold": 2,
+      "folk": 0.9905372262001038,
+      "repeated": 0.9794449806213379,
+      "folk_before_carols": 0.9840444326400757,
+      "repeated_before_carols": 1.782329797744751
+    },
+    "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687": {
+      "fold": 2,
+      "folk": 1.0337858200073242,
+      "repeated": 1.1331639289855957,
+      "folk_before_carols": 1.0521321296691895,
+      "repeated_before_carols": 1.7902264595031738
+    },
+    "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4": {
+      "fold": 2,
+      "folk": 1.61216139793396,
+      "repeated": 1.681186556816101,
+      "folk_before_carols": 1.6439849138259888,
+      "repeated_before_carols": 2.8031132221221924
+    },
+    "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691": {
+      "fold": 2,
+      "folk": 1.6049240827560425,
+      "repeated": 1.5725767612457275,
+      "folk_before_carols": 1.5535857677459717,
+      "repeated_before_carols": 2.782111406326294
+    },
+    "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579": {
+      "fold": 3,
+      "folk": 1.0119287967681885,
+      "repeated": 1.0540333986282349,
+      "folk_before_carols": 0.9906704425811768,
+      "repeated_before_carols": 1.9227033853530884
+    },
+    "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3": {
+      "fold": 3,
+      "folk": 1.239132046699524,
+      "repeated": 1.4392297267913818,
+      "folk_before_carols": 1.249112606048584,
+      "repeated_before_carols": 2.629274606704712
+    },
+    "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf": {
+      "fold": 3,
+      "folk": 1.2786604166030884,
+      "repeated": 1.4711480140686035,
+      "folk_before_carols": 1.3725136518478394,
+      "repeated_before_carols": 2.6717731952667236
+    },
+    "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece": {
+      "fold": 3,
+      "folk": 1.9941984415054321,
+      "repeated": 2.073535203933716,
+      "folk_before_carols": 1.8804854154586792,
+      "repeated_before_carols": 3.5422823429107666
+    },
+    "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b": {
+      "fold": 3,
+      "folk": 0.7463763356208801,
+      "repeated": 0.7807513475418091,
+      "folk_before_carols": 0.8256801962852478,
+      "repeated_before_carols": 1.4466357231140137
+    },
+    "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898": {
+      "fold": 4,
+      "folk": 1.139103651046753,
+      "repeated": 1.212349534034729,
+      "folk_before_carols": 1.165531039237976,
+      "repeated_before_carols": 1.7523380517959595
+    },
+    "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf": {
+      "fold": 4,
+      "folk": 1.071837067604065,
+      "repeated": 1.1839138269424438,
+      "folk_before_carols": 1.0417321920394897,
+      "repeated_before_carols": 1.7554206848144531
+    },
+    "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b": {
+      "fold": 4,
+      "folk": 1.2093313932418823,
+      "repeated": 1.343643069267273,
+      "folk_before_carols": 1.2711889743804932,
+      "repeated_before_carols": 2.8880739212036133
+    },
+    "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002": {
+      "fold": 4,
+      "folk": 1.3797045946121216,
+      "repeated": 1.5453842878341675,
+      "folk_before_carols": 1.3663017749786377,
+      "repeated_before_carols": 2.5941319465637207
+    },
+    "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911": {
+      "fold": 4,
+      "folk": 1.1725273132324219,
+      "repeated": 1.2809385061264038,
+      "folk_before_carols": 1.0830724239349365,
+      "repeated_before_carols": 2.8284170627593994
+    }
+  },
+  "strict": {
+    "passes": 0,
+    "count": 16,
+    "failures": {
+      "bar lengths": 4,
+      "unsupported notation": 12
+    }
+  },
+  "post_hoc": {
+    "passes": 0,
+    "readable": 15,
+    "full_bars": 149,
+    "bars": 275,
+    "mean_share": 0.5251128718775777,
+    "failures": {
+      "bar lengths": 15,
+      "unsupported notation": 1
+    }
+  },
+  "historical": {
+    "regular_closed": 1,
+    "regular": 2,
+    "mean_distinct": 7,
+    "max_carol": 5,
+    "max_hymn": 7,
+    "raw": [
+      {
+        "regular": false,
+        "parsed": true,
+        "closed": true
+      },
+      {
+        "regular": false,
+        "parsed": true,
+        "closed": true
+      },
+      {
+        "regular": true,
+        "parsed": true,
+        "closed": true
+      },
+      {
+        "regular": true,
+        "parsed": true,
+        "closed": false
+      },
+      {
+        "regular": false,
+        "parsed": true,
+        "closed": true
+      },
+      {
+        "regular": false,
+        "parsed": true,
+        "closed": true
+      },
+      {
+        "regular": false,
+        "parsed": true,
+        "closed": true
+      },
+      {
+        "regular": false,
+        "parsed": true,
+        "closed": true
+      }
+    ],
+    "bars": [
+      {
+        "regular": true,
+        "parsed": true,
+        "closed": true,
+        "contemporary": {
+          "shared": 1,
+          "title": "snow-day-parade"
+        },
+        "tunebook": {
+          "shared": 3,
+          "title": "Jingle Bells"
+        },
+        "hymns": {
+          "shared": 3,
+          "title": "f37889649c983801ef3a04727594fc242f091097bf77678384bf835966c438c0"
+        },
+        "distinct": 6,
+        "shared": 2,
+        "closest": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+        "transitions": 13
+      },
+      {
+        "regular": true,
+        "parsed": true,
+        "closed": true,
+        "contemporary": {
+          "shared": 2,
+          "title": "snow-day-parade"
+        },
+        "tunebook": {
+          "shared": 4,
+          "title": "O Come, O Come Emmanuel"
+        },
+        "hymns": {
+          "shared": 4,
+          "title": "c12a35f2b5260cd7d1cdc1689c1f3640c3a16657cac5494bc32e3232f7f45616"
+        },
+        "distinct": 5,
+        "shared": 4,
+        "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+        "transitions": 31
+      },
+      {
+        "regular": true,
+        "parsed": true,
+        "closed": true,
+        "contemporary": {
+          "shared": 3,
+          "title": "snow-day-parade"
+        },
+        "tunebook": {
+          "shared": 5,
+          "title": "O Little Town of Bethlehem"
+        },
+        "hymns": {
+          "shared": 4,
+          "title": "b0ea47fd348b77852b5d77ace600613d095297c1d6e7e3bb873eecf3149dab2e"
+        },
+        "distinct": 8,
+        "shared": 5,
+        "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+        "transitions": 27
+      },
+      {
+        "regular": true,
+        "parsed": true,
+        "closed": true,
+        "contemporary": {
+          "shared": 2,
+          "title": "snow-day-parade"
+        },
+        "tunebook": {
+          "shared": 4,
+          "title": "Zither Carol"
+        },
+        "hymns": {
+          "shared": 7,
+          "title": "1148c105bb2c86f0553c3a40d53a9b3acf79a12026b5fcbc28163b93bf08117a"
+        },
+        "distinct": 8,
+        "shared": 3,
+        "closest": "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+        "transitions": 20
+      },
+      {
+        "regular": true,
+        "parsed": true,
+        "closed": true,
+        "contemporary": {
+          "shared": 2,
+          "title": "fireside-cafe-jazz"
+        },
+        "tunebook": {
+          "shared": 3,
+          "title": "Rocking Carol"
+        },
+        "hymns": {
+          "shared": 4,
+          "title": "35d03d65f336a62fb7a049f0a5f89cf5a9413200ed04dcf42aacd84cdfba67a7"
+        },
+        "distinct": 8,
+        "shared": 3,
+        "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+        "transitions": 15
+      },
+      {
+        "regular": true,
+        "parsed": true,
+        "closed": true,
+        "contemporary": {
+          "shared": 2,
+          "title": "fireside-cafe-jazz"
+        },
+        "tunebook": {
+          "shared": 4,
+          "title": "O Come, O Come Emmanuel"
+        },
+        "hymns": {
+          "shared": 5,
+          "title": "32baed7fb2d8bcb12a6dd271cc2f37ab7edab97e3b411ef1b23828eedc9133aa"
+        },
+        "distinct": 6,
+        "shared": 4,
+        "closest": "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+        "transitions": 18
+      },
+      {
+        "regular": true,
+        "parsed": true,
+        "closed": true,
+        "contemporary": {
+          "shared": 2,
+          "title": "snow-day-parade"
+        },
+        "tunebook": {
+          "shared": 3,
+          "title": "We Three Kings Of Orient Are"
+        },
+        "hymns": {
+          "shared": 4,
+          "title": "946b6630335ee9ed500dc59c9ea1bd386a8b4fe602724da449d41929574d83ec"
+        },
+        "distinct": 8,
+        "shared": 4,
+        "closest": "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+        "transitions": 26
+      },
+      {
+        "regular": true,
+        "parsed": true,
+        "closed": true,
+        "contemporary": {
+          "shared": 2,
+          "title": "fireside-cafe-jazz"
+        },
+        "tunebook": {
+          "shared": 4,
+          "title": "Mary Had a Baby"
+        },
+        "hymns": {
+          "shared": 5,
+          "title": "f37889649c983801ef3a04727594fc242f091097bf77678384bf835966c438c0"
+        },
+        "distinct": 7,
+        "shared": 3,
+        "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+        "transitions": 23
+      }
+    ]
+  }
+}

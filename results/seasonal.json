@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "candidate": 50,
+    "overlap": 13
+  },
+  "modern": [
+    {
+      "title": "fireside-cafe-jazz",
+      "track": "tpt:",
+      "notes": 51,
+      "nearest": "Open Now Thy Gates of Beauty",
+      "similarity": 0.5053
+    },
+    {
+      "title": "christmas-eve-lights",
+      "track": "fl:",
+      "notes": 43,
+      "nearest": "fireside-cafe-jazz",
+      "similarity": 0.4783
+    },
+    {
+      "title": "snow-day-parade",
+      "track": "flute:",
+      "notes": 114,
+      "nearest": "My Jesus, As Thou Wilt",
+      "similarity": 0.4046
+    }
+  ]
+}

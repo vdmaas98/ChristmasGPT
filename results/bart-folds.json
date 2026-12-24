@@ -1,0 +1,1785 @@
+{
+  "config": {
+    "seed": 42,
+    "batch": 4,
+    "epochs": 3,
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "clip": 1.0
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "split": {
+        "christmas": [
+          "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+          "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+          "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+          "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+          "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+          "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+          "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+          "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911"
+        ],
+        "hymns": [
+          "3e7a184a2e4c7d924a5196e528e189e8365c2b143dc6ff8269d1d5993f85704b",
+          "6d84548aae1172b6375e28315879986dc3d25a3073df41e0d23058cd1a4d6b77",
+          "42fc070056bab980d4a52d558433b8b1b630182d003ae4063d33ab888043d0ad",
+          "6f7c1b1d72ad11ca49c62c90db4126d57046b417337c83dc1fdd2aa586d9728d",
+          "35d03d65f336a62fb7a049f0a5f89cf5a9413200ed04dcf42aacd84cdfba67a7",
+          "63cd6268714a4c3bd78c7442474637ec8e1824360c7aa09d9dda808900f1dc43",
+          "2bddca5ec3d76f975d4d7841270e2f4d2abd108fab8a397fb23fa2f0f3f36fb4",
+          "3fb8ffc9106baabf567f6ac1d38ce3fc36e10069066c8bd5449fe1535752f3cd",
+          "4ff31d896e248405e74786619df3f8ac467384619c13efef1d01cf7a303b233b",
+          "257f3754778b16a17a4c06e2dbecb2533d5037f7ff5ae87f5b929d3e68d77f70",
+          "7e3ae53b0105a9e987f852833eff5fb10f1860a78c7d1e7ee343eef790a89bec",
+          "08d2336523e6b08dc987f291071dc04f4e39aeecedd4c293dcde3ea6844613b6",
+          "329d5a5f26de21b96724677d70a3dc0ca9da036ca1fc46e68a2b4c907a04697c",
+          "1505d45b5ad3dee0de5a97e603a10c4556747939a9829515409a0b4f9ee1fdc5",
+          "6a2794450cffa4eaa0952ab87842b0853e942e3767d23fb656fd1ae66e6edd1e",
+          "284218f0bf691a6b1c81650fba45e9a2f6aec5d35c573e3c38f37a3dccc8dd24",
+          "17e78f82dffc714f1b84b61551a9d9afb1ad23b5b1cf09a67ad2b6ee24bebce2",
+          "60574d32090d4d2e5cff2c7b95404bc038174d42f70eb2053cce6f1b153a4979",
+          "f72f92030100c275b7ed0fe8300131786a1fb03cd23b83163ddc73d0e092f4f8",
+          "7a73a9301a1f1bb1692cbb7e74e7d4542620acdc2c045b5b2f42de26a74c3f1b"
+        ],
+        "validation": [
+          "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+          "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+          "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+          "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+          "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+          "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e"
+        ]
+      },
+      "frozen": [
+        {
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 2.643566131591797,
+                "body": 1.8209002017974854
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.8865437507629395,
+                "body": 2.3811702728271484
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 2.6672494411468506,
+                "body": 1.663303256034851
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 3.096804618835449,
+                "body": 2.129432439804077
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 1.8173168897628784,
+                "body": 1.0924204587936401
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.891969919204712,
+                "body": 1.435046911239624
+              }
+            ],
+            "body": 1.753712256749471,
+            "nll": 2.5005751252174377
+          }
+        }
+      ],
+      "christmas": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.5603511333465576,
+            2.169726610183716,
+            2.486717700958252,
+            2.031795024871826,
+            2.244290351867676
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 2.2657835483551025,
+                "body": 1.6575548648834229
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.535296678543091,
+                "body": 2.17059326171875
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 2.308236598968506,
+                "body": 1.5410683155059814
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 2.6769485473632812,
+                "body": 1.9731959104537964
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 1.5045368671417236,
+                "body": 0.9271875023841858
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.6275594234466553,
+                "body": 1.2555065155029297
+              }
+            ],
+            "body": 1.5875177284081776,
+            "nll": 2.15306027730306
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            1.9878942966461182,
+            1.9948667287826538,
+            2.2035677433013916,
+            1.577043056488037,
+            2.0306661128997803
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 1.9212580919265747,
+                "body": 1.5323512554168701
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.212930917739868,
+                "body": 1.994424819946289
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 1.96505606174469,
+                "body": 1.4408358335494995
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 2.2916338443756104,
+                "body": 1.8571025133132935
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 1.2274233102798462,
+                "body": 0.802681028842926
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.3765416145324707,
+                "body": 1.091933250427246
+              }
+            ],
+            "body": 1.4532214502493541,
+            "nll": 1.8324739734331768
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.7948811054229736,
+            1.7284307479858398,
+            1.3675378561019897,
+            1.6641974449157715,
+            1.7086187601089478
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 1.6181563138961792,
+                "body": 1.4353777170181274
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 1.9558916091918945,
+                "body": 1.8874355554580688
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 1.6402889490127563,
+                "body": 1.3645910024642944
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 1.960117220878601,
+                "body": 1.7814090251922607
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 0.9957463145256042,
+                "body": 0.7215102314949036
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.1840357780456543,
+                "body": 0.9833144545555115
+              }
+            ],
+            "body": 1.3622729976971943,
+            "nll": 1.5590393642584484
+          }
+        }
+      ],
+      "hymns": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.6032168865203857,
+            2.222325563430786,
+            2.291154623031616,
+            1.9693894386291504,
+            1.7847440242767334
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 2.2565906047821045,
+                "body": 1.6556951999664307
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.5640406608581543,
+                "body": 2.2117862701416016
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 2.295170783996582,
+                "body": 1.5377291440963745
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 2.6622073650360107,
+                "body": 1.9763790369033813
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 1.494562029838562,
+                "body": 0.9221148490905762
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.6608946323394775,
+                "body": 1.2971781492233276
+              }
+            ],
+            "body": 1.6001471082369487,
+            "nll": 2.1555776794751487
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            2.017435312271118,
+            1.84065842628479,
+            1.9213448762893677,
+            1.8340811729431152,
+            1.6574066877365112
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 1.8976184129714966,
+                "body": 1.5224610567092896
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.284468173980713,
+                "body": 2.095499038696289
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 1.934574007987976,
+                "body": 1.4348149299621582
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 2.263322591781616,
+                "body": 1.8580456972122192
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 1.2103792428970337,
+                "body": 0.7974328398704529
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.4614551067352295,
+                "body": 1.1930373907089233
+              }
+            ],
+            "body": 1.483548492193222,
+            "nll": 1.8419695893923442
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.4528707265853882,
+            1.6064485311508179,
+            1.672935962677002,
+            1.5179845094680786,
+            1.5324068069458008
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 1.593887448310852,
+                "body": 1.42067289352417
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.0667731761932373,
+                "body": 2.034240961074829
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 1.6042646169662476,
+                "body": 1.3519946336746216
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 1.9282466173171997,
+                "body": 1.775403380393982
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 0.9771814346313477,
+                "body": 0.7135014533996582
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.3105214834213257,
+                "body": 1.1283631324768066
+              }
+            ],
+            "body": 1.404029409090678,
+            "nll": 1.580145796140035
+          }
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "split": {
+        "christmas": [
+          "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+          "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+          "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+          "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+          "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+          "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+          "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+          "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+          "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+          "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e"
+        ],
+        "hymns": [
+          "e227372660fac3eef6b01d7034f2ae8c1c523bd8c1cefe1fae56d6bc67fb63ae",
+          "1c9fe661226dd7ec8c25aee473e4af10a51126446a2757b0fcfbfc0960525563",
+          "42fc070056bab980d4a52d558433b8b1b630182d003ae4063d33ab888043d0ad",
+          "6f7c1b1d72ad11ca49c62c90db4126d57046b417337c83dc1fdd2aa586d9728d",
+          "4ff31d896e248405e74786619df3f8ac467384619c13efef1d01cf7a303b233b",
+          "63cd6268714a4c3bd78c7442474637ec8e1824360c7aa09d9dda808900f1dc43",
+          "dac45cf7791f9b3b1711438a4fee45a4f5c6dd9832014b6add526ae8ca292ffb",
+          "0c86da8a090dccc565dd682bc4cd729956d6fbb4a5a8a28adcfe0beff5805d53",
+          "b33c7d56f4aab6614e69b179e15b1945c72db1b8bf8f39bc71bcc8b1f485dcbb",
+          "2fee031e06d0999c730e148c82b45e39d9778cf78cc61d4ce7baceaa904444f9",
+          "8d2096ee28cfa1952f302f92f01688dcd4ed582e792ac877efa95ccf24752214",
+          "08d2336523e6b08dc987f291071dc04f4e39aeecedd4c293dcde3ea6844613b6",
+          "446dd467ece151f5cf3e5abfa880103caa181fcbbbe65afc99a00b1ff62db126",
+          "69accc526a44586bf25048d6a158c556346c1ed064f9484e60df9c6171433788",
+          "6a2794450cffa4eaa0952ab87842b0853e942e3767d23fb656fd1ae66e6edd1e",
+          "19e0663c969ea25be995c0eaf40699f6629f7ac624dcf2f622a1f0eb525bc460",
+          "eeebabd3b4c177385bc631582e2132c20c375122ea4e2d5a380f378a0b0f23d2",
+          "60574d32090d4d2e5cff2c7b95404bc038174d42f70eb2053cce6f1b153a4979",
+          "f72f92030100c275b7ed0fe8300131786a1fb03cd23b83163ddc73d0e092f4f8",
+          "ead053ca47f766e59fe4c018d7e38464cca8261ed1e8ec9147829ee9d0a9477d",
+          "eeb280bb31a01004d3ef6f033f66a0bb87f4649f4a1e74a12a3b5ff97287b19e"
+        ],
+        "validation": [
+          "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+          "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+          "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb"
+        ]
+      },
+      "frozen": [
+        {
+          "validation": {
+            "per_song": [
+              {
+                "title": "All My Heart This Night Rejoices",
+                "nll": 2.479278802871704,
+                "body": 1.4796960353851318
+              },
+              {
+                "title": "To Shepherds As They Watched By Night",
+                "nll": 2.77516770362854,
+                "body": 1.667290449142456
+              },
+              {
+                "title": "In The Bleak MidWinter",
+                "nll": 3.331432580947876,
+                "body": 2.924057722091675
+              },
+              {
+                "title": "O Blessed Jesus This",
+                "nll": 2.3411879539489746,
+                "body": 1.5939576625823975
+              },
+              {
+                "title": "Silent Night",
+                "nll": 2.2802469730377197,
+                "body": 1.7091751098632812
+              }
+            ],
+            "body": 1.8748353958129882,
+            "nll": 2.641462802886963
+          }
+        }
+      ],
+      "christmas": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.7104275226593018,
+            2.172106981277466,
+            2.5591673851013184,
+            1.836783766746521,
+            2.1022541522979736,
+            1.7560126781463623
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All My Heart This Night Rejoices",
+                "nll": 1.9999117851257324,
+                "body": 1.2505826950073242
+              },
+              {
+                "title": "To Shepherds As They Watched By Night",
+                "nll": 2.3541126251220703,
+                "body": 1.5976672172546387
+              },
+              {
+                "title": "In The Bleak MidWinter",
+                "nll": 2.847372055053711,
+                "body": 2.5914509296417236
+              },
+              {
+                "title": "O Blessed Jesus This",
+                "nll": 1.9307819604873657,
+                "body": 1.3823256492614746
+              },
+              {
+                "title": "Silent Night",
+                "nll": 1.877528429031372,
+                "body": 1.442962408065796
+              }
+            ],
+            "body": 1.6529977798461915,
+            "nll": 2.2019413709640503
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            2.026538848876953,
+            1.849534273147583,
+            2.1432721614837646,
+            1.636069416999817,
+            1.4628329277038574,
+            1.6869409084320068
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All My Heart This Night Rejoices",
+                "nll": 1.6021900177001953,
+                "body": 1.1116780042648315
+              },
+              {
+                "title": "To Shepherds As They Watched By Night",
+                "nll": 1.9647775888442993,
+                "body": 1.5469688177108765
+              },
+              {
+                "title": "In The Bleak MidWinter",
+                "nll": 2.453606367111206,
+                "body": 2.3594210147857666
+              },
+              {
+                "title": "O Blessed Jesus This",
+                "nll": 1.606797218322754,
+                "body": 1.2670831680297852
+              },
+              {
+                "title": "Silent Night",
+                "nll": 1.5394068956375122,
+                "body": 1.250171184539795
+              }
+            ],
+            "body": 1.507064437866211,
+            "nll": 1.8333556175231933
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.7161816358566284,
+            1.7095694541931152,
+            1.2941652536392212,
+            1.324155330657959,
+            1.56631600856781,
+            1.9194157123565674
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All My Heart This Night Rejoices",
+                "nll": 1.3142048120498657,
+                "body": 1.048753261566162
+              },
+              {
+                "title": "To Shepherds As They Watched By Night",
+                "nll": 1.6450694799423218,
+                "body": 1.5083204507827759
+              },
+              {
+                "title": "In The Bleak MidWinter",
+                "nll": 2.1569809913635254,
+                "body": 2.204693078994751
+              },
+              {
+                "title": "O Blessed Jesus This",
+                "nll": 1.3746633529663086,
+                "body": 1.2158448696136475
+              },
+              {
+                "title": "Silent Night",
+                "nll": 1.3153793811798096,
+                "body": 1.1457353830337524
+              }
+            ],
+            "body": 1.4246694087982177,
+            "nll": 1.5612596035003663
+          }
+        }
+      ],
+      "hymns": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.2301340103149414,
+            2.0417463779449463,
+            2.747821807861328,
+            1.9704598188400269,
+            2.2265753746032715,
+            1.7975102663040161
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All My Heart This Night Rejoices",
+                "nll": 2.0172808170318604,
+                "body": 1.2739845514297485
+              },
+              {
+                "title": "To Shepherds As They Watched By Night",
+                "nll": 2.353276014328003,
+                "body": 1.5992783308029175
+              },
+              {
+                "title": "In The Bleak MidWinter",
+                "nll": 2.901150703430176,
+                "body": 2.6532349586486816
+              },
+              {
+                "title": "O Blessed Jesus This",
+                "nll": 1.9301981925964355,
+                "body": 1.386206030845642
+              },
+              {
+                "title": "Silent Night",
+                "nll": 1.9577728509902954,
+                "body": 1.5408108234405518
+              }
+            ],
+            "body": 1.6907029390335082,
+            "nll": 2.231935715675354
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            1.8339393138885498,
+            2.081977605819702,
+            1.8422973155975342,
+            1.7537238597869873,
+            1.5835639238357544,
+            2.1754260063171387
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All My Heart This Night Rejoices",
+                "nll": 1.6135562658309937,
+                "body": 1.1306143999099731
+              },
+              {
+                "title": "To Shepherds As They Watched By Night",
+                "nll": 1.9615877866744995,
+                "body": 1.5493305921554565
+              },
+              {
+                "title": "In The Bleak MidWinter",
+                "nll": 2.5243518352508545,
+                "body": 2.44034743309021
+              },
+              {
+                "title": "O Blessed Jesus This",
+                "nll": 1.5994986295700073,
+                "body": 1.265295386314392
+              },
+              {
+                "title": "Silent Night",
+                "nll": 1.6494784355163574,
+                "body": 1.3848158121109009
+              }
+            ],
+            "body": 1.5540807247161865,
+            "nll": 1.8696945905685425
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.4166477918624878,
+            1.6052964925765991,
+            1.4862861633300781,
+            1.4805819988250732,
+            1.6251661777496338,
+            1.759552001953125
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All My Heart This Night Rejoices",
+                "nll": 1.3300002813339233,
+                "body": 1.0662121772766113
+              },
+              {
+                "title": "To Shepherds As They Watched By Night",
+                "nll": 1.646635890007019,
+                "body": 1.5098685026168823
+              },
+              {
+                "title": "In The Bleak MidWinter",
+                "nll": 2.2423999309539795,
+                "body": 2.299372434616089
+              },
+              {
+                "title": "O Blessed Jesus This",
+                "nll": 1.3634840250015259,
+                "body": 1.2045098543167114
+              },
+              {
+                "title": "Silent Night",
+                "nll": 1.4342069625854492,
+                "body": 1.2865961790084839
+              }
+            ],
+            "body": 1.4733118295669556,
+            "nll": 1.6033454179763793
+          }
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "split": {
+        "christmas": [
+          "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+          "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+          "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+          "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+          "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+          "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+          "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+          "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+          "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+          "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+          "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e"
+        ],
+        "hymns": [
+          "22161ae3ae653be3eef2f0fb80efc6c1ca154f2165d0479e3bd79cea5ecdf8c3",
+          "1c9fe661226dd7ec8c25aee473e4af10a51126446a2757b0fcfbfc0960525563",
+          "42fc070056bab980d4a52d558433b8b1b630182d003ae4063d33ab888043d0ad",
+          "aef2dafee0d2c091667f79e44ce9595a1c7a938c475ef552bf46841abc9cc199",
+          "4ff31d896e248405e74786619df3f8ac467384619c13efef1d01cf7a303b233b",
+          "6d84548aae1172b6375e28315879986dc3d25a3073df41e0d23058cd1a4d6b77",
+          "2bddca5ec3d76f975d4d7841270e2f4d2abd108fab8a397fb23fa2f0f3f36fb4",
+          "3fb8ffc9106baabf567f6ac1d38ce3fc36e10069066c8bd5449fe1535752f3cd",
+          "b33c7d56f4aab6614e69b179e15b1945c72db1b8bf8f39bc71bcc8b1f485dcbb",
+          "eeebabd3b4c177385bc631582e2132c20c375122ea4e2d5a380f378a0b0f23d2",
+          "7e3ae53b0105a9e987f852833eff5fb10f1860a78c7d1e7ee343eef790a89bec",
+          "08d2336523e6b08dc987f291071dc04f4e39aeecedd4c293dcde3ea6844613b6",
+          "e227372660fac3eef6b01d7034f2ae8c1c523bd8c1cefe1fae56d6bc67fb63ae",
+          "329d5a5f26de21b96724677d70a3dc0ca9da036ca1fc46e68a2b4c907a04697c",
+          "6a2794450cffa4eaa0952ab87842b0853e942e3767d23fb656fd1ae66e6edd1e",
+          "19e0663c969ea25be995c0eaf40699f6629f7ac624dcf2f622a1f0eb525bc460",
+          "bfb11afc0926e683b47e8843b8f45e3a3e4d7ea130cd4492faa86c5618acd397",
+          "17e78f82dffc714f1b84b61551a9d9afb1ad23b5b1cf09a67ad2b6ee24bebce2",
+          "508c57e2ce6b7fbbb3dd5ffa8f48edda21022b0ed9191647b6082d6d22cc98c3",
+          "7a73a9301a1f1bb1692cbb7e74e7d4542620acdc2c045b5b2f42de26a74c3f1b",
+          "eeb280bb31a01004d3ef6f033f66a0bb87f4649f4a1e74a12a3b5ff97287b19e"
+        ],
+        "validation": [
+          "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+          "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691"
+        ]
+      },
+      "frozen": [
+        {
+          "validation": {
+            "per_song": [
+              {
+                "title": "All Praise to Jesus' Hallowed Name",
+                "nll": 3.326059341430664,
+                "body": 2.4492239952087402
+              },
+              {
+                "title": "Gentle Mary Laid Her Child",
+                "nll": 2.2891056537628174,
+                "body": 1.3674945831298828
+              },
+              {
+                "title": "It Came Upon A Midnight Clear",
+                "nll": 1.9676647186279297,
+                "body": 1.3734314441680908
+              },
+              {
+                "title": "O Come, All Ye Faithful",
+                "nll": 2.676776885986328,
+                "body": 2.1407930850982666
+              },
+              {
+                "title": "Sing, O Sing, This Blessed Morn",
+                "nll": 2.892115831375122,
+                "body": 1.979146957397461
+              }
+            ],
+            "body": 1.8620180130004882,
+            "nll": 2.6303444862365724
+          }
+        }
+      ],
+      "christmas": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.820371389389038,
+            2.2999064922332764,
+            2.304961681365967,
+            1.9512685537338257,
+            2.129379987716675,
+            1.754679799079895
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All Praise to Jesus' Hallowed Name",
+                "nll": 2.8240342140197754,
+                "body": 2.2743630409240723
+              },
+              {
+                "title": "Gentle Mary Laid Her Child",
+                "nll": 1.823708176612854,
+                "body": 1.1133216619491577
+              },
+              {
+                "title": "It Came Upon A Midnight Clear",
+                "nll": 1.64427649974823,
+                "body": 1.174999713897705
+              },
+              {
+                "title": "O Come, All Ye Faithful",
+                "nll": 2.256765365600586,
+                "body": 1.8716503381729126
+              },
+              {
+                "title": "Sing, O Sing, This Blessed Morn",
+                "nll": 2.4119601249694824,
+                "body": 1.7849791049957275
+              }
+            ],
+            "body": 1.643862771987915,
+            "nll": 2.1921488761901857
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            2.0824267864227295,
+            1.7569750547409058,
+            2.0603177547454834,
+            2.0414865016937256,
+            1.491428256034851,
+            1.757391095161438
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All Praise to Jesus' Hallowed Name",
+                "nll": 2.363232374191284,
+                "body": 2.1548805236816406
+              },
+              {
+                "title": "Gentle Mary Laid Her Child",
+                "nll": 1.4186536073684692,
+                "body": 0.9384189248085022
+              },
+              {
+                "title": "It Came Upon A Midnight Clear",
+                "nll": 1.3494406938552856,
+                "body": 1.0209742784500122
+              },
+              {
+                "title": "O Come, All Ye Faithful",
+                "nll": 1.9084208011627197,
+                "body": 1.6916089057922363
+              },
+              {
+                "title": "Sing, O Sing, This Blessed Morn",
+                "nll": 1.9895659685134888,
+                "body": 1.6673169136047363
+              }
+            ],
+            "body": 1.4946399092674256,
+            "nll": 1.8058626890182494
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.6232348680496216,
+            1.712175726890564,
+            1.4515200853347778,
+            1.5302234888076782,
+            1.4217331409454346,
+            1.6902090311050415
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All Praise to Jesus' Hallowed Name",
+                "nll": 2.028824806213379,
+                "body": 2.0672667026519775
+              },
+              {
+                "title": "Gentle Mary Laid Her Child",
+                "nll": 1.1342967748641968,
+                "body": 0.8520742654800415
+              },
+              {
+                "title": "It Came Upon A Midnight Clear",
+                "nll": 1.1343876123428345,
+                "body": 0.9201138019561768
+              },
+              {
+                "title": "O Come, All Ye Faithful",
+                "nll": 1.6431126594543457,
+                "body": 1.561711311340332
+              },
+              {
+                "title": "Sing, O Sing, This Blessed Morn",
+                "nll": 1.6904993057250977,
+                "body": 1.588759422302246
+              }
+            ],
+            "body": 1.3979851007461548,
+            "nll": 1.5262242317199708
+          }
+        }
+      ],
+      "hymns": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.0995216369628906,
+            2.322357654571533,
+            2.2561750411987305,
+            2.0400876998901367,
+            2.098493814468384,
+            1.6575068235397339
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All Praise to Jesus' Hallowed Name",
+                "nll": 2.8006410598754883,
+                "body": 2.257462978363037
+              },
+              {
+                "title": "Gentle Mary Laid Her Child",
+                "nll": 1.8218926191329956,
+                "body": 1.1197768449783325
+              },
+              {
+                "title": "It Came Upon A Midnight Clear",
+                "nll": 1.6260346174240112,
+                "body": 1.1602028608322144
+              },
+              {
+                "title": "O Come, All Ye Faithful",
+                "nll": 2.263972520828247,
+                "body": 1.8872597217559814
+              },
+              {
+                "title": "Sing, O Sing, This Blessed Morn",
+                "nll": 2.4116158485412598,
+                "body": 1.7978425025939941
+              }
+            ],
+            "body": 1.6445089817047118,
+            "nll": 2.1848313331604006
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            1.6703619956970215,
+            1.8977751731872559,
+            1.878037452697754,
+            1.762337327003479,
+            1.6138807535171509,
+            2.281358480453491
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All Praise to Jesus' Hallowed Name",
+                "nll": 2.3240864276885986,
+                "body": 2.102501630783081
+              },
+              {
+                "title": "Gentle Mary Laid Her Child",
+                "nll": 1.422641396522522,
+                "body": 0.9403494000434875
+              },
+              {
+                "title": "It Came Upon A Midnight Clear",
+                "nll": 1.3386037349700928,
+                "body": 1.0122199058532715
+              },
+              {
+                "title": "O Come, All Ye Faithful",
+                "nll": 1.9214162826538086,
+                "body": 1.7075587511062622
+              },
+              {
+                "title": "Sing, O Sing, This Blessed Morn",
+                "nll": 1.9841301441192627,
+                "body": 1.6617876291275024
+              }
+            ],
+            "body": 1.484883463382721,
+            "nll": 1.7981755971908568
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.4758175611495972,
+            1.4666334390640259,
+            1.4073258638381958,
+            1.541434407234192,
+            1.4978853464126587,
+            1.5919415950775146
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "All Praise to Jesus' Hallowed Name",
+                "nll": 1.975286841392517,
+                "body": 1.9960030317306519
+              },
+              {
+                "title": "Gentle Mary Laid Her Child",
+                "nll": 1.1399080753326416,
+                "body": 0.8579567074775696
+              },
+              {
+                "title": "It Came Upon A Midnight Clear",
+                "nll": 1.1317344903945923,
+                "body": 0.9209656119346619
+              },
+              {
+                "title": "O Come, All Ye Faithful",
+                "nll": 1.6696398258209229,
+                "body": 1.5944477319717407
+              },
+              {
+                "title": "Sing, O Sing, This Blessed Morn",
+                "nll": 1.680503487586975,
+                "body": 1.5787447690963745
+              }
+            ],
+            "body": 1.3896235704421998,
+            "nll": 1.5194145441055298
+          }
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "split": {
+        "christmas": [
+          "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+          "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+          "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+          "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+          "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+          "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+          "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+          "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+          "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+          "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+          "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+          "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e"
+        ],
+        "hymns": [
+          "22161ae3ae653be3eef2f0fb80efc6c1ca154f2165d0479e3bd79cea5ecdf8c3",
+          "6d84548aae1172b6375e28315879986dc3d25a3073df41e0d23058cd1a4d6b77",
+          "1c9fe661226dd7ec8c25aee473e4af10a51126446a2757b0fcfbfc0960525563",
+          "6f7c1b1d72ad11ca49c62c90db4126d57046b417337c83dc1fdd2aa586d9728d",
+          "eeebabd3b4c177385bc631582e2132c20c375122ea4e2d5a380f378a0b0f23d2",
+          "35d03d65f336a62fb7a049f0a5f89cf5a9413200ed04dcf42aacd84cdfba67a7",
+          "63cd6268714a4c3bd78c7442474637ec8e1824360c7aa09d9dda808900f1dc43",
+          "3fb8ffc9106baabf567f6ac1d38ce3fc36e10069066c8bd5449fe1535752f3cd",
+          "b33c7d56f4aab6614e69b179e15b1945c72db1b8bf8f39bc71bcc8b1f485dcbb",
+          "b78ee5910e4e9ecec8b217615c2b75741534e3d8a25f82127dc30faa51186736",
+          "2fee031e06d0999c730e148c82b45e39d9778cf78cc61d4ce7baceaa904444f9",
+          "08d2336523e6b08dc987f291071dc04f4e39aeecedd4c293dcde3ea6844613b6",
+          "e227372660fac3eef6b01d7034f2ae8c1c523bd8c1cefe1fae56d6bc67fb63ae",
+          "329d5a5f26de21b96724677d70a3dc0ca9da036ca1fc46e68a2b4c907a04697c",
+          "69accc526a44586bf25048d6a158c556346c1ed064f9484e60df9c6171433788",
+          "19e0663c969ea25be995c0eaf40699f6629f7ac624dcf2f622a1f0eb525bc460",
+          "ecbdf62aa22e6d5789fc57d31ead9ff2f6c9217d166fc394b82f2742ea51682b",
+          "17e78f82dffc714f1b84b61551a9d9afb1ad23b5b1cf09a67ad2b6ee24bebce2",
+          "60574d32090d4d2e5cff2c7b95404bc038174d42f70eb2053cce6f1b153a4979",
+          "7a73a9301a1f1bb1692cbb7e74e7d4542620acdc2c045b5b2f42de26a74c3f1b",
+          "eeb280bb31a01004d3ef6f033f66a0bb87f4649f4a1e74a12a3b5ff97287b19e"
+        ],
+        "validation": [
+          "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b"
+        ]
+      },
+      "frozen": [
+        {
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels We Have Heard On High",
+                "nll": 1.6394312381744385,
+                "body": 1.076831579208374
+              },
+              {
+                "title": "God Rest Ye Merry Gentlemen",
+                "nll": 2.1703827381134033,
+                "body": 1.4177916049957275
+              },
+              {
+                "title": "Joy to the World",
+                "nll": 2.682126045227051,
+                "body": 2.3256728649139404
+              },
+              {
+                "title": "Of The Father's Love Begotten",
+                "nll": 3.1648504734039307,
+                "body": 2.5753655433654785
+              },
+              {
+                "title": "The First Noel",
+                "nll": 1.8240100145339966,
+                "body": 1.3156228065490723
+              }
+            ],
+            "body": 1.7422568798065186,
+            "nll": 2.296160101890564
+          }
+        }
+      ],
+      "christmas": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.780364751815796,
+            2.613710641860962,
+            2.1683714389801025,
+            2.1455445289611816,
+            2.077362537384033,
+            1.7698382139205933
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels We Have Heard On High",
+                "nll": 1.304961919784546,
+                "body": 0.8768022656440735
+              },
+              {
+                "title": "God Rest Ye Merry Gentlemen",
+                "nll": 1.7349135875701904,
+                "body": 1.1676305532455444
+              },
+              {
+                "title": "Joy to the World",
+                "nll": 2.301780939102173,
+                "body": 2.0663363933563232
+              },
+              {
+                "title": "Of The Father's Love Begotten",
+                "nll": 2.7015538215637207,
+                "body": 2.328260660171509
+              },
+              {
+                "title": "The First Noel",
+                "nll": 1.4523321390151978,
+                "body": 1.0581833124160767
+              }
+            ],
+            "body": 1.4994426369667053,
+            "nll": 1.8991084814071655
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            1.8488779067993164,
+            1.9100502729415894,
+            1.9717806577682495,
+            2.456610918045044,
+            1.6304312944412231,
+            1.9360193014144897
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels We Have Heard On High",
+                "nll": 1.0469143390655518,
+                "body": 0.7543044090270996
+              },
+              {
+                "title": "God Rest Ye Merry Gentlemen",
+                "nll": 1.3856122493743896,
+                "body": 1.0127917528152466
+              },
+              {
+                "title": "Joy to the World",
+                "nll": 1.9619978666305542,
+                "body": 1.845294713973999
+              },
+              {
+                "title": "Of The Father's Love Begotten",
+                "nll": 2.297595262527466,
+                "body": 2.1450462341308594
+              },
+              {
+                "title": "The First Noel",
+                "nll": 1.1673567295074463,
+                "body": 0.8991166949272156
+              }
+            ],
+            "body": 1.331310760974884,
+            "nll": 1.5718952894210816
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.6290346384048462,
+            1.7033288478851318,
+            1.6028331518173218,
+            1.768865704536438,
+            1.4141411781311035,
+            1.2261909246444702
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels We Have Heard On High",
+                "nll": 0.8671709299087524,
+                "body": 0.6890328526496887
+              },
+              {
+                "title": "God Rest Ye Merry Gentlemen",
+                "nll": 1.1277039051055908,
+                "body": 0.916748583316803
+              },
+              {
+                "title": "Joy to the World",
+                "nll": 1.7350233793258667,
+                "body": 1.6995940208435059
+              },
+              {
+                "title": "Of The Father's Love Begotten",
+                "nll": 1.969901204109192,
+                "body": 2.009845733642578
+              },
+              {
+                "title": "The First Noel",
+                "nll": 0.9620596766471863,
+                "body": 0.7904627323150635
+              }
+            ],
+            "body": 1.221136784553528,
+            "nll": 1.3323718190193177
+          }
+        }
+      ],
+      "hymns": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.2075884342193604,
+            2.3070287704467773,
+            2.348944664001465,
+            2.204862356185913,
+            2.2888200283050537,
+            1.7859083414077759
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels We Have Heard On High",
+                "nll": 1.2994099855422974,
+                "body": 0.8773196935653687
+              },
+              {
+                "title": "God Rest Ye Merry Gentlemen",
+                "nll": 1.7359983921051025,
+                "body": 1.1750273704528809
+              },
+              {
+                "title": "Joy to the World",
+                "nll": 2.347978115081787,
+                "body": 2.1310486793518066
+              },
+              {
+                "title": "Of The Father's Love Begotten",
+                "nll": 2.6960909366607666,
+                "body": 2.328430414199829
+              },
+              {
+                "title": "The First Noel",
+                "nll": 1.472006916999817,
+                "body": 1.0889153480529785
+              }
+            ],
+            "body": 1.5201483011245727,
+            "nll": 1.910296869277954
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            1.8123961687088013,
+            2.0467214584350586,
+            1.6902964115142822,
+            1.6813302040100098,
+            1.7233047485351562,
+            2.1039459705352783
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels We Have Heard On High",
+                "nll": 1.036725640296936,
+                "body": 0.7539762854576111
+              },
+              {
+                "title": "God Rest Ye Merry Gentlemen",
+                "nll": 1.3813848495483398,
+                "body": 1.014906644821167
+              },
+              {
+                "title": "Joy to the World",
+                "nll": 2.0398929119110107,
+                "body": 1.9521135091781616
+              },
+              {
+                "title": "Of The Father's Love Begotten",
+                "nll": 2.2912003993988037,
+                "body": 2.1442410945892334
+              },
+              {
+                "title": "The First Noel",
+                "nll": 1.1916357278823853,
+                "body": 0.9390829205513
+              }
+            ],
+            "body": 1.3608640909194947,
+            "nll": 1.5881679058074951
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.5673773288726807,
+            1.3987754583358765,
+            1.4453495740890503,
+            1.6661955118179321,
+            1.674346923828125,
+            1.2757339477539062
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels We Have Heard On High",
+                "nll": 0.8598429560661316,
+                "body": 0.6908459663391113
+              },
+              {
+                "title": "God Rest Ye Merry Gentlemen",
+                "nll": 1.1256213188171387,
+                "body": 0.9150386452674866
+              },
+              {
+                "title": "Joy to the World",
+                "nll": 1.8442661762237549,
+                "body": 1.8415334224700928
+              },
+              {
+                "title": "Of The Father's Love Begotten",
+                "nll": 1.9716246128082275,
+                "body": 2.008561134338379
+              },
+              {
+                "title": "The First Noel",
+                "nll": 1.004962682723999,
+                "body": 0.8493020534515381
+              }
+            ],
+            "body": 1.2610562443733215,
+            "nll": 1.3612635493278504
+          }
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "split": {
+        "christmas": [
+          "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+          "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+          "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+          "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+          "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+          "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+          "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+          "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+          "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+          "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+          "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+          "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e"
+        ],
+        "hymns": [
+          "22161ae3ae653be3eef2f0fb80efc6c1ca154f2165d0479e3bd79cea5ecdf8c3",
+          "6d84548aae1172b6375e28315879986dc3d25a3073df41e0d23058cd1a4d6b77",
+          "1c9fe661226dd7ec8c25aee473e4af10a51126446a2757b0fcfbfc0960525563",
+          "42fc070056bab980d4a52d558433b8b1b630182d003ae4063d33ab888043d0ad",
+          "4ff31d896e248405e74786619df3f8ac467384619c13efef1d01cf7a303b233b",
+          "35d03d65f336a62fb7a049f0a5f89cf5a9413200ed04dcf42aacd84cdfba67a7",
+          "672cbb6919b5ba69c51f2dbbe72dc9ce4ca3aeaf7e405100f04f788ec6c0bbde",
+          "2bddca5ec3d76f975d4d7841270e2f4d2abd108fab8a397fb23fa2f0f3f36fb4",
+          "b33c7d56f4aab6614e69b179e15b1945c72db1b8bf8f39bc71bcc8b1f485dcbb",
+          "b78ee5910e4e9ecec8b217615c2b75741534e3d8a25f82127dc30faa51186736",
+          "2fee031e06d0999c730e148c82b45e39d9778cf78cc61d4ce7baceaa904444f9",
+          "7e3ae53b0105a9e987f852833eff5fb10f1860a78c7d1e7ee343eef790a89bec",
+          "446dd467ece151f5cf3e5abfa880103caa181fcbbbe65afc99a00b1ff62db126",
+          "329d5a5f26de21b96724677d70a3dc0ca9da036ca1fc46e68a2b4c907a04697c",
+          "69accc526a44586bf25048d6a158c556346c1ed064f9484e60df9c6171433788",
+          "4f7a0555ad6b6dbea1aa7a9f69210a18d8173545f7ce0d0c1830fcc818464e07",
+          "bfb11afc0926e683b47e8843b8f45e3a3e4d7ea130cd4492faa86c5618acd397",
+          "17e78f82dffc714f1b84b61551a9d9afb1ad23b5b1cf09a67ad2b6ee24bebce2",
+          "60574d32090d4d2e5cff2c7b95404bc038174d42f70eb2053cce6f1b153a4979",
+          "f72f92030100c275b7ed0fe8300131786a1fb03cd23b83163ddc73d0e092f4f8",
+          "eeb280bb31a01004d3ef6f033f66a0bb87f4649f4a1e74a12a3b5ff97287b19e"
+        ],
+        "validation": [
+          "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+          "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911"
+        ]
+      },
+      "frozen": [
+        {
+          "validation": {
+            "per_song": [
+              {
+                "title": "Come, Your Hearts and Voices Raising",
+                "nll": 2.5169451236724854,
+                "body": 1.5851243734359741
+              },
+              {
+                "title": "Hark! The Herald Angels Sing",
+                "nll": 2.078280210494995,
+                "body": 1.4965622425079346
+              },
+              {
+                "title": "Let Our Gladness Have No End",
+                "nll": 2.5544674396514893,
+                "body": 1.7172616720199585
+              },
+              {
+                "title": "O Little Town of Bethlehem",
+                "nll": 2.321603536605835,
+                "body": 1.4805047512054443
+              },
+              {
+                "title": "There Came a Message From the Sky",
+                "nll": 2.724153995513916,
+                "body": 1.7354594469070435
+              }
+            ],
+            "body": 1.602982497215271,
+            "nll": 2.439090061187744
+          }
+        }
+      ],
+      "christmas": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.4220402240753174,
+            2.796565294265747,
+            2.1164653301239014,
+            2.2212390899658203,
+            1.8684377670288086,
+            1.8167355060577393
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Come, Your Hearts and Voices Raising",
+                "nll": 2.0696027278900146,
+                "body": 1.3693232536315918
+              },
+              {
+                "title": "Hark! The Herald Angels Sing",
+                "nll": 1.6961662769317627,
+                "body": 1.2550822496414185
+              },
+              {
+                "title": "Let Our Gladness Have No End",
+                "nll": 2.093019962310791,
+                "body": 1.4553602933883667
+              },
+              {
+                "title": "O Little Town of Bethlehem",
+                "nll": 1.891951322555542,
+                "body": 1.2593326568603516
+              },
+              {
+                "title": "There Came a Message From the Sky",
+                "nll": 2.2336270809173584,
+                "body": 1.4918700456619263
+              }
+            ],
+            "body": 1.366193699836731,
+            "nll": 1.9968734741210938
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            1.8685307502746582,
+            1.7827626466751099,
+            1.5256553888320923,
+            2.3341615200042725,
+            1.8572094440460205,
+            1.7264653444290161
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Come, Your Hearts and Voices Raising",
+                "nll": 1.6991885900497437,
+                "body": 1.2629177570343018
+              },
+              {
+                "title": "Hark! The Herald Angels Sing",
+                "nll": 1.3765238523483276,
+                "body": 1.0874133110046387
+              },
+              {
+                "title": "Let Our Gladness Have No End",
+                "nll": 1.6972578763961792,
+                "body": 1.2832255363464355
+              },
+              {
+                "title": "O Little Town of Bethlehem",
+                "nll": 1.5294134616851807,
+                "body": 1.1208101511001587
+              },
+              {
+                "title": "There Came a Message From the Sky",
+                "nll": 1.7842515707015991,
+                "body": 1.31270170211792
+              }
+            ],
+            "body": 1.213413691520691,
+            "nll": 1.6173270702362061
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.4495666027069092,
+            1.8188745975494385,
+            1.6815450191497803,
+            1.8887602090835571,
+            1.3710933923721313,
+            1.2418012619018555
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Come, Your Hearts and Voices Raising",
+                "nll": 1.4410104751586914,
+                "body": 1.2205852270126343
+              },
+              {
+                "title": "Hark! The Herald Angels Sing",
+                "nll": 1.1325892210006714,
+                "body": 0.9826453328132629
+              },
+              {
+                "title": "Let Our Gladness Have No End",
+                "nll": 1.393232822418213,
+                "body": 1.1844825744628906
+              },
+              {
+                "title": "O Little Town of Bethlehem",
+                "nll": 1.2527517080307007,
+                "body": 1.052680253982544
+              },
+              {
+                "title": "There Came a Message From the Sky",
+                "nll": 1.400930404663086,
+                "body": 1.188524603843689
+              }
+            ],
+            "body": 1.1257835984230042,
+            "nll": 1.3241029262542725
+          }
+        }
+      ],
+      "hymns": [
+        {
+          "epoch": 1,
+          "steps": [
+            1.9683963060379028,
+            2.1213436126708984,
+            2.105069398880005,
+            2.0767998695373535,
+            2.18430757522583,
+            1.7271027565002441
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Come, Your Hearts and Voices Raising",
+                "nll": 2.0401346683502197,
+                "body": 1.36253821849823
+              },
+              {
+                "title": "Hark! The Herald Angels Sing",
+                "nll": 1.6724730730056763,
+                "body": 1.2391786575317383
+              },
+              {
+                "title": "Let Our Gladness Have No End",
+                "nll": 2.0726547241210938,
+                "body": 1.4526114463806152
+              },
+              {
+                "title": "O Little Town of Bethlehem",
+                "nll": 1.8634083271026611,
+                "body": 1.2416197061538696
+              },
+              {
+                "title": "There Came a Message From the Sky",
+                "nll": 2.200361728668213,
+                "body": 1.4718780517578125
+              }
+            ],
+            "body": 1.3535652160644531,
+            "nll": 1.9698065042495727
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            1.6777249574661255,
+            1.948071837425232,
+            1.5848180055618286,
+            1.6789859533309937,
+            1.6351739168167114,
+            1.905827283859253
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Come, Your Hearts and Voices Raising",
+                "nll": 1.6578261852264404,
+                "body": 1.2474968433380127
+              },
+              {
+                "title": "Hark! The Herald Angels Sing",
+                "nll": 1.3488703966140747,
+                "body": 1.0689306259155273
+              },
+              {
+                "title": "Let Our Gladness Have No End",
+                "nll": 1.6776506900787354,
+                "body": 1.2841733694076538
+              },
+              {
+                "title": "O Little Town of Bethlehem",
+                "nll": 1.4998548030853271,
+                "body": 1.1057242155075073
+              },
+              {
+                "title": "There Came a Message From the Sky",
+                "nll": 1.7410800457000732,
+                "body": 1.2835570573806763
+              }
+            ],
+            "body": 1.1979764223098754,
+            "nll": 1.5850564241409302
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.3788889646530151,
+            1.5957001447677612,
+            1.3895840644836426,
+            1.766682744026184,
+            1.310854196548462,
+            1.2935422658920288
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Come, Your Hearts and Voices Raising",
+                "nll": 1.4197278022766113,
+                "body": 1.205649495124817
+              },
+              {
+                "title": "Hark! The Herald Angels Sing",
+                "nll": 1.1170763969421387,
+                "body": 0.9675753712654114
+              },
+              {
+                "title": "Let Our Gladness Have No End",
+                "nll": 1.3933837413787842,
+                "body": 1.1923545598983765
+              },
+              {
+                "title": "O Little Town of Bethlehem",
+                "nll": 1.239071249961853,
+                "body": 1.0408852100372314
+              },
+              {
+                "title": "There Came a Message From the Sky",
+                "nll": 1.3715033531188965,
+                "body": 1.1570665836334229
+              }
+            ],
+            "body": 1.1127062439918518,
+            "nll": 1.3081525087356567
+          }
+        }
+      ]
+    }
+  ]
+}

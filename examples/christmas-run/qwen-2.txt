@@ -1,0 +1,30 @@
+M:4/4
+L:1/16
+K:C
+N:start 0 end 16 bars 12
+Q:120
+D:pop
+I:double bass, piano, strings, violin
+drums A {K 0 8 11, S 4 12, H 0 2 4 6 8 10 12 14}
+drums B {K 0 3 8 11, S 4 12 15, H 0 2 4 6 8 10 12 14}
+fill {K 0 8, S 4 8 10 12 13, T 14, F 15}
+bells {J 0 2 4 6 8 10 12 14}
+bass 0: r3 / 3: r3 / 6: f2 / 8: r3 / 11: r3 / 14: f2
+strum 0: x2 / 3: x2 / 6: x2 / 8: x2 / 11: x2 / 14: x2
+intro [C Am] [F G]: bass, strum, bells
+verse music box: bass, strum, bells
+verse clarinet: bass, strum, pad, bells, drums A, second
+verse trumpet up 2: bass, strum, pad, bells, drums B, second, sparkle
+12 [C F] 0: c4 / 4: e2 / 6: c2 / 8: e4 / 12: c4
+11 [Dm G] 0: c4 / 4: A2 / 6: F2 / 8: G4 / 12: D2 / 14: D2
+10 [C Am] 0: E4 / 4: G4 / 8: c6 / 14: c2
+9 [Dm G] 0: d4 / 4: c2 / 6: A2 / 8: B4 / 12: G2 / 14: G2
+8 [Am F] 0: A4 / 4: c2 / 6: c2 / 8: A4 / 12: F4
+7 [G C] 0: d4 / 4: c2 / 6: B2 / 8: c6 / 14: c2
+6 [G C] 0: B4 / 4: G2 / 6: G2 / 8: E4 / 12: E4
+5 [Dm C] 0: F4 / 4: G4 / 8: E6 / 14: E2
+4 [Dm F] 0: F2 / 2: F2 / 4: F2 / 6: A2 / 8: F4 / 12: c2 / 14: c2
+3 [G C] 0: d2 / 2: d2 / 4: d2 / 6: c2 / 8: c4 / 12: B4
+2 [Am G] 0: c4 / 4: A4 / 8: B4 / 12: G4
+1 [Am C] 0: A4 / 4: c2 / 6: c2 / 8: c4 / 12: B2 / 14: c2
+|]

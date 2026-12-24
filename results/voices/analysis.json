@@ -1,0 +1,171 @@
+{
+  "real": {
+    "count": 485,
+    "valid": 485,
+    "valid95": [
+      0.9921414216793334,
+      1.0
+    ],
+    "musical": 340,
+    "musical95": [
+      0.6588364793504933,
+      0.7400657417370737
+    ],
+    "failures": {},
+    "criteria": {
+      "length": 484,
+      "no_loop": 485,
+      "chords": 483,
+      "ends_home": 392,
+      "range": 484,
+      "varied_lengths": 422
+    },
+    "means": {
+      "chord_share": 0.9295741155865271,
+      "ends_home": 0.8082474226804124,
+      "range": 11.876288659793815,
+      "length_entropy": 1.169518456160936,
+      "rhythm_patterns": 0.448096575078828,
+      "repeated_notes": 0.15902487772504192,
+      "independent": 0.32047307374158285,
+      "bars": 14.084536082474227,
+      "distinct_bars": 0.9479605432880073
+    },
+    "chance_chord_share": 0.5107028355698893,
+    "valid_ignoring_extra_text": 485,
+    "explained_over_half": 0.3877551020408163
+  },
+  "tuned": {
+    "count": 64,
+    "valid": 39,
+    "valid95": [
+      0.486916942944024,
+      0.7194461145310355
+    ],
+    "musical": 1,
+    "musical95": [
+      0.0027634707504014117,
+      0.08334298900290629
+    ],
+    "failures": {
+      "no ending": 10,
+      "bar lengths": 15
+    },
+    "criteria": {
+      "length": 39,
+      "no_loop": 39,
+      "chords": 9,
+      "ends_home": 14,
+      "range": 39,
+      "varied_lengths": 11
+    },
+    "means": {
+      "chord_share": 0.6484718594190033,
+      "ends_home": 0.358974358974359,
+      "range": 12.923076923076923,
+      "length_entropy": 0.4763238885598426,
+      "rhythm_patterns": 0.30302174363260337,
+      "repeated_notes": 0.15384973066362767,
+      "independent": 0.052748140950306235,
+      "bars": 12.025641025641026,
+      "distinct_bars": 0.969579459002536
+    },
+    "chance_chord_share": 0.5681899260614084,
+    "valid_ignoring_extra_text": 39,
+    "copied_over_half": 0,
+    "explained_over_half": 0,
+    "musical_not_copied": 1,
+    "longest_shared_share": 0.4375,
+    "distinct_melodies": 39
+  },
+  "original": {
+    "count": 64,
+    "valid": 1,
+    "valid95": [
+      0.0027634707504014117,
+      0.08334298900290629
+    ],
+    "musical": 0,
+    "musical95": [
+      0.0,
+      0.056626022971156334
+    ],
+    "failures": {
+      "no ending": 44,
+      "voices": 3,
+      "bar lengths": 11,
+      "header": 3,
+      "notation": 2
+    },
+    "criteria": {
+      "length": 1,
+      "no_loop": 1,
+      "chords": 0,
+      "ends_home": 0,
+      "range": 1,
+      "varied_lengths": 0
+    },
+    "means": {
+      "chord_share": 0.6875,
+      "ends_home": 0,
+      "range": 13,
+      "length_entropy": 0.0,
+      "rhythm_patterns": 0.125,
+      "repeated_notes": 0.5806451612903226,
+      "independent": 0.0,
+      "bars": 8,
+      "distinct_bars": 0.75
+    },
+    "chance_chord_share": 0.49440524193548385,
+    "valid_ignoring_extra_text": 8,
+    "copied_over_half": 0,
+    "explained_over_half": 0,
+    "musical_not_copied": 0,
+    "longest_shared_share": 0.12903225806451613,
+    "distinct_melodies": 1
+  },
+  "moments": {
+    "count": 64,
+    "valid": 48,
+    "valid95": [
+      0.6318349082561628,
+      0.8398520802582591
+    ],
+    "musical": 17,
+    "musical95": [
+      0.17296238569537764,
+      0.38483106257235195
+    ],
+    "failures": {
+      "bar lengths": 14,
+      "voices out of step": 2
+    },
+    "criteria": {
+      "length": 48,
+      "no_loop": 48,
+      "chords": 48,
+      "ends_home": 24,
+      "range": 46,
+      "varied_lengths": 30
+    },
+    "means": {
+      "chord_share": 0.9781006574667134,
+      "ends_home": 0.5,
+      "range": 11.75,
+      "length_entropy": 0.817258681446408,
+      "rhythm_patterns": 0.25126568522708226,
+      "repeated_notes": 0.3103164780929505,
+      "independent": 0.03073380478166173,
+      "bars": 15.0625,
+      "distinct_bars": 0.8504835748401924
+    },
+    "chance_chord_share": 0.6104477506568222,
+    "valid_ignoring_extra_text": 48,
+    "copied_over_half": 0,
+    "explained_over_half": 0,
+    "musical_not_copied": 17,
+    "longest_shared_share": 0.2727272727272727,
+    "distinct_melodies": 48,
+    "plan_followed": 0.8877381938690969
+  }
+}

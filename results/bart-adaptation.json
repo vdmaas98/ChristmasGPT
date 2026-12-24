@@ -1,0 +1,1062 @@
+{
+  "config": {
+    "seed": 42,
+    "fold": 0,
+    "batch": 4,
+    "epochs": 3,
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "clip": 1.0
+  },
+  "torch": "2.11.0",
+  "transformers": "4.48.3",
+  "model": "sander-wood/text-to-music",
+  "weights": "358ef1222e6a9ee5e7b5d6e6f90766058eff7acd2ffe10eb90e120c72fc67e39",
+  "manifest": "77286c9639376082f8a0a2748d240775ab0489dc435b4ffbf91ae87d404ede8a",
+  "device": "cpu",
+  "aws_usd": 0,
+  "prompts": [
+    "This is a gentle traditional English Christmas carol in G major in 3/4 time, sung on a snowy winter night.",
+    "This is a traditional Christmas carol in C major in 4/4 time.",
+    "This is a traditional Christmas carol in F major in 4/4 time.",
+    "This is a traditional Christmas carol in D major in 6/8 time."
+  ],
+  "decode": {
+    "do_sample": true,
+    "top_p": 0.9,
+    "top_k": 0,
+    "num_beams": 1,
+    "no_repeat_ngram_size": 0,
+    "max_new_tokens": 384,
+    "early_stopping": false,
+    "num_return_sequences": 2
+  },
+  "split": {
+    "christmas": [
+      {
+        "id": "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+        "family": "1a63390268d037256a7d9a2a85e4b52aa2cede5fe34083dfc97c4aa94d02bdc2",
+        "title": "All My Heart This Night Rejoices",
+        "tokens": 101,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+        "family": "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+        "title": "All Praise to Jesus' Hallowed Name",
+        "tokens": 83,
+        "prompt": "This is a traditional melody in the key of C in 4/4 time."
+      },
+      {
+        "id": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+        "family": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+        "title": "Angels We Have Heard On High",
+        "tokens": 196,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+        "family": "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+        "title": "Come, Your Hearts and Voices Raising",
+        "tokens": 100,
+        "prompt": "This is a traditional melody in the key of F in 3/4 time."
+      },
+      {
+        "id": "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+        "family": "531de549f2b860bb7f95ad4d25aabb58688d91f178e78e1a46cc2626a849c828",
+        "title": "To Shepherds As They Watched By Night",
+        "tokens": 83,
+        "prompt": "This is a traditional melody in the key of D in 4/4 time."
+      },
+      {
+        "id": "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+        "family": "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+        "title": "Gentle Mary Laid Her Child",
+        "tokens": 112,
+        "prompt": "This is a traditional melody in the key of A in 4/4 time."
+      },
+      {
+        "id": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+        "family": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+        "title": "God Rest Ye Merry Gentlemen",
+        "tokens": 136,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+        "family": "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+        "title": "Hark! The Herald Angels Sing",
+        "tokens": 169,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+        "family": "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+        "title": "In The Bleak MidWinter",
+        "tokens": 152,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+        "family": "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+        "title": "It Came Upon A Midnight Clear",
+        "tokens": 181,
+        "prompt": "This is a traditional melody in the key of Bb in 6/8 time."
+      },
+      {
+        "id": "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+        "family": "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+        "title": "Joy to the World",
+        "tokens": 178,
+        "prompt": "This is a traditional melody in the key of D in 2/4 time."
+      },
+      {
+        "id": "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+        "family": "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+        "title": "Let Our Gladness Have No End",
+        "tokens": 113,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+        "family": "1936becf90ccd3784e25f820626ea4bce3ea38b190906f7560bc80abe91fb4bc",
+        "title": "O Blessed Jesus This",
+        "tokens": 126,
+        "prompt": "This is a traditional melody in the key of D in 4/4 time."
+      },
+      {
+        "id": "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+        "family": "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+        "title": "O Come, All Ye Faithful",
+        "tokens": 157,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+        "family": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+        "title": "Of The Father's Love Begotten",
+        "tokens": 113,
+        "prompt": "This is a traditional melody in the key of Eb in 4/4 time."
+      },
+      {
+        "id": "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+        "family": "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+        "title": "O Little Town of Bethlehem",
+        "tokens": 116,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+        "family": "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+        "title": "Silent Night",
+        "tokens": 162,
+        "prompt": "This is a traditional melody in the key of Bb in 3/4 time."
+      },
+      {
+        "id": "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+        "family": "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+        "title": "Sing, O Sing, This Blessed Morn",
+        "tokens": 93,
+        "prompt": "This is a traditional melody in the key of C in 4/4 time."
+      },
+      {
+        "id": "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+        "family": "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+        "title": "The First Noel",
+        "tokens": 202,
+        "prompt": "This is a traditional melody in the key of D in 3/4 time."
+      },
+      {
+        "id": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+        "family": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+        "title": "There Came a Message From the Sky",
+        "tokens": 93,
+        "prompt": "This is a traditional melody in the key of A in 4/4 time."
+      }
+    ],
+    "hymns": [
+      {
+        "id": "3e7a184a2e4c7d924a5196e528e189e8365c2b143dc6ff8269d1d5993f85704b",
+        "family": "3e7a184a2e4c7d924a5196e528e189e8365c2b143dc6ff8269d1d5993f85704b",
+        "title": "Abide With Me",
+        "tokens": 101,
+        "prompt": "This is a traditional melody in the key of Eb in 4/4 time."
+      },
+      {
+        "id": "6d84548aae1172b6375e28315879986dc3d25a3073df41e0d23058cd1a4d6b77",
+        "family": "31dfe08f78769833cc206b8bd34e3b477577d08182dbbd6e9381dc0c9a38615b",
+        "title": "The Winds and Billows Loudly Roar",
+        "tokens": 84,
+        "prompt": "This is a traditional melody in the key of Ab in 4/4 time."
+      },
+      {
+        "id": "42fc070056bab980d4a52d558433b8b1b630182d003ae4063d33ab888043d0ad",
+        "family": "42fc070056bab980d4a52d558433b8b1b630182d003ae4063d33ab888043d0ad",
+        "title": "No, Not One!",
+        "tokens": 197,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "6f7c1b1d72ad11ca49c62c90db4126d57046b417337c83dc1fdd2aa586d9728d",
+        "family": "6f7c1b1d72ad11ca49c62c90db4126d57046b417337c83dc1fdd2aa586d9728d",
+        "title": "Blest Be The Tie That Binds",
+        "tokens": 100,
+        "prompt": "This is a traditional melody in the key of G in 3/4 time."
+      },
+      {
+        "id": "35d03d65f336a62fb7a049f0a5f89cf5a9413200ed04dcf42aacd84cdfba67a7",
+        "family": "35d03d65f336a62fb7a049f0a5f89cf5a9413200ed04dcf42aacd84cdfba67a7",
+        "title": "Christ The Lord Is Risen Today (Lyra)",
+        "tokens": 81,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "63cd6268714a4c3bd78c7442474637ec8e1824360c7aa09d9dda808900f1dc43",
+        "family": "63cd6268714a4c3bd78c7442474637ec8e1824360c7aa09d9dda808900f1dc43",
+        "title": "Crown Him With Many Crowns",
+        "tokens": 112,
+        "prompt": "This is a traditional melody in the key of D in 4/4 time."
+      },
+      {
+        "id": "2bddca5ec3d76f975d4d7841270e2f4d2abd108fab8a397fb23fa2f0f3f36fb4",
+        "family": "2bddca5ec3d76f975d4d7841270e2f4d2abd108fab8a397fb23fa2f0f3f36fb4",
+        "title": "A Mighty Fortress Is Our God",
+        "tokens": 136,
+        "prompt": "This is a traditional melody in the key of D in 4/4 time."
+      },
+      {
+        "id": "3fb8ffc9106baabf567f6ac1d38ce3fc36e10069066c8bd5449fe1535752f3cd",
+        "family": "3fb8ffc9106baabf567f6ac1d38ce3fc36e10069066c8bd5449fe1535752f3cd",
+        "title": "Be Still My Soul",
+        "tokens": 169,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "4ff31d896e248405e74786619df3f8ac467384619c13efef1d01cf7a303b233b",
+        "family": "4ff31d896e248405e74786619df3f8ac467384619c13efef1d01cf7a303b233b",
+        "title": "Thine Arm, O Lord, in Days of Old",
+        "tokens": 149,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "257f3754778b16a17a4c06e2dbecb2533d5037f7ff5ae87f5b929d3e68d77f70",
+        "family": "257f3754778b16a17a4c06e2dbecb2533d5037f7ff5ae87f5b929d3e68d77f70",
+        "title": "Jesus Is All the World To Me",
+        "tokens": 139,
+        "prompt": "This is a traditional melody in the key of Ab in 6/8 time."
+      },
+      {
+        "id": "7e3ae53b0105a9e987f852833eff5fb10f1860a78c7d1e7ee343eef790a89bec",
+        "family": "7e3ae53b0105a9e987f852833eff5fb10f1860a78c7d1e7ee343eef790a89bec",
+        "title": "Praise My Soul The King Of Heaven",
+        "tokens": 105,
+        "prompt": "This is a traditional melody in the key of Eb in 2/4 time."
+      },
+      {
+        "id": "08d2336523e6b08dc987f291071dc04f4e39aeecedd4c293dcde3ea6844613b6",
+        "family": "08d2336523e6b08dc987f291071dc04f4e39aeecedd4c293dcde3ea6844613b6",
+        "title": "My Faith Looks Up To Thee",
+        "tokens": 113,
+        "prompt": "This is a traditional melody in the key of D in 4/4 time."
+      },
+      {
+        "id": "329d5a5f26de21b96724677d70a3dc0ca9da036ca1fc46e68a2b4c907a04697c",
+        "family": "329d5a5f26de21b96724677d70a3dc0ca9da036ca1fc46e68a2b4c907a04697c",
+        "title": "Dear Christians, One and All Rejoice",
+        "tokens": 126,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "1505d45b5ad3dee0de5a97e603a10c4556747939a9829515409a0b4f9ee1fdc5",
+        "family": "1505d45b5ad3dee0de5a97e603a10c4556747939a9829515409a0b4f9ee1fdc5",
+        "title": "Praise The Lord, Ye Heavens Adore Him",
+        "tokens": 164,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "6a2794450cffa4eaa0952ab87842b0853e942e3767d23fb656fd1ae66e6edd1e",
+        "family": "6a2794450cffa4eaa0952ab87842b0853e942e3767d23fb656fd1ae66e6edd1e",
+        "title": "Jerusalem the Golden",
+        "tokens": 113,
+        "prompt": "This is a traditional melody in the key of C in 4/4 time."
+      },
+      {
+        "id": "284218f0bf691a6b1c81650fba45e9a2f6aec5d35c573e3c38f37a3dccc8dd24",
+        "family": "284218f0bf691a6b1c81650fba45e9a2f6aec5d35c573e3c38f37a3dccc8dd24",
+        "title": "Beautiful Savior",
+        "tokens": 116,
+        "prompt": "This is a traditional melody in the key of Eb in 4/4 time."
+      },
+      {
+        "id": "17e78f82dffc714f1b84b61551a9d9afb1ad23b5b1cf09a67ad2b6ee24bebce2",
+        "family": "17e78f82dffc714f1b84b61551a9d9afb1ad23b5b1cf09a67ad2b6ee24bebce2",
+        "title": "The Bridegroom Soon Will Call Us",
+        "tokens": 164,
+        "prompt": "This is a traditional melody in the key of G in 3/4 time."
+      },
+      {
+        "id": "60574d32090d4d2e5cff2c7b95404bc038174d42f70eb2053cce6f1b153a4979",
+        "family": "60574d32090d4d2e5cff2c7b95404bc038174d42f70eb2053cce6f1b153a4979",
+        "title": "On What Has Now Been Sown",
+        "tokens": 94,
+        "prompt": "This is a traditional melody in the key of D in 4/4 time."
+      },
+      {
+        "id": "f72f92030100c275b7ed0fe8300131786a1fb03cd23b83163ddc73d0e092f4f8",
+        "family": "f72f92030100c275b7ed0fe8300131786a1fb03cd23b83163ddc73d0e092f4f8",
+        "title": "To God Be The Glory",
+        "tokens": 198,
+        "prompt": "This is a traditional melody in the key of Ab in 3/4 time."
+      },
+      {
+        "id": "7a73a9301a1f1bb1692cbb7e74e7d4542620acdc2c045b5b2f42de26a74c3f1b",
+        "family": "7a73a9301a1f1bb1692cbb7e74e7d4542620acdc2c045b5b2f42de26a74c3f1b",
+        "title": "O Lord of Heav'n and Earth and Sea",
+        "tokens": 92,
+        "prompt": "This is a traditional melody in the key of D in 4/4 time."
+      }
+    ],
+    "validation": [
+      {
+        "id": "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+        "family": "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+        "title": "Angels From the Realms of Glory",
+        "tokens": 107,
+        "prompt": "This is a traditional melody in the key of C in 4/4 time."
+      },
+      {
+        "id": "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+        "family": "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+        "title": "Far, Far Away On Judea's Plains",
+        "tokens": 149,
+        "prompt": "This is a traditional melody in the key of F in 4/4 time."
+      },
+      {
+        "id": "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+        "family": "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+        "title": "I Heard The Bells On Christmas Day",
+        "tokens": 95,
+        "prompt": "This is a traditional melody in the key of Eb in 4/4 time."
+      },
+      {
+        "id": "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+        "family": "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+        "title": "Now Praise We Christ, the Holy One",
+        "tokens": 86,
+        "prompt": "This is a traditional melody in the key of C in 4/4 time."
+      },
+      {
+        "id": "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+        "family": "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+        "title": "See Amid the Winter's Snow",
+        "tokens": 151,
+        "prompt": "This is a traditional melody in the key of G in 4/4 time."
+      },
+      {
+        "id": "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e",
+        "family": "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e",
+        "title": "What Child Is This?",
+        "tokens": 227,
+        "prompt": "This is a traditional melody in the key of D in 6/8 time."
+      }
+    ]
+  },
+  "arms": {
+    "frozen": {
+      "history": [
+        {
+          "epoch": 0,
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 2.643566131591797,
+                "body": 1.8209002017974854
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.8865437507629395,
+                "body": 2.3811702728271484
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 2.6672494411468506,
+                "body": 1.663303256034851
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 3.096804618835449,
+                "body": 2.129432439804077
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 1.8173168897628784,
+                "body": 1.0924204587936401
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.891969919204712,
+                "body": 1.435046911239624
+              }
+            ],
+            "body": 1.753712256749471,
+            "nll": 2.5005751252174377
+          }
+        }
+      ],
+      "trainable": 0,
+      "fit_eval_seconds": 0.3699659579433501,
+      "samples": [
+        "X:1\nL1/8\nQ:1/4=120\nM:3/4\nK:G\n d2 |: dc B3 A | GB D2 D2 | EG D2 D2 | G2 B2 d2 | dc B3 A | GB D2 D2 | EG D2 D2 | E2 G2 G2 ::\n d2 d2 de | ed c2 c2 | cB A2 A2 | A2 B2 d2 | dc B3 A | GB D2 D2 | EG D2 D2 | E2 G2 G2 :|\n",
+        "X:1\nL1/4\nQ:1/4=160\nM:3/4\nK:G\n B B B | d2 B/B/ | G G G | A3 | B B B | d2 B/B/ | A G A | G3 | D D D | E2 E/F/ | G G F | E3 |\n E/E/ G E | D D D/D/ | B, B, A, | G,3 |]\n",
+        "X:1\nL1/4\nM:4/4\nK:C\n|: E3/2 F/ G C | c3/2 d/ e c | d B G A | B/c/B/A/ G/A/G/F/ | E3/2 F/ G C | c3/2 d/ e c |\n d B G A | G3 G | g f e d | c B A G | g f e d | e/f/e/d/ c G | g f e d | c B A G | e3 G | e3/2 f/ g c |\n c'3/2 d'/ e c | d B G A | B/c/B/A/ G/A/G/F/ | E3/2 F/ G C | c3/2 d/ e c | d B G A | G4 :|\n",
+        "X:1\nL1/4\nM:4/4\nK:C\n C2 E2 | G2 c2 | A2 A A | G3 G | G3 A | G3 A | G3 E | C4 | C2 E2 | G2 c2 | A2 A A | G3 G | G3 A |\n G3 A | G3 E | C4 | c2 B A | G2 G G | c3 c | c3 c | c3 B | A2 A A | G3 E | C4 | c2 B A | G2 G G |\n c3 c | c3 c | c3 B | A2 A A | G3 E | C4 |\n",
+        "X:1\nL1/8\nM:4/4\nK:F\n C | D2 F>F E2 G>G | FF E>F D3 C | D2 F>F E2 G>G | F>G A/G/F/E/ D3 D | A>A B>A G>F E>G |\n A>A B>A G3 A | F2 F>E D3 C | D2 F>F E2 G>G | FF E>F D3 |]\n",
+        "X:1\nL1/4\nM:4/4\nK:F\n F/G/ | A A A F | D D D G | F F E E | D3 F/G/ | A A A F | D D D G | F F E E | D3 F | F2 G A |\n B A G F | G G A G | F3 F/G/ | A A A F | D D D G | F F E E | D3 z |]\n",
+        "X:1\nL1/8\nQ:3/8=120\nM:6/8\nK:D\n A |\"D\" dAF DFA | d2 d\"G\" dcB |\"D\" AFD DEF |\"A7\" GFG E2 A |\"D\" dAF DFA | d2 d\"G\" dcB |\"D\" ABA\"A7\" GFE |\n\"D\" FDD D2 A |\"D\" FDF ABA |\"Em\" GFE\"G\" B2 B |\"A7\" cAc efe |\"D\" dcd f3 |\"D\" efe\"D7\" d2 c |\n\"G\" BcB\"D\" A2 F |\"Em\" GFG\"A7\" EAG |\"D\" FDD D2 :|\n",
+        "X:1\nL1/8\nM:6/8\nK:D\n f2 e d2 c | d2 B A2 F | GFG EFG | F2 G A3 | DFA d2 c | B2 G e2 d | c2 A B2 ^G | A3 A3 :| ABA d2 A |\n B2 G E2 B | c2 A d2 B | c2 d e2 c | f2 e d2 c | d2 B A2 F | GFG EFG | F2 G A2 A | B2 B e2 e |\n A2 A f2 e | d2 c d2 B | A3 A3 :|\n"
+      ],
+      "metrics": [
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false,
+          "notes": 61,
+          "bars": 17,
+          "nearest": {
+            "title": "Joyful, Joyful, We Adore Thee",
+            "ratio": 0.512396694214876,
+            "shared_intervals": 5
+          }
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 42,
+          "bars": 16,
+          "nearest": {
+            "title": "Songs of Thankfulness and Praise",
+            "ratio": 0.6041666666666666,
+            "shared_intervals": 6
+          },
+          "exported": true
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 95,
+          "bars": 23,
+          "nearest": {
+            "title": "The First Noel",
+            "ratio": 0.43373493975903615,
+            "shared_intervals": 7
+          },
+          "exported": true
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 68,
+          "bars": 32,
+          "nearest": {
+            "title": "There's a Great Day Coming",
+            "ratio": 0.4748201438848921,
+            "shared_intervals": 7
+          },
+          "exported": true
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 57,
+          "bars": 10,
+          "nearest": {
+            "title": "Happy the Man Who Feareth God",
+            "ratio": 0.5416666666666666,
+            "shared_intervals": 5
+          },
+          "exported": true
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false,
+          "notes": 58,
+          "bars": 17,
+          "nearest": {
+            "title": "Lord, Enthroned in Heavenly Splendor",
+            "ratio": 0.5,
+            "shared_intervals": 3
+          }
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 81,
+          "bars": 20,
+          "nearest": {
+            "title": "Hark, the Voice of Jesus Calling",
+            "ratio": 0.4460431654676259,
+            "shared_intervals": 5
+          },
+          "exported": true
+        }
+      ]
+    },
+    "christmas": {
+      "history": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.5603511333465576,
+            2.169726610183716,
+            2.486717700958252,
+            2.031795024871826,
+            2.244290351867676
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 2.2657835483551025,
+                "body": 1.6575548648834229
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.535296678543091,
+                "body": 2.17059326171875
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 2.308236598968506,
+                "body": 1.5410683155059814
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 2.6769485473632812,
+                "body": 1.9731959104537964
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 1.5045368671417236,
+                "body": 0.9271875023841858
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.6275594234466553,
+                "body": 1.2555065155029297
+              }
+            ],
+            "body": 1.5875177284081776,
+            "nll": 2.15306027730306
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            1.9878942966461182,
+            1.9948667287826538,
+            2.2035677433013916,
+            1.577043056488037,
+            2.0306661128997803
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 1.9212580919265747,
+                "body": 1.5323512554168701
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.212930917739868,
+                "body": 1.994424819946289
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 1.96505606174469,
+                "body": 1.4408358335494995
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 2.2916338443756104,
+                "body": 1.8571025133132935
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 1.2274233102798462,
+                "body": 0.802681028842926
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.3765416145324707,
+                "body": 1.091933250427246
+              }
+            ],
+            "body": 1.4532214502493541,
+            "nll": 1.8324739734331768
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.7948811054229736,
+            1.7284307479858398,
+            1.3675378561019897,
+            1.6641974449157715,
+            1.7086187601089478
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 1.6181563138961792,
+                "body": 1.4353777170181274
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 1.9558916091918945,
+                "body": 1.8874355554580688
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 1.6402889490127563,
+                "body": 1.3645910024642944
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 1.960117220878601,
+                "body": 1.7814090251922607
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 0.9957463145256042,
+                "body": 0.7215102314949036
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.1840357780456543,
+                "body": 0.9833144545555115
+              }
+            ],
+            "body": 1.3622729976971943,
+            "nll": 1.5590393642584484
+          }
+        }
+      ],
+      "trainable": 9451776,
+      "fit_eval_seconds": 5.710667207837105,
+      "samples": [
+        "X:1\nL1/8\nQ:1/4=120\nM:3/4\nK:G\n d2 |: dc B3 A | (B>A) G3 D | G3 B (3(AG)F | G4 D2 | G3 B (3(AG)F | G4 E2 | c2 c3 B | A4 A2 | B3 A G2 |\n (A>B) c2 d2 | (3BAG F2 E2 | D4 D2 | d2 d3 e | d2 c2 B2 | A2 A3 B | A4 A2 | B3 A G2 | (A>B) c2 d2 |\n (3BAG F2 E2 | D4 d2 | dc B3 A | B>A G3 D | G3 B (3(AG)F | G4 D2 | G3 B (3(AG)F | G4 D2 | G3 B (3(AG)F | G4 |]\n",
+        "X:1\nL1/4\nQ:1/4=160\nM:3/4\nK:G\n B B/c/ B/A/ | G G D | G A B | B3/2 A/ A | B B/c/ B/A/ | G G D | G A B | A2 D | G A B | B A G | G E D |\n B2 B/A/ | G G D | G A B | A2 D | G2 G/F/ | E E G | A2 B/A/ | G F E | D2 D/D/ | E E/F/ G/E/ | A A c |\n B G F | A2 D | G G/F/ G/F/ | E E/F/ G/E/ | A A A | B2 G/G/ | A A A | B B B | B2 B/A/ | G G D | G A B | A2 D |\n G2 G/F/ | E E G | A2 B/A/ | G F E | D2 D/D/ | E E/F/ G/E/ | A A c | B G F | A2 D | G G/F/ G/F/ | E E/F/ G/E/ |\n A A A | B2 G/G/ | A A A | B B B | B2 B/A/ | G G D | G A B | A2 D | G2 G/F/ | E E G | A2 B/A/ |\n G F E | D2 D/D/ | E E/F/ G/E/ | A A c | B G F | A2 D | G G/F/ G",
+        "X:1\nL1/4\nQ:1/4=100\nM:4/4\nK:C\n c c c c | B c d2 | c c B A | G3 z | A A G A | F G A2 | A A G A | F G A2 | c c B c | A G F E | D C3 |]\n",
+        "X:1\nL1/4\nM:4/4\nK:C\n C2 B, A, | G,2 A, B, | C3 G, | A,3 A, | G,3 G, | A,3 A, | G,3 G, | A,3 G, | C2 B, A, | G,2 A, B, |\n C3 G, | A,2 A,2 | G,3 G, | A,3 A, | G,3 G, | A,3 A, | C2 B, A, | G,3 A, | G,2 C2 | B, A,3 | G,2 C2 |\n B, A,3 | G,2 E2 | D2 C2 | C2 B,2 | A,2 A,2 | G,3 A, | G,3 C | B, A,3 | G,2 C2 | B, A,3 | G,2 C2 | B, A,3 |\n G,2 C2 | B, A,3 | G,2 E2 | D2 C2 | C2 B,2 | A,2 A,2 | G,4- | G,2 A,2 | G,2 G,2 | A,2 A,2 | G,4- | G,2 z2 |\n A, A, A,2 | B, B, B,2 | C C C C | D D D2 | C4 | B, B, B,2 | C C C C | D D D2 | C4 | B,3 B, | C3 C |\n C2 C2 | C3 C | D3 D | C4 | z4 | z4 | z4 | z",
+        "X:1\nL1/8\nM:3/4\nK:F\n C>D |\"C\" E3 F G2 |\"F\" A2 c2 A>F |\"C\" G4 E2 |\"Dm\" F4 C>D |\"C\" E3 F G2 |\"F\" A2 c2 A2 |\"Gm\" G4 E2 |\n\"Dm\" D4 B>B |\"Bb\" d3 d c>B |\"F\" A2 c2 A2 |\"C\" G3 G A>B |\"F\" c4 c>B |\"F\" A2 A2 G2 |\"F\" A3 c A>F | G2 E2 D2 |\"C\" C6 |]\n",
+        "X:1\nL1/4\nM:4/4\nK:F\n F/G/ | A A A F/G/ | A2 A d | c A A G | G3 A | F A G A | F A G A | F F G A | D3 C | F F G A | B2 A G |\n A c A G | G3 A/B/ | c A B G | A c A G/A/ | F A/B/ A/B/ c | d3 A/B/ | c A B G | A c A G/A/ | F A/B/ A/B/ c |\n d3 c | c A A A | d B B B | A A A A | d3 A/B/ | c A A A | d B B B | A A G A | F3 G | A F A d | A3 G |\n A F A d | A3 B | c A c c | d B/c/ B A/G/ | A3 A/B/ | c A c c | d B/c/ B A/G/ | F A/B/ A/B/ c | d3 c |]\n",
+        "X:1\nL1/8\nQ:3/8=120\nM:6/8\nK:D\n A/A/ |:\"D\" d2 d\"A\" A2 A |\"Bm\" B2 B\"D\" A2 A | ddd\"G\" dcd |\"A\" e3- e2 A |\"D\" d2 d\"A\" A2 A |\n\"Bm\" B2 B\"D\" A2 A |\"G\" ddd\"A\" cBc |\"D\" d3- d2 A | A2 A ABA |\"A7\" G2 G G2 G |\"D\" F2 G A2 F |\n\"A7\" E3- E2 A |\"D\" A2 A ABA |\"A7\" G2 G G2 G |\"D\" F2 A\"A7\" E2 F |\"D\" D3- D2\"A\" A/A/ :|\n",
+        "X:1\nL1/8\nM:6/8\nK:D\n f2 e d2 c | d2 B A2 F | GFG EFG | F2 G A3 | DFA d2 c | B2 G e2 d | c2 A B2 c | dfe d2 c | BAG FED |\n FGA Bcd | efg A2 G | FGA BAG | F3 d3 | B2 B e2 e | A2 A d2 d | GFG EFG | F2 G A2 A | DFA d2 c | B2 G e2 d |\n c2 A B2 c | dfe d2 c | BAG FED | FGA Bcd | efg A2 G | FGA BAG | F3 d3 | B2 B e2 e | A2 A d2 d |\n GFG EFG | F2 G A2 A | DFA d2 c | B2 G e2 d | c2 A B2 c | dfe d2 c | BAG FED | FGA Bcd | efg A2 G | FGA BAG |\n F3 d3 | BAG FED | FGA Bcd | efg A2 G | FGA BAG | F3 d3 | BAG FED | FGA Bcd | efg A2 G | F3 d3 |]\n"
+      ],
+      "metrics": [
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 95,
+          "bars": 29,
+          "nearest": {
+            "title": "O Sacred Head, Now Wounded",
+            "ratio": 0.4563758389261745,
+            "shared_intervals": 5
+          },
+          "nearest_train": {
+            "title": "O Blessed Jesus This",
+            "ratio": 0.39436619718309857,
+            "shared_intervals": 6
+          },
+          "midi_error": "cannot expand Stream: badly formed repeats or repeat expressions"
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 201,
+          "bars": 63,
+          "nearest": {
+            "title": "O Holy Spirit, Enter In",
+            "ratio": 0.3643122676579926,
+            "shared_intervals": 7
+          },
+          "nearest_train": {
+            "title": "God Rest Ye Merry Gentlemen",
+            "ratio": 0.2781954887218045,
+            "shared_intervals": 5
+          },
+          "exported": true
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 36,
+          "bars": 11,
+          "nearest": {
+            "title": "Now the Light Has Gone Away",
+            "ratio": 0.5806451612903226,
+            "shared_intervals": 6
+          },
+          "nearest_train": {
+            "title": "To Shepherds As They Watched By Night",
+            "ratio": 0.5074626865671642,
+            "shared_intervals": 5
+          },
+          "exported": true
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false,
+          "notes": 128,
+          "bars": 64,
+          "nearest": {
+            "title": "Lord, Thee I Love with All My Heart",
+            "ratio": 0.4034334763948498,
+            "shared_intervals": 5
+          },
+          "nearest_train": {
+            "title": "O Blessed Jesus This",
+            "ratio": 0.3657142857142857,
+            "shared_intervals": 8
+          }
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false,
+          "notes": 151,
+          "bars": 40,
+          "nearest": {
+            "title": "Rescue the Perishing",
+            "ratio": 0.36792452830188677,
+            "shared_intervals": 4
+          },
+          "nearest_train": {
+            "title": "The First Noel",
+            "ratio": 0.36036036036036034,
+            "shared_intervals": 5
+          }
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 226,
+          "bars": 48,
+          "nearest": {
+            "title": "God Rest Ye Merry Gentlemen",
+            "ratio": 0.3436426116838488,
+            "shared_intervals": 5
+          },
+          "nearest_train": {
+            "title": "God Rest Ye Merry Gentlemen",
+            "ratio": 0.3436426116838488,
+            "shared_intervals": 5
+          },
+          "exported": true
+        }
+      ]
+    },
+    "hymns": {
+      "history": [
+        {
+          "epoch": 1,
+          "steps": [
+            2.6032168865203857,
+            2.222325563430786,
+            2.291154623031616,
+            1.9693894386291504,
+            1.7847440242767334
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 2.2565906047821045,
+                "body": 1.6556951999664307
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.5640406608581543,
+                "body": 2.2117862701416016
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 2.295170783996582,
+                "body": 1.5377291440963745
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 2.6622073650360107,
+                "body": 1.9763790369033813
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 1.494562029838562,
+                "body": 0.9221148490905762
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.6608946323394775,
+                "body": 1.2971781492233276
+              }
+            ],
+            "body": 1.6001471082369487,
+            "nll": 2.1555776794751487
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": [
+            2.017435312271118,
+            1.84065842628479,
+            1.9213448762893677,
+            1.8340811729431152,
+            1.6574066877365112
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 1.8976184129714966,
+                "body": 1.5224610567092896
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.284468173980713,
+                "body": 2.095499038696289
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 1.934574007987976,
+                "body": 1.4348149299621582
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 2.263322591781616,
+                "body": 1.8580456972122192
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 1.2103792428970337,
+                "body": 0.7974328398704529
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.4614551067352295,
+                "body": 1.1930373907089233
+              }
+            ],
+            "body": 1.483548492193222,
+            "nll": 1.8419695893923442
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": [
+            1.4528707265853882,
+            1.6064485311508179,
+            1.672935962677002,
+            1.5179845094680786,
+            1.5324068069458008
+          ],
+          "validation": {
+            "per_song": [
+              {
+                "title": "Angels From the Realms of Glory",
+                "nll": 1.593887448310852,
+                "body": 1.42067289352417
+              },
+              {
+                "title": "Far, Far Away On Judea's Plains",
+                "nll": 2.0667731761932373,
+                "body": 2.034240961074829
+              },
+              {
+                "title": "I Heard The Bells On Christmas Day",
+                "nll": 1.6042646169662476,
+                "body": 1.3519946336746216
+              },
+              {
+                "title": "Now Praise We Christ, the Holy One",
+                "nll": 1.9282466173171997,
+                "body": 1.775403380393982
+              },
+              {
+                "title": "See Amid the Winter's Snow",
+                "nll": 0.9771814346313477,
+                "body": 0.7135014533996582
+              },
+              {
+                "title": "What Child Is This?",
+                "nll": 1.3105214834213257,
+                "body": 1.1283631324768066
+              }
+            ],
+            "body": 1.404029409090678,
+            "nll": 1.580145796140035
+          }
+        }
+      ],
+      "trainable": 9451776,
+      "fit_eval_seconds": 4.865143208997324,
+      "samples": [
+        "X:1\nL1/8\nQ:1/4=120\nM:3/4\nK:G\n d2 |: dc B3 A | GB G2 D2 | EG D3 E | C2 D2 d2 | dc B3 A | GB G2 D2 | E2 D3 E | C2 D2 B2 | d2 d2 e2 |\n B2 B2 c2 | A2 B2 G2 | d2 d2 e2 | B2 B2 c2 | A2 B2 d2 | G2 G2 A2 |1 G2 F2 d2 :|2 G2 F2 G2 ||\n d2 d2 B2 | d2 d2 e2 | B2 B2 c2 | A2 B2 G2 | d2 d2 B2 | d2 d2 e2 | B2 B2 c2 | A2 B2 G2 | G2 G2 A2 |\n d2 d2 B2 | d2 d2 e2 | B2 B2 c2 | A2 B2 G2 | d2 d2 B2 | d2 d2 e2 | B2 B2 c2 | A2 B2 d2 | G2 G2 A2 | G2 F2 D2 |\n E2 D2 G2 | ED C2 D2 | B,2 D2 G2 | ED C2 D2 | B,2 D2 G2 | A2 B2 d2 | G2 G2 A2 | G2 F2 d2 |:\n dc B3 A | GB G2 D2 | EG D3 E | C2 D2 d2 | dc B3 A | GB G2 D2 | E2 D3 E | C2 D2 B2 :",
+        "X:1\nL1/4\nQ:1/4=100\nM:3/4\nK:G\n B B/c/ B/A/ | G G D | G G/A/ B/G/ | A D D | B B/c/ B/A/ | G G D | E/F/ G/E/ F/^D/ | G G, G, |: B B/c/ B/A/ |\n G G D | G G/A/ B/G/ | A D D | B B/c/ B/A/ | G G D | E/F/ G/E/ F/^D/ | G G, G, :| B B/c/ B/A/ | G G D |\n G G/A/ B/G/ | A D D | B B/c/ B/A/ | G G D | E/F/ G/E/ F/^D/ | G G, G, || D D/D/ B, | D D/D/ B, | D D D |\n G G/A/ B/G/ | A A D | G G/G/ D | E/F/ G/E/ F/^D/ | G G, G, |]\n",
+        "X:1\nL1/4\nQ:1/4=100\nM:4/4\nK:C\n G c c c | B c d2 | c3/2 B/ A G | A F G2 | G c c c | B c d2 | c3/2 B/ A B | c A G2 | c d e c |\n d B c2 | d3/2 d/ e c | d B G2 | c B A G | A F G2 | G c c c | B c d2 | c3/2 B/ A G | A F G2 |]\n",
+        "X:1\nL1/4\nM:4/4\nK:C\n C2 E2 | G2 A G | E2 D2 | C3 G | G A A B | A G G2 | G A A B | A G G2 | C2 E2 | G2 A G | E2 D2 | C3 E |\n G2 G A | A G G2 | G A A B | A G G2 | c3/2 c/ c d | e2 e d | c2 B2 | A3 A | c2 c d | e2 e d | c2 B2 | A3 G |\n c3/2 c/ c d | e2 e d | c2 B2 | A3 E | G3/2 G/ G A | A G G2 | G A A B | A G G2 | C2 E2 | G2 A G |\n E2 D2 | C3 E | G2 G A | A G G2 | G A A B | A G G2 | c3/2 c/ c d | e2 e d | c2 B2 | A3 A | c2 c d |\n e2 e d | c2 B2 | A3 A | c2 c d | e2 e d | c2 B2 | A3 A | c2 c d | e2 e d | c2 B2 | A3 A | c2 c d | e2 e d |\n c2 B2 | A3 A | c2 c d | e2 e d | c2 B2 | A3 E | G3/2 G/ G A | A G G2 | G A A B | A G G2 |]\n",
+        "X:1\nL1/8\nM:3/4\nK:F\n C>D |\"C\" E3 F G2 |\"F\" A3 B A2 |\"C\" G2 c4 |\"F\" A6 | A4 C>D | E3 F G2 | A3 B A2 |\"C\" G6 | E4 G2 |\n\"F\" A3 B A2 |\"C\" G2 c4 |\"F\" A4 C>D |\"C\" E3 F G2 |\"F\" A3 B A2 |\"C\" G2 c4 |\"F\" A6 | F4 A2 | A2 c2 c2 |\n\"C\" c2 d2 e2 |\"G\" d6 | G6 | G3 G A2 |\"C\" G3 E C2 |\"Dm\" D4 F2 | D6 | F3 F F2 |\"F\" A2 B2 A2 |\"C\" G6 | E6 |\n G3 A G2 |\"Dm\" F3 G F2 | D4 F2 | D4 F2 |\"F\" A3 B A2 |\"C\" G6 | E6 | G3 A G2 |\"Dm\" F3 G F2 | D4 F2 | D6 |\n A4 A2 | A3 A A2 |\"C\" G4 G2 | G3 G G2 |\"F\" A2 B2 A2 |\"C\" G6 | E6 | G3 A G2 |\"Dm\" F3 G F2 | D4 F2 | D6 | F3 F F2 | A2 B2 A2 |\n\"C\" G6 | E",
+        "X:1\nL1/4\nM:4/4\nK:F\n F/G/ | A A A F/G/ | A2 A d | c A A G | G3 A | F A G A | F A G A | c A G F | F3 G | A2 A d | c2 A G |\n G F F E | E3 A | F A G A | F A G A | c A G F | F3 A | F/G/ A2 d | c A G F | F3 |]\n",
+        "X:1\nL1/8\nQ:3/8=120\nM:6/8\nK:D\n A/A/ |:\"D\" d2 d\"A\" A2 A |\"Bm\" B2 B\"D\" A2 A | ddd\"G\" dcd |\"A\" e3- e2 A |\"D\" d2 d\"A\" A2 A |\n\"Bm\" B2 B\"D\" A2 A |\"G\" ddd\"A\" cde |\"D\" d3- d2 d |\"A\" c2 c\"G\" B2 B |\"A\" A3 A3 |\"D\" d2 d dcd |\n\"A\" e3- e3 |\"D\" d2 d\"A\" A2 A |\"Bm\" B2 B\"D\" A2 A |\"G\" ddd\"A\" cde |\"D\" d3- d2 A :| A |\n\"D\" d2 d e2 e | f2 f e3 | d2 d e2 e | f2 f e3 | fff\"A\" e2 e |\"D\" d2 d e3 | fff\"A\" e2 e |\"D\" d3 d2 A |: d3 d3 |\n B3 B3 | A2 B A2 G | F3 F2 A | d3 d3 | B3 B3 | A2 B A2 G | F3- F3 | d3 d3 | B3 B3 | A2 B A2 G | F3 F2 A |\n d3 d3 | B3 B3 | A2 B A2 G | F3- F3 | d3 d3 | B3 B",
+        "X:1\nL1/8\nM:6/8\nK:D\n f2 e d2 c | d2 B A2 F | GFG EFG | F2 G A3 | DFA d2 c | B2 G e2 d | c2 A B2 ^G | A3 A3 :| ABA d2 c |\n B2 B e2 d | c2 B c2 d | e3 e2 c | dcd A2 G | FGA D3 | G2 F E2 D | G2 F E2 D | GAG B2 c | d3 d2 |]\n"
+      ],
+      "metrics": [
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false,
+          "notes": 169,
+          "bars": 53,
+          "nearest": {
+            "title": "The Love of God",
+            "ratio": 0.37735849056603776,
+            "shared_intervals": 4
+          },
+          "nearest_train": {
+            "title": "Be Still My Soul",
+            "ratio": 0.2627118644067797,
+            "shared_intervals": 4
+          }
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 131,
+          "bars": 32,
+          "nearest": {
+            "title": "God Rest Ye Merry Gentlemen",
+            "ratio": 0.3979591836734694,
+            "shared_intervals": 3
+          },
+          "nearest_train": {
+            "title": "Dear Christians, One and All Rejoice",
+            "ratio": 0.2594594594594595,
+            "shared_intervals": 4
+          },
+          "exported": true
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 63,
+          "bars": 18,
+          "nearest": {
+            "title": "Joyful, Joyful, We Adore Thee",
+            "ratio": 0.6178861788617886,
+            "shared_intervals": 5
+          },
+          "nearest_train": {
+            "title": "The Winds and Billows Loudly Roar",
+            "ratio": 0.5052631578947369,
+            "shared_intervals": 6
+          },
+          "exported": true
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 188,
+          "bars": 68,
+          "nearest": {
+            "title": "For All The Saints",
+            "ratio": 0.391304347826087,
+            "shared_intervals": 6
+          },
+          "nearest_train": {
+            "title": "No, Not One!",
+            "ratio": 0.32669322709163345,
+            "shared_intervals": 6
+          },
+          "exported": true
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": true,
+          "notes": 65,
+          "bars": 20,
+          "nearest": {
+            "title": "See Amid the Winter's Snow",
+            "ratio": 0.5042016806722689,
+            "shared_intervals": 3
+          },
+          "nearest_train": {
+            "title": "A Mighty Fortress Is Our God",
+            "ratio": 0.3880597014925373,
+            "shared_intervals": 4
+          },
+          "exported": true
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false
+        },
+        {
+          "raw": false,
+          "repaired": true,
+          "regular": false,
+          "notes": 72,
+          "bars": 18,
+          "nearest": {
+            "title": "Jesus Came, the Heavens Adoring",
+            "ratio": 0.47863247863247865,
+            "shared_intervals": 5
+          },
+          "nearest_train": {
+            "title": "Praise My Soul The King Of Heaven",
+            "ratio": 0.45217391304347826,
+            "shared_intervals": 8
+          }
+        }
+      ]
+    }
+  },
+  "parameters": 139420416
+}

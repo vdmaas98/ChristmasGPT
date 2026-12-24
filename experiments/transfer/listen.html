@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The carol test · ChristmasGPT</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4efe4;color:#163d34;font:16px/1.5 system-ui,sans-serif}
+main{width:min(94%,820px);margin:38px auto}
+header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-top:5px solid #163d34;padding-top:18px}
+small,.tag{font-weight:680;letter-spacing:.1em;text-transform:uppercase;font-size:12px}
+.tag{color:#a73524}h1{font:normal clamp(38px,6vw,65px)/1.02 Georgia,serif;letter-spacing:-.04em;margin:28px 0 16px}
+h2{font:normal 26px Georgia;margin:20px 0 10px}
+button{color:inherit;cursor:pointer;background:transparent;border:1px solid #78968a;font:inherit;border-radius:22px;padding:8px 18px}
+button:hover{border-color:#163d34}button:disabled{opacity:.42;cursor:default}
+button[aria-pressed=true],.solid{background:#163d34;color:white}
+button:focus-visible{outline:3px solid #ad3829;outline-offset:3px}
+#progress{height:4px;background:#d7d2c5;margin-bottom:20px}#fill{height:100%;background:#a73524}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:16px}
+article{background:#fffdf8;padding:22px;border-radius:16px;box-shadow:0 2px 6px #163d340e}
+article h2{margin-top:0}audio{width:100%;margin-bottom:13px}
+fieldset{border:0;padding:0;margin:6px 0 16px}
+legend{font-weight:600;margin-bottom:7px;padding:0;font-size:15px}
+fieldset div{display:flex;gap:6px}fieldset button{flex:1;padding:8px 3px}
+aside{font-size:14px;margin:12px 0 20px;max-width:70ch}
+footer{padding-top:18px;border-top:1px solid #bcbfb5;margin-top:24px}
+#message{font-size:14px;min-height:24px;margin-top:10px}
+[hidden]{display:none}
+</style>
+<main>
+<header><span class="tag">✳ ChristmasGPT &nbsp; / &nbsp; Listening study</span><small id="count"></small></header>
+<h1>Which tune feels like Christmas?</h1>
+<p>Listen to both melodies before scoring them. Each lasts about 20 seconds. Use the same volume and headphones throughout.</p>
+<aside>Rate each question from 1 (not at all) to 5 (very much). The same instrument plays every tune. You can replay clips and revise ratings before finishing.</aside>
+<div id="progress"><div id="fill"></div></div>
+<section id="cards"></section>
+<footer><button id="back">← Previous</button><button id="next" class="solid">Next pair →</button></footer>
+<div id="message" role="status"></div>
+<aside>Your ratings stay in this tab until you download them. Refreshing starts a new session. No names or network access required.</aside>
+</main>
+<script>
+const study=__DATA__, el=id=>document.getElementById(id);
+const questions=['Does it sound like Christmas?','Would you listen again?'];
+function shuffled(items){
+ const arr=items.slice();
+ for(let i=arr.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]]
+ }
+ return arr
+}
+const draws=shuffled([0,1,2,3,4,5,6,7]),sides=shuffled([0,0,0,0,1,1,1,1]);
+const trials=draws.map((draw,i)=>({draw,clips:[sides[i],1-sides[i]].map(condition=>({condition,heard:false,ratings:[null,null]}))}));
+let pos=0;
+function complete(){return trials[pos].clips.every(c=>c.heard&&c.ratings.every(Boolean))}
+function update(){
+ el('next').disabled=!complete();
+ el('message').textContent=complete()?'Pair complete.':'Play both clips to the end and choose all four ratings.';
+}
+function show(){
+ document.querySelectorAll('audio').forEach(player=>player.pause());
+ el('cards').replaceChildren();el('back').disabled=pos===0;
+ el('next').textContent=pos===7?'Download ratings ↓':'Next pair →';
+ el('count').textContent='Pair '+(pos+1)+' of 8';
+ el('fill').style.width=((pos+1)*12.5)+'%';
+ const trial=trials[pos];
+ trial.clips.forEach((clip,i)=>{
+  const card=document.createElement('article');
+  card.innerHTML='<h2>Melody '+(i?'B':'A')+'</h2><audio controls preload="metadata"></audio>';
+  const player=card.querySelector('audio');
+  player.src='data:audio/mpeg;base64,'+study[clip.condition][trial.draw];
+  player.onplay=()=>document.querySelectorAll('audio').forEach(a=>{if(a!==player)a.pause()});
+  player.onended=()=>{clip.heard=true;update()};
+  questions.forEach((q,k)=>{
+   const field=document.createElement('fieldset');
+   field.innerHTML='<legend>'+q+'</legend><div></div>';
+   for(let v=1;v<=5;v++){
+    const btn=document.createElement('button');btn.textContent=v;
+    btn.setAttribute('aria-pressed',clip.ratings[k]===v);
+    btn.onclick=()=>{clip.ratings[k]=v;field.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===btn));update()};
+    field.lastElementChild.append(btn)
+   }
+   card.append(field)
+  });
+  el('cards').append(card)
+ });
+ update()
+}
+el('back').onclick=()=>{if(pos>0){pos--;show()}};
+el('next').onclick=()=>{
+ if(!complete())return;
+ if(pos<7){pos++;show();return}
+ const results={study:'ChristmasGPT-transfer-v1',conditions:['repeat','transfer'],questions,trials};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(results,null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='carol-ratings-'+Date.now()+'.json';a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),2000);
+ el('message').textContent='Thank you! Your download contains the ratings and model identities.';
+};
+show()
+</script>
+</html>

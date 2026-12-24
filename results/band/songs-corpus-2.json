@@ -1,0 +1,61 @@
+{
+  "tunes": {
+    "scores": 154,
+    "tunes": 566
+  },
+  "minor": 147,
+  "carols": {
+    "joy to the world": 5,
+    "jingle bells": 6,
+    "o holy night": 2,
+    "while shepherds": 1,
+    "hark the herald": 11,
+    "il est ne": 9,
+    "ding dong merrily": 3,
+    "god rest ye": 2,
+    "pat-a-pan": 1,
+    "deck the halls": 6,
+    "up on the housetop": 3,
+    "angels we have heard": 4,
+    "adeste fideles": 1,
+    "silent night": 2,
+    "in dulci jubilo": 3,
+    "greensleeves": 1,
+    "twelve days": 2
+  },
+  "own_bass": 28,
+  "left_out": {
+    "metre": 943,
+    "scores: not lively": 3448,
+    "scores: same tune again": 250,
+    "scores: end": 230,
+    "too many chords": 39,
+    "scores: ": 3,
+    "tunes: not lively": 2167,
+    "tunes: same tune again": 731,
+    "scores: end, same bars": 3,
+    "scores: same bars": 6,
+    "scores: end, fit, same bars": 1,
+    "scores: end, fit": 2,
+    "tunes: fit": 75,
+    "tunes: ": 12,
+    "tunes: same bars": 68,
+    "tunes: fit, same bars": 13
+  },
+  "per_pass": [
+    814,
+    814,
+    814
+  ],
+  "validation": 30,
+  "scores": {
+    "tune": 2472,
+    "band": 2472,
+    "musical": 2472,
+    "songs": 2472
+  },
+  "notes_per_beat": 1.47,
+  "real_grooves": 432,
+  "distinct_drum_lines": 241,
+  "input_sha256": "687bad25cfd3cae63ce7d3330c236a467c97e2c911cc6ef1d8479d96278823f1"
+}

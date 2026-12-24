@@ -1,0 +1,6 @@
+torch==2.7.1
+transformers==4.53.3
+peft==0.16.0
+accelerate==1.10.1
+bitsandbytes==0.47.0
+numpy==2.2.6

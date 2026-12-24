@@ -1,0 +1,251 @@
+{
+  "seconds": 8.582832208136097,
+  "prompt": "This is a gentle traditional English Christmas carol in G major in 3/4 time, sung on a snowy winter night.",
+  "seed": 42,
+  "model": "sander-wood/text-to-music",
+  "weights_sha256": "358ef1222e6a9ee5e7b5d6e6f90766058eff7acd2ffe10eb90e120c72fc67e39",
+  "parameters": 139420416,
+  "torch": "2.11.0",
+  "transformers": "4.48.3",
+  "generation": {
+    "do_sample": true,
+    "top_p": 0.9,
+    "top_k": 0,
+    "num_beams": 1,
+    "num_return_sequences": 4,
+    "max_new_tokens": 384,
+    "early_stopping": false
+  },
+  "samples": [
+    {
+      "file": "0.abc",
+      "changed": true,
+      "raw": {
+        "parsed": false,
+        "error": "no active default note length provided for note processing. tPrev: <music21.abcFormat.ABCMetadata 'X:1'>, token: <music21.abcFormat.ABCNote 'L1/8'>, tNext: <music21.abcFormat.ABCMetadata 'Q:1/4=100'>"
+      },
+      "repaired": {
+        "parsed": true,
+        "notes": 134,
+        "bar_quarters": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "file": "1.abc",
+      "changed": true,
+      "raw": {
+        "parsed": false,
+        "error": "no active default note length provided for note processing. tPrev: <music21.abcFormat.ABCMetadata 'X:1'>, token: <music21.abcFormat.ABCNote 'L1/8'>, tNext: <music21.abcFormat.ABCMetadata 'Q:1/4=120'>"
+      },
+      "repaired": {
+        "parsed": true,
+        "notes": 50,
+        "bar_quarters": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          0.25,
+          3.0,
+          5.0,
+          3.0,
+          1.0,
+          3.0,
+          22.5
+        ]
+      }
+    },
+    {
+      "file": "2.abc",
+      "changed": true,
+      "raw": {
+        "parsed": false,
+        "error": "no active default note length provided for note processing. tPrev: <music21.abcFormat.ABCMetadata 'X:1'>, token: <music21.abcFormat.ABCNote 'L1/8'>, tNext: <music21.abcFormat.ABCMetadata 'Q:1/4=100'>"
+      },
+      "repaired": {
+        "parsed": true,
+        "notes": 74,
+        "bar_quarters": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "file": "3.abc",
+      "changed": true,
+      "raw": {
+        "parsed": false,
+        "error": "no active default note length provided for note processing. tPrev: <music21.abcFormat.ABCMetadata 'X:1'>, token: <music21.abcFormat.ABCNote 'L1/8'>, tNext: <music21.abcFormat.ABCMetadata 'Q:1/4=120'>"
+      },
+      "repaired": {
+        "parsed": false,
+        "error": "Cannot make a step out of '^'"
+      }
+    },
+    {
+      "file": "4.abc",
+      "changed": true,
+      "raw": {
+        "parsed": false,
+        "error": "no active default note length provided for note processing. tPrev: <music21.abcFormat.ABCMetadata 'X:1'>, token: <music21.abcFormat.ABCNote 'L1/4'>, tNext: <music21.abcFormat.ABCMetadata 'Q:1/8=120'>"
+      },
+      "repaired": {
+        "parsed": true,
+        "notes": 41,
+        "bar_quarters": [
+          1.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "file": "5.abc",
+      "changed": true,
+      "raw": {
+        "parsed": false,
+        "error": "no active default note length provided for note processing. tPrev: <music21.abcFormat.ABCMetadata 'X:1'>, token: <music21.abcFormat.ABCNote 'L1/8'>, tNext: <music21.abcFormat.ABCMetadata 'Q:1/4=120'>"
+      },
+      "repaired": {
+        "parsed": true,
+        "notes": 52,
+        "bar_quarters": [
+          1.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          2.0,
+          2.0,
+          3.0,
+          3.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "file": "6.abc",
+      "changed": true,
+      "raw": {
+        "parsed": false,
+        "error": "no active default note length provided for note processing. tPrev: <music21.abcFormat.ABCMetadata 'X:1'>, token: <music21.abcFormat.ABCNote 'L1/8'>, tNext: <music21.abcFormat.ABCMetadata 'Q:1/4=100'>"
+      },
+      "repaired": {
+        "parsed": true,
+        "notes": 40,
+        "bar_quarters": [
+          0.5,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "file": "7.abc",
+      "changed": true,
+      "raw": {
+        "parsed": false,
+        "error": "no active default note length provided for note processing. tPrev: <music21.abcFormat.ABCMetadata 'X:1'>, token: <music21.abcFormat.ABCNote 'L1/4'>, tNext: <music21.abcFormat.ABCMetadata 'Q:1/8=120'>"
+      },
+      "repaired": {
+        "parsed": true,
+        "notes": 85,
+        "bar_quarters": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ]
+      }
+    }
+  ]
+}

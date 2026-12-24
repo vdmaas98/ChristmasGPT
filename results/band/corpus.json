@@ -1,0 +1,113 @@
+{
+  "styles": {
+    "soul": 296,
+    "funk": 472,
+    "hiphop": 281,
+    "rock": 925,
+    "latin": 627,
+    "afrobeat": 680,
+    "dance": 190
+  },
+  "pieces": {
+    "piece": 108,
+    "carol": 56,
+    "hymn": 141,
+    "bach": 246
+  },
+  "examples": {
+    "piece": 612,
+    "carol": 672,
+    "too long": 12,
+    "hymn": 516,
+    "bach": 492
+  },
+  "drum_excerpts": 187,
+  "validation": 70,
+  "instruments": [
+    [
+      "piano",
+      41
+    ],
+    [
+      "violin",
+      20
+    ],
+    [
+      "cello",
+      18
+    ],
+    [
+      "choir",
+      18
+    ],
+    [
+      "organ",
+      16
+    ],
+    [
+      "flute",
+      12
+    ],
+    [
+      "guitar",
+      10
+    ],
+    [
+      "trombone",
+      9
+    ],
+    [
+      "harpsichord",
+      9
+    ],
+    [
+      "tuba",
+      8
+    ],
+    [
+      "viola",
+      8
+    ],
+    [
+      "horn",
+      7
+    ],
+    [
+      "strings",
+      7
+    ],
+    [
+      "double bass",
+      7
+    ],
+    [
+      "harp",
+      5
+    ],
+    [
+      "trumpet",
+      4
+    ],
+    [
+      "bassoon",
+      3
+    ],
+    [
+      "saxophone",
+      2
+    ],
+    [
+      "clarinet",
+      2
+    ],
+    [
+      "bells",
+      1
+    ],
+    [
+      "bass guitar",
+      1
+    ]
+  ],
+  "input_sha256": "15108a65353766b36a51ca7e9ccb699770ed31989f8a4607a9cddd745b978f8b"
+}

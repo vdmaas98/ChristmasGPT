@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChristmasGPT</title>
+<meta name="description" content="Ask a language model for a Christmas song and hear exactly what it wrote.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="world" aria-label="A sleigh riding over the song as a road, with the band beside it"></canvas>
+  <div id="players"></div>
+
+  <form id="ask">
+    <h1>
+      Have <select id="who" aria-label="Composer"><option value="trained">trained Qwen</option><option value="original">original Qwen</option></select>
+      write a Christmas song
+      <span>in <select id="key" aria-label="Key"><option>C</option><option selected>G</option><option>F</option><option>D</option><option>A</option></select></span>
+      <span>with a <select id="beat" aria-label="Beat"><option>pop</option><option>march</option><option>swing</option></select> beat.</span>
+    </h1>
+    <div class="go">
+      <button id="compose" type="submit">Compose</button>
+      <p id="status" role="status"></p>
+    </div>
+  </form>
+
+  <div id="score" hidden><strong id="points">0</strong><span id="streak"></span></div>
+  <p id="call" aria-live="polite"></p>
+
+  <div id="result" role="dialog" aria-labelledby="verdict" hidden>
+    <h2 id="verdict"></h2>
+    <p id="tally"></p>
+    <button id="again" type="button">Ride again</button>
+    <button id="other" type="button"></button>
+  </div>
+
+  <div id="dash">
+    <code id="line"></code>
+    <input id="position" type="range" min="0" max="1000" value="0" aria-label="Position in the song">
+    <div class="row">
+      <button id="play" type="button" disabled>Play</button>
+      <label>Speed <input id="speed" type="range" min="60" max="200" value="120"> <output id="bpm">120</output></label>
+      <button id="view" type="button" title="Change the view (V)">From the sleigh</button>
+      <span id="hint"></span>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="texts">
+    <div>
+      <h2>Trained Qwen wrote</h2>
+      <p>First the speed, the instruments, the patterns and who plays in each verse. Then the tune, one bar per line with its chords.</p>
+      <pre id="text-trained" tabindex="0"></pre>
+      <h3>Its whole prompt</h3>
+      <pre class="prompt" id="prompt-trained" tabindex="0"></pre>
+    </div>
+    <div>
+      <h2>Original Qwen wrote</h2>
+      <p>The same model before training. It first reads an explanation, with an example band but only one bar of tune.</p>
+      <pre id="text-original" tabindex="0"></pre>
+      <h3>Its whole prompt</h3>
+      <pre class="prompt" id="prompt-original" tabindex="0"></pre>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>Does training help?</h2>
+    <p>In the test, both models got the same 60 requests with one try each, and the original was shown three finished songs first. Trained Qwen wrote 55 songs that follow the format from start to end. The original wrote 30, and 13 of those were mostly copies of a song it had just been shown.</p>
+    <p>A stricter check asks for a tune that fits its chords, varies and ends on the home note, with a band that builds up. Trained Qwen passed 20 times, with tunes of its own. The original passed 9 times, each time with a copied tune.</p>
+    <p>The weak spots: about half of the trained model's songs don't end on the home note, and nearly all its drum, bass and chord patterns are ones it learned in training. Among its songs written earlier, those that pass the stricter check come first. The original's are in the order they were written, broken ones included.</p>
+    <p>On this page the original gets an explanation instead of full songs, so these numbers don't describe it here. Each prompt is shown below the song. If a model writes standard ABC instead, a piano plays that exactly as written. Trained Qwen starts over when a song breaks the format, up to three tries. Original Qwen gets one. The page never corrects a song: a broken one is played as written, and what can't be read stays silent.</p>
+    <p class="credits">Model: Qwen3-8B-Base, fine-tuned on old folk songs and Christmas carols with band arrangements. Instruments: the sounds that come with macOS.</p>
+  </section>
+</main>
+<script src="world.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

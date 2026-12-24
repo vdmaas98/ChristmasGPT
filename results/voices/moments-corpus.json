@@ -1,0 +1,15 @@
+{
+  "pieces": {
+    "carol": 18,
+    "hymn": 182,
+    "bach": 261
+  },
+  "validation": 30,
+  "per_pass": [
+    1176,
+    1160,
+    1176
+  ],
+  "distinct_examples": 3366,
+  "input_sha256": "dbf919e922d190fc32b537de30626e3698a2e67cccd8b15405e9981140dcea64"
+}

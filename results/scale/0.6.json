@@ -1,0 +1,548 @@
+{
+  "repo": "Qwen/Qwen3-0.6B-Base",
+  "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+  "manifest": "77286c9639376082f8a0a2748d240775ab0489dc435b4ffbf91ae87d404ede8a",
+  "gpu": "NVIDIA A10G",
+  "torch": "2.7.1+cu126",
+  "trainable": 2293760,
+  "seed": 42,
+  "prompt": "This is a traditional Christmas carol in C major in 4/4 time.\nABC:\nX:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\n",
+  "folds": [
+    {
+      "index": 0,
+      "split": {
+        "christmas": [
+          "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+          "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+          "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+          "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+          "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+          "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+          "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+          "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911"
+        ],
+        "validation": [
+          "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+          "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+          "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+          "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+          "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+          "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e"
+        ]
+      },
+      "base": {
+        "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632": {
+          "full": 2.7372515201568604,
+          "body": 2.857769727706909
+        },
+        "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d": {
+          "full": 2.6054184436798096,
+          "body": 2.649912118911743
+        },
+        "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16": {
+          "full": 2.8567066192626953,
+          "body": 3.0689194202423096
+        },
+        "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004": {
+          "full": 3.2672653198242188,
+          "body": 3.6163268089294434
+        },
+        "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289": {
+          "full": 1.836000680923462,
+          "body": 1.7280592918395996
+        },
+        "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e": {
+          "full": 1.701347827911377,
+          "body": 1.5697780847549438
+        }
+      },
+      "losses": [
+        2.641623020172119,
+        2.30525803565979,
+        2.475128173828125,
+        2.2715628147125244,
+        2.1550354957580566,
+        2.2215447425842285,
+        2.198659658432007,
+        2.217226505279541,
+        1.7802337408065796,
+        2.133131265640259,
+        1.987902283668518,
+        2.0012524127960205,
+        1.5703023672103882,
+        1.9460976123809814,
+        1.8918743133544922
+      ],
+      "adapted": {
+        "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632": {
+          "full": 1.9648315906524658,
+          "body": 2.294684648513794
+        },
+        "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d": {
+          "full": 1.965686321258545,
+          "body": 2.183645248413086
+        },
+        "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16": {
+          "full": 1.9482060670852661,
+          "body": 2.353353261947632
+        },
+        "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004": {
+          "full": 2.329437017440796,
+          "body": 2.8718881607055664
+        },
+        "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289": {
+          "full": 1.2598587274551392,
+          "body": 1.3171645402908325
+        },
+        "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e": {
+          "full": 1.3474984169006348,
+          "body": 1.3505713939666748
+        }
+      }
+    },
+    {
+      "index": 1,
+      "split": {
+        "christmas": [
+          "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+          "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+          "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+          "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+          "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+          "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+          "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+          "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+          "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+          "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e"
+        ],
+        "validation": [
+          "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+          "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+          "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb"
+        ]
+      },
+      "base": {
+        "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174": {
+          "full": 2.4013302326202393,
+          "body": 2.4097721576690674
+        },
+        "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40": {
+          "full": 2.923771381378174,
+          "body": 3.170689105987549
+        },
+        "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a": {
+          "full": 2.673562526702881,
+          "body": 2.7297987937927246
+        },
+        "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155": {
+          "full": 2.513113021850586,
+          "body": 2.551356792449951
+        },
+        "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb": {
+          "full": 2.0605828762054443,
+          "body": 1.9836794137954712
+        }
+      },
+      "losses": [
+        2.46720290184021,
+        2.404470205307007,
+        2.6998555660247803,
+        1.9444700479507446,
+        2.291983127593994,
+        2.225355625152588,
+        2.153215169906616,
+        2.196920871734619,
+        1.9227328300476074,
+        2.022573232650757,
+        1.9931601285934448,
+        1.8615697622299194,
+        1.7221769094467163,
+        1.8913748264312744,
+        1.8789838552474976
+      ],
+      "adapted": {
+        "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174": {
+          "full": 1.6528326272964478,
+          "body": 1.860131859779358
+        },
+        "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40": {
+          "full": 2.0328028202056885,
+          "body": 2.559596538543701
+        },
+        "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a": {
+          "full": 2.106642246246338,
+          "body": 2.359254837036133
+        },
+        "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155": {
+          "full": 1.7500085830688477,
+          "body": 1.9671244621276855
+        },
+        "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb": {
+          "full": 1.5917640924453735,
+          "body": 1.6913617849349976
+        }
+      }
+    },
+    {
+      "index": 2,
+      "split": {
+        "christmas": [
+          "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+          "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+          "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+          "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+          "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+          "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+          "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+          "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+          "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+          "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+          "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e"
+        ],
+        "validation": [
+          "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+          "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691"
+        ]
+      },
+      "base": {
+        "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00": {
+          "full": 3.219317674636841,
+          "body": 3.639439105987549
+        },
+        "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2": {
+          "full": 2.2225451469421387,
+          "body": 2.1162145137786865
+        },
+        "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687": {
+          "full": 2.082197427749634,
+          "body": 2.0080032348632812
+        },
+        "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4": {
+          "full": 2.7712552547454834,
+          "body": 2.8841805458068848
+        },
+        "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691": {
+          "full": 2.852362871170044,
+          "body": 3.041788101196289
+        }
+      },
+      "losses": [
+        2.7239224910736084,
+        2.339592695236206,
+        2.5286717414855957,
+        1.9439406394958496,
+        2.1169610023498535,
+        2.1016578674316406,
+        2.066847324371338,
+        2.1993443965911865,
+        2.0457420349121094,
+        2.0164053440093994,
+        1.8723160028457642,
+        1.8642640113830566,
+        1.8582593202590942,
+        1.891693353652954,
+        1.799915075302124
+      ],
+      "adapted": {
+        "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00": {
+          "full": 2.1988680362701416,
+          "body": 2.7940762042999268
+        },
+        "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2": {
+          "full": 1.5275098085403442,
+          "body": 1.6276968717575073
+        },
+        "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687": {
+          "full": 1.6356194019317627,
+          "body": 1.7266477346420288
+        },
+        "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4": {
+          "full": 2.107799530029297,
+          "body": 2.3601205348968506
+        },
+        "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691": {
+          "full": 1.9720600843429565,
+          "body": 2.367415189743042
+        }
+      }
+    },
+    {
+      "index": 3,
+      "split": {
+        "christmas": [
+          "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+          "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+          "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+          "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+          "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+          "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+          "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+          "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+          "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+          "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+          "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+          "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e"
+        ],
+        "validation": [
+          "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b"
+        ]
+      },
+      "base": {
+        "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579": {
+          "full": 2.009437084197998,
+          "body": 1.9072893857955933
+        },
+        "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3": {
+          "full": 2.5006661415100098,
+          "body": 2.545656442642212
+        },
+        "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf": {
+          "full": 2.4951817989349365,
+          "body": 2.4826011657714844
+        },
+        "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece": {
+          "full": 3.1103765964508057,
+          "body": 3.381404399871826
+        },
+        "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b": {
+          "full": 1.7664263248443604,
+          "body": 1.6519649028778076
+        }
+      },
+      "losses": [
+        2.6547000408172607,
+        2.535137176513672,
+        2.528934955596924,
+        2.1058311462402344,
+        2.1128344535827637,
+        1.9624662399291992,
+        2.0618467330932617,
+        2.205007553100586,
+        2.386448860168457,
+        2.008068323135376,
+        1.9170773029327393,
+        1.8049278259277344,
+        1.9913204908370972,
+        1.960050344467163,
+        1.7172560691833496
+      ],
+      "adapted": {
+        "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579": {
+          "full": 1.4939460754394531,
+          "body": 1.5516581535339355
+        },
+        "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3": {
+          "full": 1.9275249242782593,
+          "body": 2.1749658584594727
+        },
+        "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf": {
+          "full": 1.999466896057129,
+          "body": 2.1635823249816895
+        },
+        "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece": {
+          "full": 2.324390411376953,
+          "body": 2.8127951622009277
+        },
+        "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b": {
+          "full": 1.3194139003753662,
+          "body": 1.3781447410583496
+        }
+      }
+    },
+    {
+      "index": 4,
+      "split": {
+        "christmas": [
+          "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174",
+          "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632",
+          "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d",
+          "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40",
+          "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16",
+          "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004",
+          "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4",
+          "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289",
+          "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb",
+          "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691",
+          "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b",
+          "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e"
+        ],
+        "validation": [
+          "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf",
+          "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911"
+        ]
+      },
+      "base": {
+        "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898": {
+          "full": 2.368267297744751,
+          "body": 2.348250150680542
+        },
+        "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf": {
+          "full": 2.0433943271636963,
+          "body": 1.9711120128631592
+        },
+        "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b": {
+          "full": 2.4927213191986084,
+          "body": 2.5556416511535645
+        },
+        "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002": {
+          "full": 2.7720389366149902,
+          "body": 2.884915351867676
+        },
+        "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911": {
+          "full": 2.3037965297698975,
+          "body": 2.2612524032592773
+        }
+      },
+      "losses": [
+        2.5477614402770996,
+        2.6150479316711426,
+        2.5338666439056396,
+        2.232130527496338,
+        2.045142889022827,
+        2.0647904872894287,
+        2.0731825828552246,
+        2.0705952644348145,
+        2.392486572265625,
+        2.083430290222168,
+        1.8825578689575195,
+        1.924025535583496,
+        1.9912807941436768,
+        1.9849576950073242,
+        1.7405366897583008
+      ],
+      "adapted": {
+        "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898": {
+          "full": 1.6874425411224365,
+          "body": 1.9306937456130981
+        },
+        "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf": {
+          "full": 1.5025384426116943,
+          "body": 1.5910981893539429
+        },
+        "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b": {
+          "full": 1.8348952531814575,
+          "body": 2.090489149093628
+        },
+        "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002": {
+          "full": 2.0980441570281982,
+          "body": 2.441606044769287
+        },
+        "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911": {
+          "full": 1.4828969240188599,
+          "body": 1.6492246389389038
+        }
+      }
+    }
+  ],
+  "samples": {
+    "base": {
+      "free": [
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nK:0\nX:0\nS:0\nA:1\nS:0\nQ:0\nS:0\nX:0\nS:0\nL:0\nL:0\nM:0\nM:0\nC:0\nA:0\nA:0\nM:0\nQ:0\nX:0\nK:0\nK:0\nA:0\nS:0\nA:0\nQ:0\nA:0\nS:0\nX:0\nS:0\nS:0\nL:0\nM:0\nL:0\nA:0\nK:0\nS:0\nX:0\nL:0\nM:0\nK:0\nS:0\nA:0\nM:0\nQ:0\nL:0\nA:0\nS:0\nS:0\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nG:D\nO:E\nY:A\nTh:1/4\nAdm:1/4\nOrg:1/4\nOeTh:1/4=100\nZ:1\nS:1\nP:1\nT:1\n\u201cStave patterns\u201d in 2/4 time in F major.\nDracula:\nR:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:E\nG:3\nO:C\nY:B\nTh:1/4\nAdm:1/4\nOrg:1/4\nOeTh:1/4=100\nZ:1\nS:1\nP:1\nT:1\n\u201cStave patterns\u201d in C major.\nBrescia:\nR:1\nM:4/4\nL:1/4\nQ:1\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nG:100\nHW:\nX:100\nM:100\nL:100\nQ:100=100\nK:100\nG:100\nHW:\nX:100\nM:100\nL:100\nQ:100=100\nK:100\nG:100\nXX:\nX:100\nM:100\nL:100\nQ:100\nK:100\nG:100\nXV:\nX:100\nM:100\nL:100\nQ:100\nK:100\nG:100\nXW:\nX:100\nM:100\nL:100\nQ:10\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nK:5/4=70\nM:1\nM:1\n\nTh\nS:1\nI:2\nR:1\nT:2\nD:3\nO:2\nC:1\nL:1\nI:1\nS:1\nI:1\nR:1\nT:1\nD:1\nO:1\nC:1\nL:1\nI:1\nS:1\nI:1\nR:1\nT:1\nD:1\nO:1\nC:1\nL:1\nI:1\nS:1\nI:1\nR:1\nT:1\nD:1\nO:1\nC:1\nL:1\nI:1\nS:1\nI:1\nR:1\nT:1\nD:1\nO:1\nC:1\nL\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nW:4\nS:4\nY:4\nU:1\nZ:1\nD:1\nE:1\nF:1\nG:1\nThe song\u2019s two places A and E stand for first and seventh.\nIt\u2019s just: C\nPend yourself to A in 3 or 4 places, as\nyou\u2019ve already run the end of \u201cPendulate\u201d.\nNow the three big strings starting at the middle.\nThe first line starts low, the second line is\nthrough, the third one is the high.\nI guess\nyou need to see, but the church just will not\nanswer you for me.\nYou can just \u201cQuick and papylore\nI would like to just record the ends.\nJust let me jump to finish\nto stay below the neck\n\u201cOooooooo.\u201d\nYou may think it\u2019s jitters to fiddle the\nends, but I just work it. This\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nR:4/4\n[0]S:CDW\nD:60\nP:4\nQ:1\nE:1\nT:1\nC:55\nQ:100\n  Download The Magazine Download The Album\n\n\nFronted by Humor:\nIt's the funniest, warmest and calmest album out there! Is it one of the\nsurest signs that the man who would write the best songs for\nStanley Porter's carol collection, a man who I would think could\nplay D.B. From Mellow, Mellow the Dog, Monkeys, Bees, and\nAnimals, is truly a living soul. Be that as it may, S-Heard\nNancy is neither an alcoholic, nor a liquor-free drinker. But\nthat is the matter, instead of being her main focus, her\ntelegliding, soul-crushing, and\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nI:C\nA:B\nB:C\nK:100\nQ:4/4\nL:4/4\nX:4/4\nM:4/4\nX:\nM:\nL:\nQ:100\nK:4/4\nI:4/4\nA:4/4\nK:\nQ:\nL:\nX:\nM:\nY:\nH:\nJ:\nS:\nC:\nT:\nV:\nC:5\nK:5\nX:5\nM:5\nL:5\nQ:100\nK:100\nI:100\nA:100\nK:100\nQ:100\nL:100\nX:100\nM:100\nQ:100\nL:100\nX:100\nM:100\nL\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\n### Christmas Carol in C Major (4/4 Time) - ABC\n**Improvised by Bob D. \u2013**\n1. X:1\n2. M:4/4\n3. L:1/4\n4. Q:1/4=100\n5. K:C\n6. G:100\n\n### Pans: 5\n**Play: M \u2013 G \u2013 X \u2013 Q \u2013 M \u2013 Q \u2013 M \u2013 X \u2013 L**\n**Pre-Main Keys: C \u2013 B \u2013 G \u2013 D \u2013 C \u2013 A \u2013 F \u2013 E**\n\n### Why Play a C Major?\n**Traditional Christmas Song Style**\n**A warm hour to listen**\n**Springtime is near,**\n**The sign of a friend,**\n**Christmas is here and we\u2019ll give.**\n**Even if, I mean, God\u2019s peace\u2026**\n\n**But I\u2019m certain you\u2019ve looked up,**\n**And\n"
+      ],
+      "bars": [
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nC F G A | D G A B | C D G A | B C D G | A B C D | G A B C | D A B C | F G A B |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nF G C D | E G C F | E F G A | B E G C | B D E F | E F G A | B D E F | E F G A |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA2 C2 | A2 D2 | A2 B2 | D2 A2 | B2 A2 | A2 D2 | A2 D2 | D2 A2 |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nF4 | E4 | A4 | A4 | A4 | A4 | E4 | D4 |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA B C D | E F G G | E F G G | E F G G | E F G G | E F G G | E F G G | E F G G |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA B C D | E F G G | F G G F | D E E F | E F G G | C D D C | B A A B | A B A C |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nC A D B | E F G A | F G E B | D C A E | D C B G | E F A B | G E C F | A C E B |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA3 B | D F G B | E C E D | A C E A | D C D A | B B B A | C C C A | E E E B |]\n"
+      ]
+    },
+    "adapted": {
+      "free": [
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nK:Cm\nG D G A B bG D\nE F B bF cG bE a] A A dB A cB bG bF bA] cG dG eF cG bF] cE aB] B aA] dC B cA] B] A] A E B dG] dB A cB] G F B cG dG eF cG bF] B] A] A G D G A B bG D E F B] B cG] dG bF dB A cG bF] G F B cG dG B] G cB] aF dB A cB] B aA] dC cG bF B] A dG] B] A] G B] A] A] A E B] A dG dG F B] G dB G F\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nG:D C A B C G:A F B| A| A A]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nG:1/4 2/4\n100 100 100 100\nB 2 3 3 2\n100 100 100 100\nF:3 2 3 3 2\n100 100 100 100\nA 3 2 3 2\n100 100 100 100\nF:2 1 2 3 3 2\n100 100 100 100\nC:3 2 3 2 2 1\n100 100 100 100\nE:3 2 3 2 3 2\n100 100 100\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nK:5/4=125\nQ:5/4=125\nQ:1/4=100\nQ:5/4=125\nQ:1/4=100\nQ:5/4=125\nQ:1/4=100\nQ:5/4=125\nK:1/4=100\nK:5/4=125\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nk|q:1 4| 1 1| 1 4| 1 1| 1 1| 4 1| 1 1| 1 4| 4 1| 1 4| 4 1| 4 1| 1 4| 1 1| 1 4| 4 1| 1 1| 1 4| 1 1| 1 4| 4 1| 1 1| 1 4| 4 1| 1 1| 1 4| 4 1| 4 1| 1 4| 1 1| 1 4| 1 1| 4 1| 1 1| 1 4| 1 1| 1 4| 4 1\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nL1:4/4\nK1:C\nD:1 2 2 3\nM:4/4\nL:1/4\nQ:1/4=100\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nI:C=4/4\nA:K\nC:4/4\nA:Q\nC:K=4/4\nA:K\nC:4/4\nA:Q\nC:K=4/4\nA:K\nB:Q=4/4=100\nA:K=100\nB:100\nC:100=50\nD:100=50\nE:100=50\nF:100=50\nG:100=50\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nS:128=128\n? : 64\nA: 32\nM:4/4\nL:1/4\nQ:1/4=100\n128 : 1\nM:4/4\nL:1/4\nQ:1/4=100\nS:128=128\n? : 64\nA: 32\nM:4/4\nL:1/4\nQ:1/4=100\nM:4/4\nL:1/4\nQ:1/4=100\n? : 1\nM:1/2\nL:1/4\nQ:1/2=50\nA:1/2\nM:1/2\nL:1/4\nQ:1/2=50\n"
+      ],
+      "bars": [
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nC F G A | D G A B | C D A B | B A C F | A G F E | A C B A | A A A A | F G A B |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nF G A A | C D E F | G A A A | B B G A | B D E F | A E G A | B B G A | B D E F |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nc d e d | A B C D | A B C D | A B C D | A B C D | A B C D | A B C D | A B C D |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nF B A G | G B F B | G A B A | G B A G | G A F B | A C G B | A C G B | A B F G |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nG A B D | E F E F | E F E F | E F E F | E F E F | E F E F | E F E F | G A B D |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA B C D | G E F A | B A C D | G E F A | B A C D | G E F A | B A C D | G E F A |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nG A D F | B B D F | F A G B | B A D F | G A B D | G F E B | B A D F | G A B D |]\n",
+        "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nA B C D | F G A A | B E D C | F E A A | B D A C | B A C D | F G A A | B E D C |]\n"
+      ]
+    }
+  },
+  "seconds": 78.52148153000002,
+  "peak_allocated_gib": 5.469528675079346
+}

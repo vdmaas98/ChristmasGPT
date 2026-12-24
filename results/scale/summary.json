@@ -1,0 +1,1530 @@
+{
+  "0.6": {
+    "base": 2.539068272480598,
+    "adapted": 2.056499664600079,
+    "improvement": 0.482568607880519,
+    "improved": 26,
+    "bootstrap": [
+      0.4218780741095543,
+      0.5418894719619016
+    ],
+    "base_samples": {
+      "free": [
+        {
+          "regular": false,
+          "parsed": false,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": false,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": false,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": false,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "O Holy Night"
+          },
+          "distinct": 8,
+          "shared": 3,
+          "closest": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 5,
+            "title": "My Dancing Day"
+          },
+          "distinct": 5,
+          "shared": 4,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Huron Carol"
+          },
+          "distinct": 5,
+          "shared": 3,
+          "closest": "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Jingle Bells"
+          },
+          "distinct": 4,
+          "shared": 3,
+          "closest": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "transitions": 7
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Sussex Carol"
+          },
+          "distinct": 2,
+          "shared": 5,
+          "closest": "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Sussex Carol"
+          },
+          "distinct": 7,
+          "shared": 5,
+          "closest": "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Past Three O'Clock"
+          },
+          "distinct": 8,
+          "shared": 3,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "O Come, O Come Emmanuel"
+          },
+          "distinct": 8,
+          "shared": 3,
+          "closest": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "transitions": 29
+        }
+      ],
+      "regular": 0,
+      "regular_closed": 0,
+      "distinct": 5.875,
+      "max_overlap": 5
+    },
+    "adapted_samples": {
+      "free": [
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 4,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "While Shepherds Watched Their Flocks"
+          },
+          "distinct": 8,
+          "shared": 4,
+          "closest": "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 5,
+            "title": "God Rest Ye Merry Gentlemen"
+          },
+          "distinct": 6,
+          "shared": 5,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Christians, Awake, Salute the Happy Morn"
+          },
+          "distinct": 2,
+          "shared": 2,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "While Shepherds Watched Their Flocks"
+          },
+          "distinct": 7,
+          "shared": 3,
+          "closest": "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Past Three O'Clock"
+          },
+          "distinct": 2,
+          "shared": 4,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 2,
+            "title": "We Wish You A Merry Christmas"
+          },
+          "distinct": 3,
+          "shared": 2,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Patapan"
+          },
+          "distinct": 6,
+          "shared": 4,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "O Come, O Come Emmanuel"
+          },
+          "distinct": 6,
+          "shared": 3,
+          "closest": "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "transitions": 31
+        }
+      ],
+      "regular": 0,
+      "regular_closed": 0,
+      "distinct": 5,
+      "max_overlap": 5
+    }
+  },
+  "1.7": {
+    "base": 2.276958493086008,
+    "adapted": 1.9477593990472646,
+    "improvement": 0.32919909403874326,
+    "improved": 26,
+    "bootstrap": [
+      0.28956457571341443,
+      0.3677964451221319
+    ],
+    "base_samples": {
+      "free": [
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Go Tell It On the Mountain"
+          },
+          "distinct": 3,
+          "shared": 2,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Gaudete"
+          },
+          "distinct": 7,
+          "shared": 4,
+          "closest": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 1,
+            "title": "Zither Carol"
+          },
+          "distinct": 1,
+          "shared": 1,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 0,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Joy to the World"
+          },
+          "distinct": 1,
+          "shared": 4,
+          "closest": "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Sussex Carol"
+          },
+          "distinct": 4,
+          "shared": 5,
+          "closest": "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "We Three Kings Of Orient Are"
+          },
+          "distinct": 7,
+          "shared": 4,
+          "closest": "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "While Shepherds Watched Their Flocks"
+          },
+          "distinct": 2,
+          "shared": 3,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 5,
+            "title": "Huron Carol"
+          },
+          "distinct": 5,
+          "shared": 4,
+          "closest": "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "transitions": 31
+        }
+      ],
+      "regular": 0,
+      "regular_closed": 0,
+      "distinct": 3.75,
+      "max_overlap": 5
+    },
+    "adapted_samples": {
+      "free": [
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Go Tell It On the Mountain"
+          },
+          "distinct": 4,
+          "shared": 3,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Sweet Chiming Bells"
+          },
+          "distinct": 8,
+          "shared": 4,
+          "closest": "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "We Three Kings Of Orient Are"
+          },
+          "distinct": 8,
+          "shared": 3,
+          "closest": "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 2,
+            "title": "Zither Carol"
+          },
+          "distinct": 6,
+          "shared": 2,
+          "closest": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "transitions": 13
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 6,
+            "title": "Sussex Carol"
+          },
+          "distinct": 8,
+          "shared": 5,
+          "closest": "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "We Three Kings Of Orient Are"
+          },
+          "distinct": 7,
+          "shared": 3,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Sans Day Carol"
+          },
+          "distinct": 8,
+          "shared": 3,
+          "closest": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 2,
+            "title": "Winter Wonderland"
+          },
+          "distinct": 5,
+          "shared": 2,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        }
+      ],
+      "regular": 0,
+      "regular_closed": 0,
+      "distinct": 6.75,
+      "max_overlap": 5
+    }
+  },
+  "4": {
+    "base": 2.0514240860939026,
+    "adapted": 1.6683895817169776,
+    "improvement": 0.38303450437692493,
+    "improved": 26,
+    "bootstrap": [
+      0.32399489994232467,
+      0.4383584087857833
+    ],
+    "base_samples": {
+      "free": [
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Jesus Christ the Apple Tree"
+          },
+          "distinct": 5,
+          "shared": 5,
+          "closest": "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Joy to the World"
+          },
+          "distinct": 8,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "O Little Town of Bethlehem"
+          },
+          "distinct": 7,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 2,
+            "title": "Zither Carol"
+          },
+          "distinct": 5,
+          "shared": 2,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 7
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Sweet Chiming Bells"
+          },
+          "distinct": 8,
+          "shared": 4,
+          "closest": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Mary Had a Baby"
+          },
+          "distinct": 5,
+          "shared": 4,
+          "closest": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 5,
+            "title": "Mary Had a Baby"
+          },
+          "distinct": 4,
+          "shared": 4,
+          "closest": "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 2,
+            "title": "Seven Joys of Mary"
+          },
+          "distinct": 7,
+          "shared": 2,
+          "closest": "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002",
+          "transitions": 15
+        }
+      ],
+      "regular": 0,
+      "regular_closed": 0,
+      "distinct": 6.125,
+      "max_overlap": 5
+    },
+    "adapted_samples": {
+      "free": [
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Mary Had a Baby"
+          },
+          "distinct": 7,
+          "shared": 4,
+          "closest": "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Zither Carol"
+          },
+          "distinct": 6,
+          "shared": 3,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 24
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Sweet Chiming Bells"
+          },
+          "distinct": 7,
+          "shared": 2,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 17
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Past Three O'Clock"
+          },
+          "distinct": 7,
+          "shared": 3,
+          "closest": "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "transitions": 26
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Mary Had a Baby"
+          },
+          "distinct": 8,
+          "shared": 4,
+          "closest": "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "transitions": 14
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Gaudete"
+          },
+          "distinct": 6,
+          "shared": 3,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Sussex Carol"
+          },
+          "distinct": 7,
+          "shared": 5,
+          "closest": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 2,
+            "title": "Zither Carol"
+          },
+          "distinct": 7,
+          "shared": 2,
+          "closest": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "transitions": 17
+        }
+      ],
+      "regular": 0,
+      "regular_closed": 0,
+      "distinct": 6.875,
+      "max_overlap": 5
+    }
+  },
+  "8": {
+    "base": 1.8642514531428998,
+    "adapted": 1.5417310641362116,
+    "improvement": 0.32252038900668806,
+    "improved": 26,
+    "bootstrap": [
+      0.27721509314500364,
+      0.3668489432105651
+    ],
+    "base_samples": {
+      "free": [
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": false,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 0,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Joy to the World"
+          },
+          "distinct": 1,
+          "shared": 4,
+          "closest": "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 5,
+            "title": "Past Three O'Clock"
+          },
+          "distinct": 6,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 28
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Joy to the World"
+          },
+          "distinct": 2,
+          "shared": 4,
+          "closest": "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 5,
+            "title": "Away in a Manger"
+          },
+          "distinct": 5,
+          "shared": 2,
+          "closest": "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "transitions": 9
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Mary Had a Baby"
+          },
+          "distinct": 5,
+          "shared": 3,
+          "closest": "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "transitions": 14
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Past Three O'Clock"
+          },
+          "distinct": 5,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "While Shepherds Watched Their Flocks"
+          },
+          "distinct": 6,
+          "shared": 3,
+          "closest": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "transitions": 14
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Winter Wonderland"
+          },
+          "distinct": 4,
+          "shared": 2,
+          "closest": "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "transitions": 16
+        }
+      ],
+      "regular": 0,
+      "regular_closed": 0,
+      "distinct": 4.25,
+      "max_overlap": 4
+    },
+    "adapted_samples": {
+      "free": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "christmas-eve-lights"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "O Come, All ye Faithful"
+          },
+          "distinct": 7,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 13
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "O Little Town of Bethlehem"
+          },
+          "distinct": 6,
+          "shared": 4,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 0,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Joy to the World"
+          },
+          "distinct": 1,
+          "shared": 4,
+          "closest": "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Sussex Carol"
+          },
+          "distinct": 4,
+          "shared": 3,
+          "closest": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "transitions": 23
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "We Wish You A Merry Christmas"
+          },
+          "distinct": 5,
+          "shared": 4,
+          "closest": "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "transitions": 14
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 5,
+            "title": "Cranbrook"
+          },
+          "distinct": 8,
+          "shared": 4,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 27
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 5,
+            "title": "O Little Town of Bethlehem"
+          },
+          "distinct": 8,
+          "shared": 6,
+          "closest": "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "O Little Town of Bethlehem"
+          },
+          "distinct": 5,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 17
+        }
+      ],
+      "regular": 1,
+      "regular_closed": 0,
+      "distinct": 5.5,
+      "max_overlap": 6
+    }
+  }
+}

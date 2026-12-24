@@ -1,0 +1,23 @@
+[project]
+name = "christmasgpt"
+version = "0.1.0"
+description = "Experiments in conditional Christmas melody generation with ABC notation"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "music21==9.7.1",
+  "numpy<2.3",
+  "scipy",
+  "torch==2.11.0",
+  "transformers==4.48.3",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.10"]
+build-backend = "uv_build"
+
+[tool.ruff]
+extend-exclude = ["examples/carol-study"]
+line-length = 100

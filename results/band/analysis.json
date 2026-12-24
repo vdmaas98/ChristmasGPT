@@ -1,0 +1,106 @@
+{
+  "tuned": {
+    "count": 64,
+    "valid": 43,
+    "valid95": [
+      0.5499887622745426,
+      0.7742960423291224
+    ],
+    "tune": 9,
+    "groove": 22,
+    "musical": 6,
+    "failures": {
+      "voices out of step": 10,
+      "bar lengths": 9,
+      "instruments": 2
+    },
+    "passes": {
+      "chords": 42,
+      "ends home": 17,
+      "varied lengths": 29,
+      "range": 34,
+      "no loop": 33,
+      "length": 43,
+      "steady drums": 27,
+      "kick and snare": 43,
+      "drums change": 22
+    },
+    "means": {
+      "chord_share": 0.939,
+      "ends_home": 0.395,
+      "range": 9.535,
+      "length_entropy": 0.95,
+      "rhythm_patterns": 0.247,
+      "repeated_notes": 0.361,
+      "independent": 0.118,
+      "bars": 15.674,
+      "distinct_bars": 0.693,
+      "drum_bars": 1.0,
+      "steady": 0.916,
+      "distinct_drum_bars": 3.558,
+      "backbone": 1,
+      "hits": 17.64
+    },
+    "notes_per_beat": 0.81,
+    "styles": {
+      "rock": 12,
+      "soul": 13,
+      "funk": 10,
+      "latin": 8
+    },
+    "longest_copied_share": 0.44,
+    "copied_over_half": 0,
+    "drum_bars_seen_in_training": 0.1,
+    "bands": 40
+  },
+  "training songs": {
+    "count": 1146,
+    "valid": 1146,
+    "valid95": [
+      0.9966590180769247,
+      1.0
+    ],
+    "tune": 817,
+    "groove": 1070,
+    "musical": 768,
+    "failures": {},
+    "passes": {
+      "chords": 1129,
+      "ends home": 909,
+      "varied lengths": 1037,
+      "range": 1142,
+      "no loop": 1146,
+      "length": 1145,
+      "steady drums": 1070,
+      "kick and snare": 1146,
+      "drums change": 1146
+    },
+    "means": {
+      "chord_share": 0.933,
+      "ends_home": 0.793,
+      "range": 13.411,
+      "length_entropy": 1.343,
+      "rhythm_patterns": 0.454,
+      "repeated_notes": 0.196,
+      "independent": 0.412,
+      "bars": 14.52,
+      "distinct_bars": 0.916,
+      "drum_bars": 1.0,
+      "steady": 0.497,
+      "distinct_drum_bars": 12.175,
+      "backbone": 1,
+      "hits": 16.401
+    },
+    "notes_per_beat": 0.96,
+    "styles": {
+      "rock": 290,
+      "soul": 193,
+      "dance": 79,
+      "latin": 150,
+      "funk": 170,
+      "afrobeat": 129,
+      "hiphop": 135
+    }
+  },
+  "real_drum_bars_seen_in_training": 0.23
+}

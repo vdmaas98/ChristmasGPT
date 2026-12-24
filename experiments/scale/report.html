@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChristmasGPT · A listening study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6f0;color:#153e37;font:16px/1.5 system-ui,sans-serif}
+main{width:min(980px,92%);margin:40px auto}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.04}
+h1{font-size:clamp(38px,6vw,71px);letter-spacing:-.04em;margin:28px 0 15px}
+h2{font-size:32px;margin:32px 0 14px}small,th{font:600 12px/1.5 system-ui;letter-spacing:.065em;text-transform:uppercase}
+small,.warm{color:#ab4436}p{max-width:76ch}header{border-top:5px solid;padding-top:16px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:10px 6px;border-bottom:1px solid #d8d9cb;text-align:right}
+td:first-child,th:first-child{text-align:left}.scroll{overflow:auto}tr.selected{background:#e2ece4}
+button,select{cursor:pointer;border:1px solid #9faea2;background:transparent;color:inherit;padding:9px 15px;border-radius:20px;font:inherit}
+button[aria-pressed=true],button.play{background:#17493e;color:white;border-color:#17493e}
+nav{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:15px 0}
+label{margin-left:auto}.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:16px}
+article{background:white;border:1px solid #e1e3d9;padding:20px;border-radius:12px}
+article strong{font:25px Georgia}svg{display:block;width:100%;background:#f8f6f0;margin:16px 0}
+aside{font-size:14px;color:#516960;margin:12px 0}pre{white-space:pre-wrap}summary{cursor:pointer}
+footer{border-top:1px solid #bcc6bb;margin-top:35px;padding-top:13px;font-size:14px}
+</style>
+<main><header><small>ChristmasGPT &nbsp; / &nbsp; Qwen3 scaling study &nbsp; ✳</small>
+<h1>Can eight billion parameters<br>learn a Christmas tune?</h1>
+<p>Four model sizes. The same 26 melody families. Compare a frozen model with its fine-tuned counterpart, then listen for what the loss misses.</p></header>
+<h2>01 &nbsp; Prediction</h2>
+<p>Mean held-out melody loss in nats per token across five grouped folds. Lower is better. The last column counts free continuations with regular bar lengths after fine-tuning. The only passing sample ends on a note without a closing separator.</p>
+<div class="scroll"><table><thead><tr><th>Qwen3</th><th>Frozen</th><th>QLoRA</th><th>Families improved</th><th>Regular</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<h2>02 &nbsp; Listening room</h2>
+<p>These samples use a fixed C major header and a decoder that enforces eight bars of 4/4. The two melodies use the same synthesised instrument. All eight draws are available for each model.</p>
+<nav id="models"><label>Draw <select id="draw"></select></label></nav>
+<div class="pair" id="pair"></div><aside id="details"></aside>
+<footer>One seed · rank 16 · 4-bit NF4 · NVIDIA A10G. Shared transitions are the longest contiguous match of pitch intervals and duration ratios against the 20 training tunes. This check cannot establish originality. No human ratings were collected.</footer>
+</main>
+<script>
+const data=__PAYLOAD__;
+const el=id=>document.getElementById(id);
+let index=3, audio, bus, timer, active;
+function stop(){
+ clearInterval(timer);
+ if(bus)bus.disconnect();
+ if(active){active.textContent='▶  Listen';active=null}
+ document.querySelectorAll('line.cursor').forEach(l=>l.setAttribute('opacity',0))
+}
+function play(btn,notes){
+ const same=active===btn;stop();if(same)return;
+ audio??=new AudioContext();audio.resume();bus=audio.createGain();bus.connect(audio.destination);
+ active=btn;btn.textContent='■  Stop';const start=audio.currentTime+.06;
+ for(const [beat,midi,dur] of notes){
+  const at=start+beat*.6;
+  for(const [multiple,amp] of [[1,.2],[2.003,.045],[4,.014]]){
+   const osc=audio.createOscillator(),gain=audio.createGain();
+   osc.frequency.value=440*2**((midi-69)/12)*multiple;
+   gain.gain.setValueAtTime(0,at);gain.gain.linearRampToValueAtTime(amp,at+.013);
+   gain.gain.exponentialRampToValueAtTime(.0001,at+dur*.6+.32);
+   osc.connect(gain);gain.connect(bus);osc.start(at);osc.stop(at+dur*.6+.34);
+  }
+ }
+ const cursor=btn.closest('article').querySelector('.cursor');
+ timer=setInterval(()=>{let pos=(audio.currentTime-start)/.6*12;if(pos>391){stop();return}
+ cursor.setAttribute('opacity',1);cursor.setAttribute('transform','translate('+pos+' 0)')},30)
+}
+function render(){
+ stop();const d=data[index],n=Number(el('draw').value);
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+ el('metrics').innerHTML=data.map(({size,stats:s},i)=>`<tr class="${i===index?'selected':''}"><td>${size}B</td><td>${s.base.toFixed(3)}</td><td>${s.adapted.toFixed(3)}</td><td>${s.improved} / 26</td><td>${s.adapted_samples.regular} / 8</td></tr>`).join('');
+ el('pair').replaceChildren();
+ for(const arm of ['base','adapted']){
+  const s=d.songs[arm][n],m=d.stats[arm+'_samples'].bars[n],card=document.createElement('article');
+  const grid=Array.from({length:8},(_,i)=>`<path d="M${48*i} 0v114" stroke="#d7dcd2"/>`).join('');
+  const roll=s.notes.map(([beat,p,dur])=>`<rect x="${beat*12+1}" y="${102-(p-60)*6}" width="${dur*12-2}" height="5" rx="2" fill="${arm==='base'?'#216353':'#b54436'}"/>`).join('');
+  card.innerHTML=`<strong>${arm==='base'?'Frozen':'After QLoRA'}</strong><svg viewBox="0 0 384 114" aria-label="Pitch over eight bars">${grid}${roll}<line class="cursor" y2="114" stroke="#ae8729" stroke-width="2" opacity="0"/></svg><button class="play">▶  Listen</button><aside>${m.distinct} distinct bars · ${m.shared} shared transitions</aside><details><summary>ABC notation</summary><pre></pre></details>`;
+  card.querySelector('pre').textContent=s.abc;const btn=card.querySelector('button');btn.onclick=()=>play(btn,s.notes);
+  el('pair').append(card)
+ }
+ el('details').textContent=d.params.toLocaleString('en-US')+' trainable parameters · '+d.peak.toFixed(1)+' GiB peak GPU allocation'
+}
+data.forEach((d,i)=>{const b=document.createElement('button');b.textContent=d.size+'B';b.onclick=()=>{index=i;render()};el('models').insertBefore(b,el('models').lastElementChild)});
+for(let i=0;i<8;i++)el('draw').add(new Option(i+1,i));el('draw').onchange=render;render()
+</script></html>

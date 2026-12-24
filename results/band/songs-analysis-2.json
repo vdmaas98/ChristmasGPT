@@ -1,0 +1,103 @@
+{
+  "tuned": {
+    "count": 60,
+    "valid": 55,
+    "valid95": [
+      0.8193083153188752,
+      0.9638800759495141
+    ],
+    "tune": 20,
+    "band": 55,
+    "musical": 20,
+    "failures": {
+      "bar lengths": 5
+    },
+    "means": {
+      "bars": 11.745,
+      "distinct_bars": 0.683,
+      "chord_fit": 0.761,
+      "chords": 4.527,
+      "ends_home": 0.527,
+      "range": 11.782,
+      "length_entropy": 1.03,
+      "backbone": 1.0,
+      "verses": 2.6,
+      "grows": 1.0,
+      "uses_all": 1.0
+    },
+    "chance_chord_fit": 0.5337120590850087,
+    "notes_per_beat": 1.22,
+    "longest_copied_share": 0.1891891891891892,
+    "copied_over_half": 0,
+    "musical_and_not_copied": 20,
+    "patterns_seen_in_training": 0.9575757575757575
+  },
+  "original": {
+    "count": 60,
+    "valid": 17,
+    "valid95": [
+      0.18506678604308588,
+      0.40767525049735165
+    ],
+    "tune": 7,
+    "band": 17,
+    "musical": 7,
+    "failures": {
+      "tune out of step": 6,
+      "chord": 1,
+      "pattern": 5,
+      "no ending": 18,
+      "notation": 4,
+      "header": 1,
+      "instruments": 4,
+      "plan": 2,
+      "bar lengths": 2
+    },
+    "means": {
+      "bars": 8.0,
+      "distinct_bars": 0.735,
+      "chord_fit": 0.576,
+      "chords": 4.824,
+      "ends_home": 0.412,
+      "range": 9.412,
+      "length_entropy": 1.462,
+      "backbone": 1.0,
+      "verses": 3.0,
+      "grows": 1.0,
+      "uses_all": 1.0
+    },
+    "chance_chord_fit": 0.6216947115384616,
+    "notes_per_beat": 0.92,
+    "longest_copied_share": 1.0,
+    "copied_over_half": 8,
+    "musical_and_not_copied": 0,
+    "patterns_seen_in_training": 0.9313725490196079
+  },
+  "training songs": {
+    "count": 814,
+    "valid": 814,
+    "valid95": [
+      0.9953027578934601,
+      1.0
+    ],
+    "tune": 814,
+    "band": 814,
+    "musical": 814,
+    "failures": {},
+    "means": {
+      "bars": 12.147,
+      "distinct_bars": 0.803,
+      "chord_fit": 0.808,
+      "chords": 5.688,
+      "ends_home": 1.0,
+      "range": 14.047,
+      "length_entropy": 1.408,
+      "backbone": 1.0,
+      "verses": 2.649,
+      "grows": 1.0,
+      "uses_all": 1.0
+    },
+    "chance_chord_fit": 0.5047213946145415,
+    "notes_per_beat": 1.47
+  }
+}

@@ -1,0 +1,1034 @@
+{
+  "free": [
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": false,
+      "notes": 77,
+      "bars": 33,
+      "nearest": {
+        "title": "Beneath The Cross Of Jesus",
+        "ratio": 0.4696969696969697,
+        "shared_intervals": 4
+      },
+      "nearest_train": {
+        "title": "Joy to the World",
+        "ratio": 0.4393939393939394,
+        "shared_intervals": 5
+      }
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": false,
+      "notes": 74,
+      "bars": 23,
+      "nearest": {
+        "title": "Faith of Our Fathers",
+        "ratio": 0.5079365079365079,
+        "shared_intervals": 5
+      },
+      "nearest_train": {
+        "title": "Let Our Gladness Have No End",
+        "ratio": 0.45614035087719296,
+        "shared_intervals": 6
+      }
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 61,
+      "bars": 21,
+      "nearest": {
+        "title": "On My Heart Imprint Thine Image",
+        "ratio": 0.5619834710743802,
+        "shared_intervals": 6
+      },
+      "nearest_train": {
+        "title": "Joy to the World",
+        "ratio": 0.46551724137931033,
+        "shared_intervals": 5
+      },
+      "exported": true
+    }
+  ],
+  "bars": [
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 25,
+      "bars": 8,
+      "nearest": {
+        "title": "Jesus, Tender Shepherd, Hear Me",
+        "ratio": 0.5925925925925926,
+        "shared_intervals": 5
+      },
+      "nearest_train": {
+        "title": "Gentle Mary Laid Her Child",
+        "ratio": 0.47368421052631576,
+        "shared_intervals": 4
+      },
+      "exported": true,
+      "longest_rhythmic_match": 5,
+      "source": "There's a Great Day Coming",
+      "unique_bars": 7,
+      "chords": [
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          48,
+          52,
+          55
+        ]
+      ]
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 22,
+      "bars": 8,
+      "nearest": {
+        "title": "Lord, Be Thy Word My Rule",
+        "ratio": 0.5,
+        "shared_intervals": 4
+      },
+      "nearest_train": {
+        "title": "All Praise to Jesus' Hallowed Name",
+        "ratio": 0.41379310344827586,
+        "shared_intervals": 4
+      },
+      "exported": true,
+      "longest_rhythmic_match": 4,
+      "source": "Take Thou My Hand and Lead Me",
+      "unique_bars": 8,
+      "chords": [
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          48,
+          52,
+          55
+        ]
+      ]
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 21,
+      "bars": 8,
+      "nearest": {
+        "title": "Come Forth! Come On, with Solemn Song!",
+        "ratio": 0.5454545454545454,
+        "shared_intervals": 4
+      },
+      "nearest_train": {
+        "title": "Sing, O Sing, This Blessed Morn",
+        "ratio": 0.39344262295081966,
+        "shared_intervals": 3
+      },
+      "exported": true,
+      "longest_rhythmic_match": 3,
+      "source": "Within the Father's House",
+      "unique_bars": 8,
+      "chords": [
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ]
+      ]
+    }
+  ],
+  "base": [
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 32,
+      "bars": 8,
+      "nearest": {
+        "title": "My Hope Is Built",
+        "ratio": 0.5128205128205128,
+        "shared_intervals": 4
+      },
+      "exported": true,
+      "longest_rhythmic_match": 6,
+      "source": "Look Down, O Lord, From Heaven Behold",
+      "unique_bars": 6,
+      "chords": [
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ]
+      ]
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 32,
+      "bars": 8,
+      "nearest": {
+        "title": "O Wondrous Type, O Vision Fair",
+        "ratio": 0.3939393939393939,
+        "shared_intervals": 2
+      },
+      "exported": true,
+      "longest_rhythmic_match": 2,
+      "source": "Within the Father's House",
+      "unique_bars": 2,
+      "chords": [
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ]
+      ]
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 9,
+      "bars": 8,
+      "nearest": {
+        "title": "Lord, Be Thy Word My Rule",
+        "ratio": 0.3225806451612903,
+        "shared_intervals": 2
+      },
+      "exported": true,
+      "longest_rhythmic_match": 3,
+      "source": "Under His Wings",
+      "unique_bars": 5,
+      "chords": [
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ]
+      ]
+    }
+  ],
+  "lora": [
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 32,
+      "bars": 8,
+      "nearest": {
+        "title": "The First Noel",
+        "ratio": 0.5631067961165048,
+        "shared_intervals": 4
+      },
+      "nearest_train": {
+        "title": "The First Noel",
+        "ratio": 0.5631067961165048,
+        "shared_intervals": 4
+      },
+      "exported": true,
+      "longest_rhythmic_match": 6,
+      "source": "All Hail The Power Of Jesus' Name",
+      "unique_bars": 1,
+      "chords": [
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ]
+      ]
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 32,
+      "bars": 8,
+      "nearest": {
+        "title": "Rejoice, My Heart, Be Glad and Sing",
+        "ratio": 0.4482758620689655,
+        "shared_intervals": 3
+      },
+      "nearest_train": {
+        "title": "Let Our Gladness Have No End",
+        "ratio": 0.3888888888888889,
+        "shared_intervals": 4
+      },
+      "exported": true,
+      "longest_rhythmic_match": 6,
+      "source": "Jesus Christ Who Came to Save",
+      "unique_bars": 5,
+      "chords": [
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ]
+      ]
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 30,
+      "bars": 8,
+      "nearest": {
+        "title": "Abide, O Dearest Jesus",
+        "ratio": 0.5185185185185185,
+        "shared_intervals": 4
+      },
+      "nearest_train": {
+        "title": "There Came a Message From the Sky",
+        "ratio": 0.38961038961038963,
+        "shared_intervals": 3
+      },
+      "exported": true,
+      "longest_rhythmic_match": 5,
+      "source": "All Depends On Our Possessing",
+      "unique_bars": 8,
+      "chords": [
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ]
+      ]
+    }
+  ],
+  "base_loop": [
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 32,
+      "bars": 8,
+      "nearest": {
+        "title": "My Hope Is Built",
+        "ratio": 0.5128205128205128,
+        "shared_intervals": 4
+      },
+      "exported": true,
+      "longest_rhythmic_match": 6,
+      "source": "Look Down, O Lord, From Heaven Behold",
+      "unique_bars": 6,
+      "chords": [
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ]
+      ]
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 32,
+      "bars": 8,
+      "nearest": {
+        "title": "When I Survey the Wondrous Cross",
+        "ratio": 0.4057971014492754,
+        "shared_intervals": 3
+      },
+      "exported": true,
+      "longest_rhythmic_match": 4,
+      "source": "There's a Great Day Coming",
+      "unique_bars": 4,
+      "chords": [
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          48,
+          52,
+          55
+        ]
+      ]
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 9,
+      "bars": 8,
+      "nearest": {
+        "title": "Lord, Be Thy Word My Rule",
+        "ratio": 0.3225806451612903,
+        "shared_intervals": 2
+      },
+      "exported": true,
+      "longest_rhythmic_match": 3,
+      "source": "Under His Wings",
+      "unique_bars": 5,
+      "chords": [
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ]
+      ]
+    }
+  ],
+  "lora_loop": [
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 32,
+      "bars": 8,
+      "nearest": {
+        "title": "I Come, O Savior, To Thy Table",
+        "ratio": 0.5609756097560976,
+        "shared_intervals": 7
+      },
+      "nearest_train": {
+        "title": "All My Heart This Night Rejoices",
+        "ratio": 0.5428571428571428,
+        "shared_intervals": 4
+      },
+      "exported": true,
+      "longest_rhythmic_match": 7,
+      "source": "Praise My Soul The King Of Heaven",
+      "unique_bars": 2,
+      "chords": [
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ]
+      ]
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 32,
+      "bars": 8,
+      "nearest": {
+        "title": "Rejoice, My Heart, Be Glad and Sing",
+        "ratio": 0.4482758620689655,
+        "shared_intervals": 3
+      },
+      "nearest_train": {
+        "title": "Let Our Gladness Have No End",
+        "ratio": 0.3888888888888889,
+        "shared_intervals": 4
+      },
+      "exported": true,
+      "longest_rhythmic_match": 6,
+      "source": "Jesus Christ Who Came to Save",
+      "unique_bars": 5,
+      "chords": [
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          53,
+          57,
+          60
+        ]
+      ]
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": true,
+      "notes": 30,
+      "bars": 8,
+      "nearest": {
+        "title": "Abide, O Dearest Jesus",
+        "ratio": 0.5185185185185185,
+        "shared_intervals": 4
+      },
+      "nearest_train": {
+        "title": "There Came a Message From the Sky",
+        "ratio": 0.38961038961038963,
+        "shared_intervals": 3
+      },
+      "exported": true,
+      "longest_rhythmic_match": 5,
+      "source": "All Depends On Our Possessing",
+      "unique_bars": 8,
+      "chords": [
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          48,
+          52,
+          55
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          53,
+          57,
+          60
+        ],
+        [
+          43,
+          47,
+          50
+        ],
+        [
+          50,
+          53,
+          57
+        ],
+        [
+          50,
+          53,
+          57
+        ]
+      ]
+    }
+  ],
+  "base_free": [
+    {
+      "raw": false,
+      "repaired": false,
+      "regular": false
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": false,
+      "notes": 32,
+      "bars": 0,
+      "nearest": {
+        "title": "We Give Thee But Thine Own",
+        "ratio": 0.38596491228070173,
+        "shared_intervals": 3
+      }
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": false
+    }
+  ],
+  "lora_free": [
+    {
+      "raw": false,
+      "repaired": false,
+      "regular": false
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": false
+    },
+    {
+      "raw": true,
+      "repaired": true,
+      "regular": false,
+      "notes": 46,
+      "bars": 38,
+      "nearest": {
+        "title": "Like The Golden Sun Ascending",
+        "ratio": 0.4807692307692308,
+        "shared_intervals": 5
+      },
+      "nearest_train": {
+        "title": "O Little Town of Bethlehem",
+        "ratio": 0.39603960396039606,
+        "shared_intervals": 7
+      }
+    }
+  ]
+}

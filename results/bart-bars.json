@@ -1,0 +1,12 @@
+{
+  "free": [
+    "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nD | B A B A | G3/2 G/ A G | F3/2 F/ F F | E3/2 E/ E2 | F F F F | G3/2 A/ G G | F F E3/2 D/ | D3 B |\n d3/2 d/ d d | c2 A A | B A B c | B3/2 A/ A2 | B B B B | A2 A A | G G F3/2 E/ | E2 A2 | A3/2 A/ G G |\n F2 F3/2 F/ | E E F G | G3/2 A/ G G | F F E3/2 D/ | D4 |] z4 | z4 | z4 | z4 | z4 | z4 | z4 | z4 | z4 |\n z4 |\n",
+    "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nz2 (3(G, A, B,) | C3 C | B, C D2 | B,2 G,2 | E2 (3(F G) A | G2 (3(F G) A | G2 (3(F G) E | F3 F |\n F2 (3(E F) G | F2 (3(E F) G | (F3/2 E/) (3(D E) F | (E3/2 D/) (3(C D) E | D3 D | D3 D | B2 (3(G A) B |\n A3 A | B2 (3(G A) B | A3 A | G2 (3(E F) G | F2 (3(E F) G | F3 F | F2 (3(E F) G | F2 (3(E\n",
+    "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nz2 E2 | A3/2 A/ ^G E | A2 B c | B2 A ^G | A4 | A A ^G F | ^G3/2 G/ F E | A B ^G A | A3 E | A A ^G E |\n A2 B c | B2 A ^G | A4 | A A ^G F | ^G2 A B | c c B A | A3 A | A3/2 A/ ^G E | A2 B c | B2 A ^G | A4 |]\n"
+  ],
+  "bars": [
+    "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nD2 A A | A A G F | G2 E2 | A3 A | A A A A | A A G F | G3 E | E E F G |]\n",
+    "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nG2 c2 | B A G2 | B c d c | B4 | d d d B | G G G2 | c c c B | c4 |]\n",
+    "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nG2 c A | G3 F | E D C B | A4 | A2 G A | B2 c2 | d c A G | A3 G |]\n"
+  ]
+}

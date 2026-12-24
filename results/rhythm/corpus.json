@@ -1,0 +1,25 @@
+{
+  "folk": {
+    "source": 2048,
+    "kept": 2040,
+    "dropped": {
+      "duration": 8
+    }
+  },
+  "hymns": {
+    "source": 100,
+    "kept": 76,
+    "dropped": {
+      "notation": 15,
+      "metre/key": 9
+    }
+  },
+  "carols": {
+    "source": 20,
+    "kept": 16,
+    "dropped": {
+      "notation": 4
+    }
+  },
+  "input_sha256": "b8195b4b405dab94c6dc3e1904547196c7939b827fd232d01728ac4ed2a434e1"
+}

@@ -1,0 +1,30 @@
+M:4/4
+L:1/16
+K:C
+N:start 0 end 16 bars 12
+Q:136
+D:swing
+I:double bass, piano, strings, saxophone
+drums A {K 0 8 15, S 4 12, R 0 4 7 8 12 15}
+drums B {K 0 7 8, S 4 12 15, R 0 4 7 8 12 15}
+fill {K 0 8, S 4 7 8 11 12 15}
+bells {J 0 4 8 12}
+bass 0: r4 / 4: t4 / 8: f4 / 12: t4
+strum 4: x2 / 12: x2
+intro [C Am] [F G]: bass, strum, bells
+verse flute: bass, strum, bells
+verse saxophone: bass, strum, pad, bells, drums A, second
+verse brass up 2: bass, strum, pad, bells, drums B, second, sparkle
+12 [C G] 0: G2 / 2: c2 / 4: B2 / 6: c2 / 8: c2 / 10: B2 / 12: G2 / 14: A2
+11 [C G] 0: G2 / 2: c2 / 4: B2 / 6: A2 / 8: G2 / 10: F2 / 12: F2 / 14: F2
+10 [F C] 0: F2 / 2: F2 / 4: G2 / 6: G2 / 8: A2 / 10: A2 / 12: F2 / 14: F2
+9 [F C] 0: F2 / 2: F2 / 4: G2 / 6: G2 / 8: A2 / 10: A2 / 12: F2 / 14: F2
+8 [C Am] 0: F2 / 2: F2 / 4: G2 / 6: G2 / 8: A2 / 10: A2 / 12: F2 / 14: F2
+7 [F C] 0: F2 / 2: F2 / 4: G2 / 6: G2 / 8: A2 / 10: A2 / 12: F2 / 14: F2
+6 [F C] 0: F2 / 2: F2 / 4: G2 / 6: G2 / 8: A2 / 10: A2 / 12: F2 / 14: F2
+5 [C Am] 0: F2 / 2: F2 / 4: G2 / 6: G2 / 8: A2 / 10: A2 / 12: F2 / 14: F2
+4 [F C] 0: F2 / 2: F2 / 4: G2 / 6: G2 / 8: A2 / 10: A2 / 12: F2 / 14: F2
+3 [F C] 0: F2 / 2: F2 / 4: G2 / 6: G2 / 8: A2 / 10: A2 / 12: F2 / 14: F2
+2 [F C] 0: F2 / 2: F2 / 4: G2 / 6: G2 / 8: A2 / 10: A2 / 12: F2 / 14: F2
+1 [C G] 0: G2 / 2: c2 / 4: B2 / 6: A2 / 8: G2 / 10: F2 / 12: F2 / 14: F2
+|]

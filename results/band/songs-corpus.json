@@ -1,0 +1,27 @@
+{
+  "tunes": {
+    "folk": 225,
+    "carol": 10
+  },
+  "left_out": {
+    "not lively": 606,
+    "metre or minor key": 947,
+    "length": 210,
+    "loops or fits no chords": 17,
+    "does not end home": 43
+  },
+  "per_pass": [
+    231,
+    231,
+    231
+  ],
+  "validation": 24,
+  "scores": {
+    "tune": 708,
+    "band": 717,
+    "musical": 708,
+    "songs": 717
+  },
+  "notes_per_beat": 1.33,
+  "input_sha256": "12f59787b22bbddffc2c9ee455a84c8479be597d4ab63d2344324959dd573e07"
+}

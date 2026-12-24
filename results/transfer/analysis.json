@@ -1,0 +1,912 @@
+{
+  "body_nll": {
+    "base": 1.8642514531428998,
+    "short": 1.5417310641362116,
+    "hymns": 1.4531461802812724,
+    "transfer": 1.4174526081635401,
+    "repeat": 1.5589414124305432
+  },
+  "comparisons": {
+    "transfer_vs_repeat": {
+      "reduction": 0.141488804267003,
+      "wins": 25,
+      "percentile95": [
+        0.10740058823273732,
+        0.17682251918774383
+      ]
+    },
+    "transfer_vs_short": {
+      "reduction": 0.12427845597267151,
+      "wins": 25,
+      "percentile95": [
+        0.10399046333936544,
+        0.14374933787263355
+      ]
+    },
+    "transfer_vs_hymns": {
+      "reduction": 0.03569357211773212,
+      "wins": 22,
+      "percentile95": [
+        0.012488857370156509,
+        0.05930578204301687
+      ]
+    }
+  },
+  "hymn_tokens": 13309,
+  "repeat_tokens": [
+    13450,
+    13660,
+    13685,
+    12920,
+    13837
+  ],
+  "per_tune": {
+    "79344c18f89c2e64c515249ed22832c557372844206813e320e5476bc0f48632": {
+      "fold": 0,
+      "base": 2.1054673194885254,
+      "short": 1.7272758483886719,
+      "hymns": 1.5887930393218994,
+      "transfer": 1.5713121891021729,
+      "repeat": 1.6927598714828491
+    },
+    "f9076877e3c93ad8b36480170ad12ff49e5694d251218f2cc23ee06b464b4a5d": {
+      "fold": 0,
+      "base": 1.9712951183319092,
+      "short": 1.7649478912353516,
+      "hymns": 1.7559973001480103,
+      "transfer": 1.5622516870498657,
+      "repeat": 1.7146821022033691
+    },
+    "6c3171aeae3d49b81dfd37b6c7f2b98b95a78ced1fd90885402b1e496cae3d16": {
+      "fold": 0,
+      "base": 2.137693405151367,
+      "short": 1.5646862983703613,
+      "hymns": 1.4340369701385498,
+      "transfer": 1.4677451848983765,
+      "repeat": 1.7308359146118164
+    },
+    "8c70b4cf1204d6f8b9edeb6bf1e998ef781a41c6d46b43601b4784965c9e9004": {
+      "fold": 0,
+      "base": 2.59242582321167,
+      "short": 2.242237091064453,
+      "hymns": 2.064577341079712,
+      "transfer": 2.1035635471343994,
+      "repeat": 2.3796775341033936
+    },
+    "3251e72f968205575f8fe30f29aa941079ac01080afe56db4547df7542be7289": {
+      "fold": 0,
+      "base": 1.1463370323181152,
+      "short": 0.8744063377380371,
+      "hymns": 0.7897695899009705,
+      "transfer": 0.7267794013023376,
+      "repeat": 0.8201993703842163
+    },
+    "ecf3421d9b5cfc06f7676d97b1d5708b209fb54425b6821889d72b815ab8165e": {
+      "fold": 0,
+      "base": 1.163750410079956,
+      "short": 1.0526139736175537,
+      "hymns": 1.0642309188842773,
+      "transfer": 1.0139771699905396,
+      "repeat": 1.094162940979004
+    },
+    "9f175ce1a183c8919936c2e9daf9c5581f53fe5fb91730dc6ba8a3743e8b9174": {
+      "fold": 1,
+      "base": 1.667697787284851,
+      "short": 1.423732042312622,
+      "hymns": 1.3509552478790283,
+      "transfer": 1.3453449010849,
+      "repeat": 1.4771904945373535
+    },
+    "5b7a8ba41b37fa1d8742f0c21eb62282618aee4f15beec84af21c3d2c5ba6a40": {
+      "fold": 1,
+      "base": 2.371372699737549,
+      "short": 1.9094804525375366,
+      "hymns": 1.8517935276031494,
+      "transfer": 1.9205068349838257,
+      "repeat": 2.1233670711517334
+    },
+    "1a3d35319f7f2f925615fdec332d1f58f0f117768c104a567ef18f3946c7783a": {
+      "fold": 1,
+      "base": 2.1148736476898193,
+      "short": 1.9058712720870972,
+      "hymns": 1.8365247249603271,
+      "transfer": 1.771720290184021,
+      "repeat": 1.834922432899475
+    },
+    "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155": {
+      "fold": 1,
+      "base": 1.746578335762024,
+      "short": 1.4287745952606201,
+      "hymns": 1.3316034078598022,
+      "transfer": 1.3084096908569336,
+      "repeat": 1.516844630241394
+    },
+    "89c8803916d6ded38993ad700d85f9b767bcac59acd5c09094d7eee8b8576ceb": {
+      "fold": 1,
+      "base": 1.5493711233139038,
+      "short": 1.432835340499878,
+      "hymns": 1.3836063146591187,
+      "transfer": 1.3714344501495361,
+      "repeat": 1.4744782447814941
+    },
+    "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00": {
+      "fold": 2,
+      "base": 2.8257358074188232,
+      "short": 2.270742177963257,
+      "hymns": 1.9947768449783325,
+      "transfer": 2.087109327316284,
+      "repeat": 2.3470470905303955
+    },
+    "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2": {
+      "fold": 2,
+      "base": 1.4553428888320923,
+      "short": 1.1444627046585083,
+      "hymns": 1.0658711194992065,
+      "transfer": 1.0480090379714966,
+      "repeat": 1.1914714574813843
+    },
+    "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687": {
+      "fold": 2,
+      "base": 1.5593626499176025,
+      "short": 1.2579569816589355,
+      "hymns": 1.2163763046264648,
+      "transfer": 1.1339396238327026,
+      "repeat": 1.3031741380691528
+    },
+    "32bed4de88f1ab30cf4dea43f3372b10457a72107501abec1c9a2383b56cdeb4": {
+      "fold": 2,
+      "base": 2.2094483375549316,
+      "short": 1.8277277946472168,
+      "hymns": 1.7693511247634888,
+      "transfer": 1.6277161836624146,
+      "repeat": 1.929593801498413
+    },
+    "1f92c14c1153dc6731b42e98be8379da3e4be23ebb155a00f9ae818f96c31691": {
+      "fold": 2,
+      "base": 2.2198612689971924,
+      "short": 1.8453282117843628,
+      "hymns": 1.6886898279190063,
+      "transfer": 1.653668761253357,
+      "repeat": 1.9465314149856567
+    },
+    "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579": {
+      "fold": 3,
+      "base": 1.3227300643920898,
+      "short": 1.1232107877731323,
+      "hymns": 1.0621341466903687,
+      "transfer": 1.0496387481689453,
+      "repeat": 1.1153279542922974
+    },
+    "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3": {
+      "fold": 3,
+      "base": 1.8506274223327637,
+      "short": 1.4900141954421997,
+      "hymns": 1.4076179265975952,
+      "transfer": 1.4002147912979126,
+      "repeat": 1.433036208152771
+    },
+    "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf": {
+      "fold": 3,
+      "base": 1.8076918125152588,
+      "short": 1.5417723655700684,
+      "hymns": 1.5232882499694824,
+      "transfer": 1.4341561794281006,
+      "repeat": 1.501548171043396
+    },
+    "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece": {
+      "fold": 3,
+      "base": 2.499687671661377,
+      "short": 2.0763134956359863,
+      "hymns": 2.0050973892211914,
+      "transfer": 1.9934624433517456,
+      "repeat": 2.0383799076080322
+    },
+    "d33153790ec902114c2c1b85d69e56e69c130d1cfbd10c76b999709fe5c2533b": {
+      "fold": 3,
+      "base": 1.224738597869873,
+      "short": 1.0319454669952393,
+      "hymns": 0.9472759962081909,
+      "transfer": 0.8553891181945801,
+      "repeat": 0.9754607081413269
+    },
+    "3264d9378bf32c07cc4e12eda3944604d59cda16d540ec5c91ffeb138e0bd898": {
+      "fold": 4,
+      "base": 1.7843281030654907,
+      "short": 1.3737117052078247,
+      "hymns": 1.2393786907196045,
+      "transfer": 1.2343379259109497,
+      "repeat": 1.3825968503952026
+    },
+    "53b8514e84acf1155531e3de1d8de3724d496adad75a23cd30c41771ca3497bf": {
+      "fold": 4,
+      "base": 1.4737931489944458,
+      "short": 1.2562618255615234,
+      "hymns": 1.165976643562317,
+      "transfer": 1.1125086545944214,
+      "repeat": 1.243835210800171
+    },
+    "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b": {
+      "fold": 4,
+      "base": 1.7628132104873657,
+      "short": 1.4324591159820557,
+      "hymns": 1.4118224382400513,
+      "transfer": 1.3110101222991943,
+      "repeat": 1.2301000356674194
+    },
+    "224a4035dce15caca2ce4c0ce4b7e25166a458bf8baed0090434320f83074002": {
+      "fold": 4,
+      "base": 2.0915305614471436,
+      "short": 1.695430040359497,
+      "hymns": 1.5697420835494995,
+      "transfer": 1.5040924549102783,
+      "repeat": 1.7070313692092896
+    },
+    "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911": {
+      "fold": 4,
+      "base": 1.815983533859253,
+      "short": 1.3908096551895142,
+      "hymns": 1.262513518333435,
+      "transfer": 1.245469093322754,
+      "repeat": 1.3282217979431152
+    }
+  },
+  "generation": {
+    "short": {
+      "regular_closed": 0,
+      "regular": 1,
+      "mean_distinct": 5.5,
+      "max_carol": 6,
+      "max_hymn": 6,
+      "raw": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "christmas-eve-lights"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "O Come, All ye Faithful"
+          },
+          "hymns": {
+            "shared": 4,
+            "title": "b33c7d56f4aab6614e69b179e15b1945c72db1b8bf8f39bc71bcc8b1f485dcbb"
+          },
+          "distinct": 7,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 13
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "O Little Town of Bethlehem"
+          },
+          "hymns": {
+            "shared": 6,
+            "title": "65e143ade2e75a6c1d5aecacb18cefb23fed0f0db7f7999d1661701fabe4ef1f"
+          },
+          "distinct": 6,
+          "shared": 4,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 0,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Joy to the World"
+          },
+          "hymns": {
+            "shared": 4,
+            "title": "eeebabd3b4c177385bc631582e2132c20c375122ea4e2d5a380f378a0b0f23d2"
+          },
+          "distinct": 1,
+          "shared": 4,
+          "closest": "8b17d5d3d9ad982f1e018c162586dfd13d239b192593e5293b0191992d5eaebf",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Sussex Carol"
+          },
+          "hymns": {
+            "shared": 3,
+            "title": "b33c7d56f4aab6614e69b179e15b1945c72db1b8bf8f39bc71bcc8b1f485dcbb"
+          },
+          "distinct": 4,
+          "shared": 3,
+          "closest": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "transitions": 23
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "We Wish You A Merry Christmas"
+          },
+          "hymns": {
+            "shared": 3,
+            "title": "f37889649c983801ef3a04727594fc242f091097bf77678384bf835966c438c0"
+          },
+          "distinct": 5,
+          "shared": 4,
+          "closest": "16927567300fedbb30eb488e7534c2241dab68637a58cc2d9a34bbe17ca35b00",
+          "transitions": 14
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 5,
+            "title": "Cranbrook"
+          },
+          "hymns": {
+            "shared": 5,
+            "title": "e309b79c85eabba809d145f9358c77239dd148e683b21ecc38f575b752cc95ee"
+          },
+          "distinct": 8,
+          "shared": 4,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 27
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 5,
+            "title": "O Little Town of Bethlehem"
+          },
+          "hymns": {
+            "shared": 4,
+            "title": "f37889649c983801ef3a04727594fc242f091097bf77678384bf835966c438c0"
+          },
+          "distinct": 8,
+          "shared": 6,
+          "closest": "337fda2aed44ebfa3e10ee0a723b604d34a19ec935ea1e498ed288cf5d492687",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "O Little Town of Bethlehem"
+          },
+          "hymns": {
+            "shared": 5,
+            "title": "4b035a2137905bee42cb05d9a8d8b6f21c0845c826f2fd5dcf723292983aa187"
+          },
+          "distinct": 5,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 17
+        }
+      ]
+    },
+    "transfer": {
+      "regular_closed": 0,
+      "regular": 0,
+      "mean_distinct": 6.375,
+      "max_carol": 4,
+      "max_hymn": 6,
+      "raw": [
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Twelve Days of Christmas, The"
+          },
+          "hymns": {
+            "shared": 5,
+            "title": "ebe9bfd7073ec6c0f2673243f4d1ae2cd53324f566b5f0b8a9c7358566e22700"
+          },
+          "distinct": 5,
+          "shared": 3,
+          "closest": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "transitions": 13
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "O Little Town of Bethlehem"
+          },
+          "hymns": {
+            "shared": 4,
+            "title": "446dd467ece151f5cf3e5abfa880103caa181fcbbbe65afc99a00b1ff62db126"
+          },
+          "distinct": 6,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 30
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "While Shepherds Watched Their Flocks"
+          },
+          "hymns": {
+            "shared": 4,
+            "title": "ecbdf62aa22e6d5789fc57d31ead9ff2f6c9217d166fc394b82f2742ea51682b"
+          },
+          "distinct": 7,
+          "shared": 4,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Il Est N\u00e9 le Divin Enfant"
+          },
+          "hymns": {
+            "shared": 3,
+            "title": "c9ea7d4d8fc0ed6a41b7154732f64ab4e2bdb0adc990418214398d231684609b"
+          },
+          "distinct": 5,
+          "shared": 2,
+          "closest": "ed0da743589ca6738f94f59803ed8bf59b8b9c08d90c338cdff9065b3c645579",
+          "transitions": 16
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "We Wish You A Merry Christmas"
+          },
+          "hymns": {
+            "shared": 3,
+            "title": "f37889649c983801ef3a04727594fc242f091097bf77678384bf835966c438c0"
+          },
+          "distinct": 8,
+          "shared": 3,
+          "closest": "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "transitions": 14
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Once In Royal David's City"
+          },
+          "hymns": {
+            "shared": 6,
+            "title": "63eb7960726e6e08e073c6728d492cb35f95201d74bc058b83144e3965626a16"
+          },
+          "distinct": 7,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Once In Royal David's City"
+          },
+          "hymns": {
+            "shared": 5,
+            "title": "d9851d1ef5c67b1b3b085f81c0ec8db768c1dbc5262ef07efb98d5b710e9beb5"
+          },
+          "distinct": 7,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 31
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "We Three Kings Of Orient Are"
+          },
+          "hymns": {
+            "shared": 5,
+            "title": "bbe2c9482fe3217c80f71931538f6247bffc98e63d843833a5afa8519321309f"
+          },
+          "distinct": 6,
+          "shared": 3,
+          "closest": "d0ec6ac2ccebfe8ca758aa9a9f3173c4488df291e047ecc9d030e83b90509911",
+          "transitions": 24
+        }
+      ]
+    },
+    "repeat": {
+      "regular_closed": 0,
+      "regular": 0,
+      "mean_distinct": 5.75,
+      "max_carol": 4,
+      "max_hymn": 5,
+      "raw": [
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": false
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        },
+        {
+          "regular": false,
+          "parsed": true,
+          "closed": true
+        }
+      ],
+      "bars": [
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "O Come, O Come Emmanuel"
+          },
+          "hymns": {
+            "shared": 3,
+            "title": "bd4acc5d66aed3259fabb20902d9cbdfd417926d28382c118fc1fd1385459f99"
+          },
+          "distinct": 6,
+          "shared": 3,
+          "closest": "b5c79f241546aa24c3c4b6ceb340c332ca7655871ae3f21e747883df7d69260b",
+          "transitions": 17
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Mary Had a Baby"
+          },
+          "hymns": {
+            "shared": 5,
+            "title": "c3af685d7570f881d07a29d197911f72ad3973d802a09faaf82aa8efad9b662d"
+          },
+          "distinct": 5,
+          "shared": 3,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 15
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 1,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Gaudete"
+          },
+          "hymns": {
+            "shared": 3,
+            "title": "ebe9bfd7073ec6c0f2673243f4d1ae2cd53324f566b5f0b8a9c7358566e22700"
+          },
+          "distinct": 7,
+          "shared": 2,
+          "closest": "da251a79e1ab407b8e14bbda918043f3dd04da4aed086d3cee10adb671fee155",
+          "transitions": 21
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "O Come, All ye Faithful"
+          },
+          "hymns": {
+            "shared": 3,
+            "title": "e1a025f0539a7661ab4d06799b7eee8fde5391d85065f43d944289bb3259eeb2"
+          },
+          "distinct": 6,
+          "shared": 3,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 20
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "We Three Kings Of Orient Are"
+          },
+          "hymns": {
+            "shared": 4,
+            "title": "4b035a2137905bee42cb05d9a8d8b6f21c0845c826f2fd5dcf723292983aa187"
+          },
+          "distinct": 3,
+          "shared": 4,
+          "closest": "c9e3d81dcde7cadc0540821bc6ed1caf42de45a3c9696acc6cc497ad0f6bcca2",
+          "transitions": 14
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 3,
+            "title": "fireside-cafe-jazz"
+          },
+          "tunebook": {
+            "shared": 3,
+            "title": "Sussex Carol"
+          },
+          "hymns": {
+            "shared": 3,
+            "title": "e1a025f0539a7661ab4d06799b7eee8fde5391d85065f43d944289bb3259eeb2"
+          },
+          "distinct": 7,
+          "shared": 3,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 18
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "Gaudete"
+          },
+          "hymns": {
+            "shared": 3,
+            "title": "f6b1b90eb4885b4e22fb743f5cedfe3a3eff810c11a11f492b68f2a0c7c568b5"
+          },
+          "distinct": 5,
+          "shared": 3,
+          "closest": "f652efe8f03429e71eb031865b0511cdeedd2621819d8d0e5904f84acbb3eece",
+          "transitions": 27
+        },
+        {
+          "regular": true,
+          "parsed": true,
+          "closed": true,
+          "contemporary": {
+            "shared": 2,
+            "title": "snow-day-parade"
+          },
+          "tunebook": {
+            "shared": 4,
+            "title": "God Rest Ye Merry Gentlemen"
+          },
+          "hymns": {
+            "shared": 3,
+            "title": "ecbdf62aa22e6d5789fc57d31ead9ff2f6c9217d166fc394b82f2742ea51682b"
+          },
+          "distinct": 7,
+          "shared": 4,
+          "closest": "e9980b6e0322b65afa03dab022acdf9b4628e3454f97c763a4c18517efc3c7b3",
+          "transitions": 17
+        }
+      ]
+    }
+  }
+}

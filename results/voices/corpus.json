@@ -1,0 +1,106 @@
+{
+  "sources": {
+    "hymn": {
+      "used": 194,
+      "long": 29,
+      "not four voices": 14,
+      "metre/key 6/4 F": 2,
+      "metre/key 8/4 Eb": 1,
+      "metre/key 6/4 Eb": 2,
+      "chord in one voice": 20,
+      "melody differs from the earlier parse": 8,
+      "metre/key 6/4 D": 3,
+      "metre/key 6/4 FC": 1,
+      "notation >F": 1,
+      "metre/key 6/4 Bb": 5,
+      "notation yd": 2,
+      "metre/key none E": 1,
+      "metre/key 8/4 Ab": 2,
+      "metre/key none D": 4,
+      "metre/key none C": 3,
+      "metre/key none G": 5,
+      "metre/key none Bb": 1,
+      "notation #2": 1,
+      "notation M3": 1,
+      "bars": 5,
+      "metre/key none F": 3,
+      "KeyError(0)": 2,
+      "metre/key 9/8 D": 1,
+      "metre/key 6/4 G": 1,
+      "metre/key 6/4 Db": 1
+    },
+    "held": {
+      "held out": 7
+    },
+    "carol": {
+      "metre/key none F": 3,
+      "used": 18,
+      "not four voices": 1,
+      "chord in one voice": 2,
+      "long": 1,
+      "notation 'F": 1
+    },
+    "bach": {
+      "not four voices": 65,
+      "used": 275,
+      "long": 59,
+      "duration": 6,
+      "bars": 24,
+      "KeyError(0)": 2,
+      "metre/key": 2
+    }
+  },
+  "examples": {
+    "carol": 144,
+    "hymn": 582,
+    "bach": 550
+  },
+  "reference": {
+    "hymn": {
+      "valid": 194,
+      "count": 194,
+      "musical": 118,
+      "failures": {},
+      "chord_share": 0.967,
+      "ends_home": 0.742,
+      "range": 12.129,
+      "length_entropy": 1.179,
+      "rhythm_patterns": 0.364,
+      "repeated_notes": 0.17,
+      "independent": 0.137,
+      "bars": 15.232,
+      "distinct_bars": 0.901
+    },
+    "carol": {
+      "valid": 18,
+      "count": 18,
+      "musical": 13,
+      "failures": {},
+      "chord_share": 0.965,
+      "ends_home": 0.778,
+      "range": 12.333,
+      "length_entropy": 1.25,
+      "rhythm_patterns": 0.358,
+      "repeated_notes": 0.161,
+      "independent": 0.154,
+      "bars": 16.167,
+      "distinct_bars": 0.891
+    },
+    "bach": {
+      "valid": 275,
+      "count": 275,
+      "musical": 211,
+      "failures": {},
+      "chord_share": 0.901,
+      "ends_home": 0.858,
+      "range": 11.68,
+      "length_entropy": 1.157,
+      "rhythm_patterns": 0.513,
+      "repeated_notes": 0.151,
+      "independent": 0.462,
+      "bars": 13.127,
+      "distinct_bars": 0.985
+    }
+  },
+  "input_sha256": "bad8b14adb388ebb4019da78a4cdc3a323d02d27c076a780b2cd209dcd37250f"
+}

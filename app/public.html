@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All I Want for Christmas Is Attention</title>
+<meta name="description" content="Have a language model write a Christmas song, before and after training, and ride through it.">
+<meta property="og:title" content="All I Want for Christmas Is Attention">
+<meta property="og:description" content="Ride through Christmas songs written by a language model, before and after training.">
+<meta property="og:type" content="website">
+<!-- share -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-composer="">
+<div id="stage">
+  <canvas id="world" aria-label="A sleigh riding over the song as a road, with the band beside it"></canvas>
+  <div id="players"></div>
+
+  <form id="ask">
+    <h1>
+      Have <select id="who" aria-label="Composer"><option value="trained">trained Qwen</option><option value="original">original Qwen</option></select>
+      write a Christmas song
+      <span>in <select id="key" aria-label="Key"><option>C</option><option selected>G</option><option>F</option><option>D</option><option>A</option></select></span>
+      <span>with a <select id="beat" aria-label="Beat"><option>pop</option><option>march</option><option>swing</option></select> beat.</span>
+    </h1>
+    <div class="go">
+      <button id="compose" type="submit">Compose</button>
+      <p id="status" role="status"></p>
+    </div>
+  </form>
+
+  <div id="score" hidden><strong id="points">0</strong><span id="streak"></span></div>
+  <p id="call" aria-live="polite"></p>
+
+  <div id="result" role="dialog" aria-labelledby="verdict" hidden>
+    <h2 id="verdict"></h2>
+    <p id="tally"></p>
+    <button id="again" type="button">Ride again</button>
+    <button id="other" type="button"></button>
+  </div>
+
+  <div id="dash">
+    <code id="line"></code>
+    <input id="position" type="range" min="0" max="1000" value="0" aria-label="Position in the song">
+    <div class="row">
+      <button id="play" type="button" disabled>Play</button>
+      <label>Speed <input id="speed" type="range" min="60" max="200" value="120"> <output id="bpm">120</output></label>
+      <button id="view" type="button" title="Change the view (V)">From the sleigh</button>
+      <span id="hint"></span>
+    </div>
+  </div>
+</div>
+
+<main id="prompts">
+  <section class="texts">
+    <div>
+      <h2>Trained Qwen's prompt</h2>
+      <p>This is everything it gets. It learned the rest from 690 tunes.</p>
+      <pre class="prompt" id="prompt-trained" tabindex="0"></pre>
+    </div>
+    <div>
+      <h2>Original Qwen's prompt</h2>
+      <p>The same model before training. It needs the notation explained first.</p>
+      <pre class="prompt" id="prompt-original" tabindex="0"></pre>
+    </div>
+  </section>
+  <div hidden><pre id="text-trained"></pre><pre id="text-original"></pre></div>
+  <p class="credits">Made by <a href="https://github.com/vdmaas98">Jonathan van der Maas</a>. <a href="https://github.com/vdmaas98/ChristmasGPT">Code and results</a>.</p>
+  <p class="credits">Songs written earlier are the model's first try. When you press Compose, trained Qwen starts over if a song breaks the notation, up to three tries; original Qwen gets one. Everything is played as written, mistakes included. Model: Qwen3-8B-Base. Instruments: FluidR3 GM by Frank Wen, via <a href="https://github.com/gleitz/midi-js-soundfonts">midi-js-soundfonts</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, shortened and with adjusted volume. Fonts: Caprasimo and Hanken Grotesk, SIL Open Font License.</p>
+</main>
+<script src="world.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
