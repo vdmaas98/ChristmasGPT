@@ -8,7 +8,33 @@ const slots = { trained: {}, original: {} }, taken = {}, muted = new Set(), buff
 let ctx, out, voicesOn = [];
 let origin = 0, next = 0, timer = 0;
 
+// iPhones treat a page's own sound as a ringtone: the silent switch mutes it. This says it is music.
+let quiet;
+function asMusic() {
+  if (navigator.audioSession) navigator.audioSession.type = "playback";
+  else if (/iP(hone|ad|od)/.test(navigator.userAgent) && !quiet) {
+    // Older iPhones only do so while an audio element plays, so loop half a second of silence.
+    const bytes = new Uint8Array(4044).fill(128), head = new DataView(bytes.buffer);
+    [..."RIFF"].forEach((c, i) => { bytes[i] = c.charCodeAt(); });
+    head.setUint32(4, 4036, true);
+    [..."WAVEfmt "].forEach((c, i) => { bytes[8 + i] = c.charCodeAt(); });
+    head.setUint32(16, 16, true);
+    head.setUint16(20, 1, true);
+    head.setUint16(22, 1, true);
+    head.setUint32(24, 8000, true);
+    head.setUint32(28, 8000, true);
+    head.setUint16(32, 1, true);
+    head.setUint16(34, 8, true);
+    [..."data"].forEach((c, i) => { bytes[36 + i] = c.charCodeAt(); });
+    head.setUint32(40, 4000, true);
+    quiet = new Audio(URL.createObjectURL(new Blob([bytes], { type: "audio/wav" })));
+    quiet.loop = true;
+  }
+  quiet?.play().catch(() => {});
+}
+
 function audio() {
+  asMusic();
   if (ctx) return;
   ctx = new AudioContext();
   out = ctx.createGain();
@@ -116,6 +142,7 @@ function pause() {
   clearInterval(timer);
   if (playing) silence();
   playing = false;
+  quiet?.pause();
   $("play").textContent = "Play";
   document.body.classList.remove("riding");
 }
@@ -553,6 +580,10 @@ if (far) for (const id of ["key", "beat"]) $(id).addEventListener("change", () =
   present();
 });
 $("play").addEventListener("click", () => playing ? pause() : play());
+// A phone stops the sound when it locks or another app takes over. Pause, so Play starts it again.
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden && playing && matchMedia("(pointer: coarse)").matches) pause();
+});
 $("speed").addEventListener("input", () => {
   $("bpm").textContent = $("speed").value;
   if (playing) { pause(); play(); }
